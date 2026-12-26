@@ -1,0 +1,51 @@
+# Intro, title menu, short scenarios, picture gallery, their endings
+=START
+98    Spring 1993...
+160   Super Dimension Fortress
+191       Macross: Remember Me
+368    Spring 1994...
+430   Super Dimension Fortress
+461       Macross: Skull Leader
+559 And then...
+608 Summer 1994...
+665 Now a new page is added
+730 to the story of the Macross...
+911 Campaign
+1186 Battle of Pluto
+1207 Factory Satellite
+1228 Remember Love?
+5162      Macross -LOVE STORIES-  Macross CG Gallery
+5325 Hello! We're the Macross Girls!
+5371 Thank you so much for finding our Macross CG Gallery!
+5495 And thank you very much for buying Love Stories, the third game in the series after the first two!
+5676 Here in the Macross CG Gallery you can enjoy the pictures of us that appear in Love Stories.
+5842 Even if you haven't seen all four endings yet, you can get a good look at the pictures here!
+6008 So please enjoy this little bonus corner to your heart's content.
+6198 Back to Game Menu
+6219 Enter the Gallery
+6364 Swimsuit: Gina
+6381 Swimsuit: Hiromi
+6398 Swimsuit: Doris
+6415 Swimsuit: Rianna
+6434 Swimsuit: Minmay
+6646 Remember Love?
+6667 Gina Rescued
+6678 Gina and Kei Kiss
+6695 Deck: Kei and Hiromi
+6714 Hiromi and Kei Kiss
+6924 Park: Kei and Doris
+6941 Doris and Kei Kiss
+6958 Gunroom: Kei and Dee
+6981 Dee and Kei Kiss
+6998 Macross Lands on Earth
+7214 Gina Sings on Bridge 1
+7233 Gina Sings on Bridge 2
+10146 After a desperate struggle, the battle near Pluto ended in victory for the UN Forces...
+10230 SCENARIO CLEAR
+10366 The UN Forces seized the factory satellite held|by remnants of the Boddole fleet near Saturn,|and folded the fortress into orbit around Earth.
+10510 With it, the strength of the UN Forces was to grow by leaps and bounds...
+10740 With Golg Boddole Zer defeated, the Macross|slowly came down to Earth, followed by the|fleets of the Zentradi and Meltrandi...
+11475 After a desperate battle, the UN Forces were finally defeated... The loss sent their plans to build up their strength back to square one...
+11850 I'm going to end the game. Is that all right?
+12053 Okay, back to the title, then.
+12149 Take out the disk and switch off the power, will you?

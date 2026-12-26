@@ -1,0 +1,288 @@
+# Chapter 1, Miss Macross. Kei calls Hikaru "Skipper". What is not here comes from reused.txt
+=S01_VIS
+476 Prologue
+886 Even if we can't get into the concert hall, we can watch it on the giant screen.
+1135 Oh, you! We couldn't get in because I overslept, but you don't have to sulk about it like that!
+2293 The Zentradi took the shot for a declaration of|war and struck back at the Earth. In no time,|the flames of war reduced it all to ashes...
+3228 Operations Room
+3728 You are assigned to Vermilion Platoon. Do your best to keep up with the others.
+3862 Here are your orders. Take them to Second Lieutenant Ichijyo.
+4929 Wow! Look, look, Jamis Merin is still in it!
+5373 Oh, the girl from the Prometheus made the final too.
+5590 And there's the girl from Estcarp!
+5747 Hah... hah... hah... (...I hope we're still in time...)
+5964 Thank goodness...
+5986 (...If I'd missed this, who knows what Gina would have said to me.)
+6953 ...With so many strong rivals, even I...
+7026 ...can't be too confident... Ohohoho.
+7119 Hm, what's this? If it isn't Hikaru and his men. So you came to watch after all...
+7990 I get it! It's been rigged from the start for her to win!
+9220 The Miss Macross Contest, celebrating the opening of the Macross Broadcasting Station.
+=S01_ADV
+98 Central Plaza
+167 Where shall we go, Skipper?
+828 Where shall we go, Gina?
+=S01_C01
+879 Do you like it?
+1631 Hikaru said he shot down three of them in the last battle.
+1788 Because I want you to become a fine pilot, every bit as good as Hikaru...
+3720 It really is...
+=S01_C02
+2022 Who's this, Skipper?
+2095 Corporal Kei Izuchi. He's been assigned to Vermilion Platoon as of today.
+2176 I'm Kei Izuchi. Nice to meet you.
+2269 I'm Maximilian Jenius, but everybody just calls me Max.
+2486 You're famous among us recruits, Max. They all say you're a genius!
+2595 A genius?!
+2660 Well, well. You're a big hit with the new boys, Max.
+2780 Oh, please stop it, Skipper.
+2982 Hey, Kakizaki. This is Corporal Kei Izuchi. He's with us as of today.
+3136 I'm Hayao Kakizaki. Good to have you with us.
+3317 Well, you're new, so there'll be a lot you're not used to yet.
+3376 But don't you worry, you've got me! Gahahaha!!
+3455 Uh, right...
+4969 Oh, Skipper!
+5038 If it isn't Max and Kakizaki. So you two are here as well?
+=S01_C04
+1227 That girl's pretty cute too, isn't she, Skipper?
+1286 Is she your girlfriend, by any chance?
+1373 Hey, where did that come from all of a sudden?!
+1413 ...She's just a friend.
+1703 Y-you think so...?
+2757 Gina should be at a cafe called Estcarp. She has a part-time job there.
+3008 She's working today too, so if you go now, you're sure to catch her.
+3360 When I was here with the Skipper today, I met a girl called Hiromi.
+4710 Do you know that girl, Skipper?
+4886 But I don't feel very confident...
+4948 Well, neither do I!
+4988 Don't worry, it'll all work out. See you tomorrow, then!
+=S01_C05
+1219 Do you come here often, Skipper?
+1288 Yeah, well, I live alone, you see.
+1324 When I can't be bothered to cook, this will do.
+1505 You should get your girlfriend to cook dinner for you, Skipper.
+1592 Well, excuse me. I'd need to have a girlfriend first.
+1649 And what about you?
+1707 No, I don't have one either.
+2233 How old are you, Izuchi?
+2347 What? No way!
+2371 Then you're the same age as me! With that baby face, I took you for younger.
+2767 I'm usually here, so come and eat with us again if you like.
+3145 I only just met her, when I was here with the Skipper.
+3344 You only just met her? Then why is she so familiar with you?!
+3471 Hey, are you jealous? Don't worry, there's nothing to it.
+4114 Say, that girl's pouting. Aren't you two getting along?
+4854 I must say, the uniforms here are really something...
+5236 I'll have a Big Macross, Set A, with a small cola.
+5358 I'll have a Macross Burger, Set A, with an orange juice.
+5704 -
+5817 -
+6081 Hey, Hikaru, who's that boy?
+6158 Oh, he's my new man.
+6366 You came back!
+6572 Oh, it's Izuchi! You came back!
+=S01_C07
+96 Estcarp
+965 Thanks for waiting! Oh, I'm so glad... I thought you were dead!
+1908 Um, can I ask you something?
+1978 What is it?
+2020 It's about Skipper Ichijyo.
+2082 What about Hikaru?
+2136 Well, um, how should I put it...
+2202 Oh, come on, Kei! Hikaru and I are just friends!
+2287 It's just that you two seemed so close, so I...
+2364 Could it be that you were jealous?
+2418 N-no, nothing like that.
+2733 They're holding an event called Miss Macross to celebrate the opening of the ship's own TV station...
+2857 And you're going to be in it, Gina?
+3235 Oh, you! You just think I'm going to lose anyway!
+3312 Haha, no, I don't.
+3374 So, will you come and see me, Kei?
+3564 Do you have some time now?
+3628 Yes, I do. Why?
+3670 Then how about going into town?
+3865 Heehee. Come to think of it, it's the first time you've ever asked me out on a date.
+4041 I'm heading back, Izuchi. I don't want to get in your way.
+4102 You've finally found each other again. Stay with her.
+4183 Skipper...
+4221 See you.
+4480 So, where are you taking me? Come on, come on, let's go!
+4725 I didn't know you knew Gina too, Skipper.
+4794 Yeah, a friend of hers is a friend of mine.
+4867 Oh, I see.
+5023 I'm heading back, Izuchi.
+5136 Skipper...
+6143 But isn't that going a little too far?
+7040 You came again!
+7119 I've brought along my new man today.
+7225 K-Kei?!
+7383 Good for you, Izuchi. You two have found each other again.
+7452 Y-yes...
+7529 Oh, wait just a minute. My shift's almost over.
+=S01_C08
+96 BAMBOO HOUSE
+667 Do you come to places like this often, Kei?
+734 No, today's my first time.
+1629 Well, you got assigned to Lieutenant Ichijyo's platoon, didn't you?
+1882 He's always quarreling with Captain Hayase, the air traffic controller.
+1947 And we have to listen to it every single time they take off!
+2304 I'm Kim Kabirov, one of the operators. Nice to meet you!
+2369 You got assigned to Vermilion Platoon, didn't you?
+2618 You'll have a hard time with him as your leader, but hang in there!
+2705 I will!
+2996 I hear you're serving under Lieutenant Ichijyo now.
+3255 He often ignores orders, so please see to it that he doesn't.
+3348 Huh. He didn't seem like that kind of person to me at all.
+3441 Outside
+3930 Isn't that the boy who joined Vermilion Platoon today?
+4046 Lieutenant Ichijyo's new man?
+4270 We're friends of Lieutenant Ichijyo's!
+4512 BAMBOO HOUSE
+=S01_C09
+321 My Room
+=S01_C10
+1077 There are a lot of military people here, Skipper.
+1148 Yeah, it's a club for people connected with the military.
+1397 Hey, if it isn't Izuchi!
+1449 Good evening, Major Focker.
+1517 Oh, Hikaru's with you? Well, have a drink!
+1714 He may not look it, but your Skipper is quite a pilot!
+1769 Let him drum into you how to fight!
+1846 Yes, sir. I will.
+1902 Hm, a good, honest lad!
+2132 I'm Kei Izuchi, assigned to Vermilion Platoon. Pleased to meet you.
+2239 What a nice, honest boy. Be sure to do as your Skipper tells you.
+2526 Tomorrow I'll be in an event called Miss Macross. It's good publicity for the club too.
+2599 Come and cheer for me if you like.
+2653 I may not make it to the hall, but I'll be watching on TV.
+2880 I'm usually here, so please come again if you like.
+3438 Welcome, Hikaru. Are you here with a friend today?
+3544 Yes, I'm showing my new man around town.
+3623 (She's beautiful... this woman...)
+3811 Welcome, Izuchi.
+3843 Make yourself at home.
+4644 How long? The Skipper introduced us just before I met you.
+6796 Argh! You just don't get it, Kei!
+=S01_C11
+747 This is the Valkyrie you'll be flying, Izuchi.
+791 You've had your basic training. Don't worry, it handles just like the trainer!
+898 Can I sit in the cockpit, Skipper?
+971 Sure, but don't you dare start it up.
+1031 Don't worry, I know that much.
+1201 Why did you become a pilot, Skipper?
+1280 I saw everyone working so hard, and I felt I had to do something too...
+1387 And so you became a pilot?
+1439 Yeah. Flying's the only thing I'm any good at.
+1694 I'm Kei Izuchi of Vermilion Platoon. Pleased to meet you.
+1787 I'm Second Lieutenant Dee Vermil, Brown Squadron.
+1852 The pleasure's mine.
+1886 Once you're out on the battlefield, I'll be taking good care of you.
+1951 So be prepared.
+1995 It'd be an honor.
+2157 How do you know our Skipper, Lieutenant?
+2250 Hikaru and I joined at the same time.
+2276 And I've been stuck with him ever since, you might say.
+2916 Skipper, who flies the blue Valkyrie next to mine?
+3003 Corporal Max, from our platoon.
+3262 Huh, that plane in the corner of the hangar has an unusual shape. I wonder what it is.
+3645 Well, we're air defense, so I don't suppose we'll ever fly it.
+4006 I came to check on my new man's Valkyrie.
+=S01_C12
+263 MBS Main Hall
+453 Here on this stage today: 28 lovely ladies!
+506 And only one of them can win the glorious title of Miss Macross!
+598 And now, allow me to introduce our panel of judges.
+665 First of all, the captain of our Macross, Brigadier General Bruno J. Global...
+797 Thank you for the introduction. I am Bruno J. Global, captain of this ship.
+1089 Kyahahahaha...
+1162 Heh... Seen like this, the captain really does look like one of the bigwigs.
+1292 What a leer...
+1322 You should have entered too, Misa.
+1407 I'm not interested.
+1490 You're a soldier to the bone, aren't you...
+1561 Well, at this level, you could win...
+1661 (...I could win...?)
+1761 Enemy aircraft!
+1842 Well! You girls are hard at work instead of fussing over the contest. I'm impressed!
+1985 Well, you see...
+2060 Right...?
+2218 Um... we did enter, actually...
+2273 But... they turned us down on our applications.
+2456 Shammy!
+2537 You didn't have to say that!
+2628 Misa, who's on standby right now?
+2713 Let me see, Vermilion Platoon. Leader... Lieutenant Hikaru Ichijyo?!
+2774 Delta One to ARMD-01. Get me Lieutenant Ichijyo!
+2835 What? He's not there...?
+2867 Oh, no...
+3343 Why do we have to get a scramble now, of all times?!
+=S01_EVN
+263 Vermilion One to Delta One. Vermilion Platoon, taking off!
+356 Izuchi! This is your first real battle. Don't push yourself too hard!!
+462 I know, Skipper! Just watch me fight!
+583 Miss Macross
+609 Turn limit
+631 UN Spacy
+653 Zentradi
+692 None
+710  9 sqdn
+730 12 sqdn
+781 <VICTORY>
+805   Destroy all enemies, or
+826   sink the 2 enemy battleships!
+864 <DEFEAT>
+888   The Macross is sunk.
+1102 Vermilion One to Delta One. You could at least send us the enemy's position!
+1254 Oh, something seems to be jamming our radio... I can't... get it through to...
+2152 (So the Skipper can be thoughtful after all... Now I can watch Gina!)
+3503 Woohoo! This girl looks even better than I expected!
+4654 What, even Doris is in it...?
+=S01_R01
+96 My Room
+2059 So this is your room, Izuchi. You keep it pretty tidy.
+2194 Compared to mine, it's like night and day.
+2236 Hm? Who's this?
+2316 Oh, that's my girlfriend. We were separated back on Earth...
+2383 I just happened to have that photo in my notebook. It's all I have left of her...
+2476 I'm sorry... I shouldn't have asked.
+2538 No, it's all right.
+2694 About that photo... I feel like I've seen her somewhere.
+2781 It's all right. Please don't say that just to make me feel better...
+2836 If only I'd never suggested we go and see the Macross...
+2921 Izuchi... You...
+3075 Izuchi, it's about time we got going!
+3107 There are all kinds of people on the Macross. Nobody says she has to be dead!
+3180 So don't lose heart like that!
+3236 Right. I'm sorry you had to see me like this...
+3313 It's all right, don't worry about it!
+3472 Back to Menu
+3834 My Own Room
+5007 Now it's your turn, Gina!
+5039 I'll be rooting for you at Miss Macross tomorrow.
+=S01_R03
+626 Those people work on the bridge of the Macross.
+685 Captain Hayase is in charge of air traffic control, so our instructions come from her.
+784 Are all of the operators on the Macross women?
+895 I wonder whose idea that was.
+1116 I'm Kei Izuchi. Pleased to meet you.
+1178 I'm Misa Hayase. Nice to meet you.
+1342 What do you usually do here, Captain Hayase?
+1427 I'm an air traffic controller. I give you Valkyrie pilots precise instructions.
+1703 What do you usually do here, Captain La Salle?
+1810 I'm in charge of fire control, for the main gun, the anti-air guns and so on.
+2378 Well, if it isn't the boy. Did you want something?
+2476 Y-yes...
+2494 I've got a new man under me again, so I thought we'd come and say hello.
+2608 I never knew you could be so attentive.
+2720 Now, that's not fair, Captain!
+=S01_R05
+680 Kei Izuchi, sir, assigned to Vermilion Platoon as of today!
+769 H-hey, wait... Nobody told me anything about it.
+948 Here's a letter from Major Focker, and my orders. Please have a look.
+1457 Wow, look at all those trophies! And all these model planes!
+1552 I've been winning prize money at aerobatics shows ever since I was a kid. The trophies are from back then.
+1788 Hey, the man in this photo... is that Major Focker?
+1865 Yeah, it's from when we were in the same aerobatics team.
+2054 ...Come in.
+2104 Excuse me, sir!
+2146 Wh-who are you?

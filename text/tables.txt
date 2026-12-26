@@ -1,0 +1,287 @@
+# English of the texts outside the scenes, by position (tables.py). MENU: position in the program, exactly the room of the original (spaces count).
+# INFO encyclopedia, broken into 5 lines of 72 by itself. CRY six per pilot: attack, dodged, hit, hit hard, shot down, description (4 lines of 43); ~ = Zentradi speech.
+=MENU
+170a8       << DISK CHECK >>
+170c7 Put disk 3 in drive 2
+170e6 and click, please.
+17317 Could not save.
+1732e Could not load.
+17346 Turn
+1734d HP
+17354 Fuel
+1735a Move
+1735f Qty.
+17364 Landing on the Macross
+1737b Are you sure?
+1738c Left click: OK
+1739d Right: cancel
+173ae       Name            Arc  Rng   Type    Hit %  Pow. Ammo  
+173ea All
+173ef Line
+173f4   Main
+173fb  AA gun
+17403  Missile
+1740f This unit can't launch.
+1742a Exp.
+1742f Hit
+17434 Evd.
+17439 Cmd.
+1743e Name
+17444 Evade
+1744a Def.
+17450 Move      /
+1745c Fuel      /
+17468 HP        /
+17474    Name            Hit Pow Rng Am
+17496 Reserve
+1749f Supply
+174a6 No supplies left
+176a7    Squadron         Leader    
+176c6    Aircraft        Pilot       
+17737   Drive    needs disk 
+17752   Please insert.
+177b8 Please insert disk 1 of "Macross: Remember Me"
+177ef into the drive and click.
+17828 HP
+1782f Supply
+17836 Spares
+1783d Output
+17844 Tech
+1784b The Super Pack is complete.
+1786a The Stampede Pack is complete.
+1788d The omni-barrier is complete.
+178ac The VF-X4 is complete.
+178c8 Hit
+178cd Evd.
+178d2      hit,
+178df and      downed.
+178f0       damage!
+17901 Shot down!
+17910 Evaded!
+17920 Move
+1792e       Name            Rng  Hit %  Pow. Ammo  
+179a7 Are you sure?
+179b8  Left click: OK
+179cd  Right click: cancel
+179e2 Choose where to move.
+179fb  Left click: OK
+17a10  Right click: cancel
+17a25 Choose a direction.
+17a3c  Left click: OK
+17a51  Right click: cancel
+17a66 Choose a weapon.
+17a7d  Left click: OK
+17a92  Right click: cancel
+17aa7 Choose a target.
+17ac2  Left click: OK
+17ad7  Right click: cancel
+17aec Has attacked
+17af9 Hit:          % 
+190d2 The MCB is damaged.
+190ef Not enough memory.
+19106 Unknown error (MALLOC ERR).
+19127 Paragraphs left over.
+19142 Could not free the memory. Error =
+19194 File error.
+191a9 Plane 0 done
+191ba Plane 1 done
+191cb Plane 2 done
+191dc Plane 3 done
+191ed Error!!
+=INFO
+0 A giant alien battleship that fell to Earth in 1999, repaired and rebuilt by human hands. Its systems are built as separate blocks that can be moved, so that it can take on a shape to suit the situation. Its "Transformation" to fire the main gun is a special case: it becomes humanoid, which greatly shocked the Zentradi.
+1 The alien battleship that became the SDF-1 Macross held many secrets, known as OverTechnology. To make use of them, a program began to develop weapons for land, air and space, to be operated with the SDF-1. The VF-1 series can take three forms. This one, the Fighter, flies in air and in space, and can enter the atmosphere from orbit.
+2 This form was added in a hurry while the VF-1 was being developed. The GERWALK stands halfway between Fighter and Battroid. It was meant for taking off and landing like a VTOL, but its hovering proved to allow fast movement at low height. It tires the pilot less than the Battroid, and made the VF-1 more useful on the ground.
+3 Many things inside the fallen battleship showed that the aliens were giants. To face them, the UN Forces set out to develop humanoid weapons. The Battroid, one of the VF-1's forms, was born from that plan. Its strength is combat on the ground, such as hand-to-hand fighting.
+4 Gear developed to make up for the VF-1's thin armor. It was the first option made for the VF-1, and was delivered along with it. With the armor on, the VF-1 stays a Battroid and can't transform. It weighs about twice as much, but with its afterburners it can even hover over the ground.
+5 The VF-1 could be used in air and in space, but in space it burned so much propellant that it could act for just 3 minutes. It needed gear that gave it more time, agility and weapons, and still let it transform. The Super Pack is less sturdy than the armor, but its powerful engines made it more agile than anyone had planned.
+6 A variant of the Super Pack that carries a large twin-barreled beam cannon. Made to be stronger against enemy battle pods, it has the greatest firepower of the VF-1 series. But it takes much skill to use, and at worst could hit friends in a melee. As it must match the aircraft's sensors, only the VF-1S can carry it.
+7 Option parts for the VF-1, developed to carry anti-ship weapons and still transform. The project began as an improvement of the armor, and was finished later than the Super Pack, but met nearly all its first goals. Sadly, the extra weapons and fuel make it less agile, so that it needs escorts against enemy battle pods.
+8 Developed by the military as a pure space interceptor, and designed aboard the Macross on its voyage. The VF-X3 prototype was far superior to the VF-1 in space combat. But its inertia control was not good enough: it put a great strain on the pilots, and after many accidents the project was halted.
+9 The true successor to the VF-1, still under development. It is meant to fight in the atmosphere too, and to be sturdier and easier to maintain. A Fighter-only test craft was finished in 2009, and flew far better than the VF-1. Its transformation was still being developed, and it borrowed its weapons from the VF-1.
+10 A new battleship under construction in the UN Spacy's dock on the Moon. Many new ideas went into it so that it can operate alone for a long time. This made it about two sizes larger than the Macross, but Earth's technology kept the weight down. Its first captain is Misa Hayase, once chief operator of the Macross.
+11 The UN Spacy's latest tactical robot for melee, with inertia control, nicknamed "Steel Man". This is the first prototype, meant to be finished by 2028. The military wanted a machine that could stand up to giants hand to hand, so it has few guns, to save its power for melee. Its special moves are the "Hammer Punch" and "Hammer Kick".
+12 A completely new design meant to surpass the Valkyrie, with better protection and weapons. Its transformation is simpler too, so that more machines are ready for use at any time. Its main weapons are the micro-missiles built in all over its body.
+13 The flagship of the Boddole fleet, a fortress that also serves as a dock for ordinary battleships. All its systems are built around its supreme commander, Golg Boddole Zer. It is up to 600 km wide, 200 times the size of the Macross, which we humans thought huge. Most Zentradi weapons are disposable, but this ship can repair some damage.
+14 A large battleship used as flagship of the Zentradi branch fleets. It seems to be designed for long operations, and is far sturdier in combat than ordinary battleships. Its converging beam cannon takes up over half of the ship, which splits in two to fire it. It is meant for taking large mobile fortresses rather than for fighting ships.
+15 The backbone of the Zentradi forces. Its design varies a little with when it was built, but performance is much the same.
+16 A battleship for leading small fleets, built above all for assaults. It has special features, such as a bow that separates and becomes an atmospheric entry craft. But as it is so complex, it is often out of service.
+17 The most agile small ship in the Zentradi fleet. It mainly scouts, often sending out platoons of battle pods to find the enemy.
+18 One of the Zentradi arms factories found all over space, which supply an endless stream of weapons to the front. The work is done without a crew, and the factory is a fortress as well.
+19 The Zentradi's agile heavy bomber for attacking ships. Its main weapon is a converging beam cannon of the same kind as those of warships, and it is thought to be the smallest machine that can carry one. It is as agile as a battle pod, of course, and has ample anti-air weapons and armor.
+20 The standard battle pod of the Zentradi forces. Its simple systems let it reach the whole army, and it was standard issue for foot soldiers. But it had many faults, and those who used it complained of extreme fatigue. As it is easy to build, there are many variants, such as those armed with missiles.
+21 The Zentradi battle pod for officers. The factory that built it was destroyed, and even then it was very rarely seen. Its design fixes the faults of pods like the Regult, and it came with many weapons and variants.
+22 The main battle pod of the Zentradi forces. It was designed above all for agility and firepower, and is at its best in space. It is closer to powered armor than to a battle pod, and as its structure is fairly simple, few seem to have been scrapped because of breakdowns.
+23 Its official name is the mobile fortress Moruk Laplamiz, the counterpart of Golg Boddole Zer of the Zentradi forces. Moruk Laplamiz, the command unit at the center of its systems, is a giant living computer, and speaks for the will of all Meltran.
+24 A battleship for commanding mid-sized fleets, the counterpart of the Zentradi's Nupetiet-Vergnitzs. The largest ship in the Meltrandi fleet after the mobile fortress.
+25 A fast, agile medium gunship used by guard and scout units. With its abundance of thrust it moves like a space fighter, and the Zentradi forces are wary of it. The Macross, too, was made by rebuilding one of the variants of this ship.
+26 The most agile small ship in the Meltrandi fleet. It mainly scouts, often sending out platoons of battle pods to find the enemy.
+27 Like the Nousjadeul-Ger, a battle pod with the ideas of powered armor added. But it is used only by the female soldiers known as Meltrandi. The series puts great weight on agility, which makes up for its thin armor. Even among the Meltrandi, only a few units have it.
+=CRY
+0 Yahoo!
+1 Whoa, that was close!
+2 What?!
+3 Uh-oh!
+4 Kh... The rest is up to you!!
+5 Hikaru's senior and the ace pilot who leads the Skulls. As a youth he flew in Hikaru's father's aerobatic team, and acts like his big brother.
+6 Here we go!
+7 Look out!
+8 Not bad!
+9 Whoa!
+10 Kh... Please take over!
+11 A civilian stunt pilot before he enlisted, he won battle after battle and became leader of the Vermilions. Leads the Skulls after Focker's death.
+12 You won't get away!
+13 Heh, too slow!
+14 Whoaaa!
+15 Oh no!!
+16 I'm hit! Please take over!
+17 A pilot of the Vermilion Platoon. He shot down 7 enemy pods in his first battle, and all agree that he is a genius. Even the enemy fears his blue aircraft.
+18 Here I come!
+19 As if you could hit me!
+20 Not bad!
+21 I'm not done yet!!
+22 Sorry! Take over for me!!
+23 Once ace pilot of the Meltrandi and leader of their elite guard. Aboard the Macross she met Max, the man who had shot her down, and later became his wife.
+24 Here I gooo!!
+25 Whoops!
+26 Gwah!
+27 Oh nooo!
+28 Oh no! Please take over!
+29 A pilot of the Vermilion Platoon. A cheerful man whose skill does not match his big mouth, but hard to dislike. Often hit, he has always come back alive.
+30 Here we go!!
+31 Look out!!
+32 A direct hit?
+33 I'm hit!!
+34 It's no good! Please take over!
+35 A pilot of the Vermilion Platoon. Of striking skill, he downed 2 enemies in his first battle. Moved to the Skulls once back on Earth.
+36 All right, got you!
+37 Don't underestimate me!
+38 Not bad!
+39 This is nothing!
+40 Waaah! Take over for me!
+41 A pilot of the Brown Squadron who was at the academy with Hikaru. Later leader of the Scarlets. Known as one of the few female pilots.
+42 Heh, got you!
+43 Whoa, that was close!
+44 A little thing like this...!
+45 I'm not done yet!!
+46 Oh no! The rest is up to you!
+47 Commander of the Brown Squadron. Came to the UN Forces from Japan's Self-Defense Forces, and is a friend of Focker's since that war.
+48 Now, fire!!
+49 Did we dodge it?
+50 Whoa!
+51 Hrm, not yet!!
+52 Impossible!!
+53 First captain of the Macross, a brigadier general. As captain he faced many choices that were vital to humanity. It survived thanks to his decisions.
+54 Please hit!!
+55 Eek, that was close!
+56 You'll pay for that!
+57 I can't go on!
+58 Eeeeek!!
+59 First in her class at the academy, she became chief operator of the Macross, directing its fighters. Later captain of the Megaroad.
+60 Take this!
+61 Look out!
+62 Why, you!
+63 Kh... This is nothing!
+64 I'm hit! Please take over!
+65 |            Details unknown
+66 ~
+67 ~
+68 ~
+69 ~
+70 ~
+71 Won the Miss Macross contest and made her debut as an idol singer. Her songs moved both humans and giants, and helped to end the war.
+72 ~
+73 ~
+74 ~
+75 ~
+76 ~
+77 Commander of the 7018th Adoclas Fleet. The first alien to attack humanity, he came to take an interest in the "culture" of the Macross.
+78 ~
+79 ~
+80 ~
+81 ~
+82 ~
+83 Captain of the Zentradi soldiers on Britai's ship. In his Glaug, the battle pod for officers, he turns battlefields into seas of blood.
+84 ~
+85 ~
+86 ~
+87 ~
+88 ~
+89 |            Details unknown
+90 ~
+91 ~
+92 ~
+93 ~
+94 ~
+95 A student at St. Valencia Girls' Academy, saved by Hikaru on Earth. She lost the man she admired in a test flight, and sets out to be a pilot...
+96 ~
+97 ~
+98 ~
+99 ~
+100 ~
+101 Worked at Macrossnald's and hoped to be a star. Won a special prize at Miss Macross, but gave up her dream to follow Kei as a pilot.
+102 You won't get away!
+103 Heh, too slow!
+104 Whoaaa!
+105 Oh no!!
+106 I'm hit! Please take over!
+107 Works at the servicemen's club "Prometheus". A former pilot who helped develop the VF-X, she flies again after Focker's death.
+108 ~
+109 ~
+110 ~
+111 ~
+112 ~
+113 |            Details unknown
+=DOS MAC3.EXE
+4e Super Dimension Fortress Macross: scenarios
+3eb Could not load the resident data.
+537 Take out the disk and reset your PC.
+5e8 Game ended. Please reset your PC.
+5ef3 Overlapping:
+66f0  01H: invalid value in AL.
+677b  02H: file not found.
+681b  03H: invalid path name.
+689e  04H: no free file handles.
+6969  05H: access denied.
+6a0c  06H: invalid file handle.
+6ab7  12H: no matching file found.
+6b7a  0CH: invalid access mode.
+7204 The file list FILE.DEF was not found.
+=DOS MACROSS.EXE
+298 Program error:
+=DOS HAPPY.EXE
+1332 Write-protected disk!\r\n
+134d The drive isn't ready\r\n
+136e File not found\r\n
+138b Unknown disk error\r\n
+=DOS INSTALL.EXE
+432c \e[31mStart from the hard disk, then run the installer.\e[37m\n
+4372 The folder name is too long or not valid.\n
+43a6 Create the folder again, then restart the installer.\n
+43e4 Keep the folder as close to the root as possible.\n
+4422 \e[31mInstallation cancelled.\e[37m\n
+444a \e[31mYou can't install to this drive.\e[37m\n
+4478 \e[31mPlease start it again.\e[37m\n
+44a7 Installing to the hard disk\n\n
+44cc  Hard disk drive                  \e[43m%s\e[37m\n
+44fc  Hard disk folder                 \e[43m%s\e[37m\n
+452c Installation complete.\n
+4548 Go to drive \e[43m%s\e[37m,\n
+4570 then to the folder \e[43m%s\e[37m.\n\n
+45a5 \e[43m%s\e[37m  starts the game.\n
+45d0 In drive \e[36m%s\e[37m put \e[33mdisk %s\e[37m\n
+4604 In drive \e[36m%s\e[37m put \e[33mdisk %s\e[37m\n
+4638 and press any key.\n
+4650 \n\e[5;41mCopying...\n
+4676 \eM\e[37mCopied.
+4690 \nIs this right? (Y: yes / N: change / E: cancel)\n
+46c8 Change the drive number of the hard disk? (Y/N)\n
+4700 Drive number of the hard disk?\n
+4722 A: 1   B: 2   C: 3   D: 4   E: 5   F: 6   G: 7   H: 8   I: 9\n\n
+476b Hard disk number \e[42m%s\e[37m\n\n
+478d \nChange the folder to install to? (Y/N)\n\n
+47c7 Type the full folder name, starting with the \x5c\n
+47fb Up to 9 levels.\n
+4810 \n\e[31mDon't type the drive letter.\e[37m\n
+483b \n\e[31mThe folder name must start with the root sign \x5c\e[37m\n
+4884 \n\e[31mToo many folder levels.\e[37m\n

@@ -1,0 +1,61 @@
+# Chapter 4, Scramble Medusa
+=S04_ADV
+217 Barracks
+=S04_VIS
+2376 Impossible, am I...?
+=S04_EVN
+1339 Listen, Izuchi, don't push yourself too far. It'll all be for nothing if you die...
+1444 Yes. You be careful too, Major.
+1825 Zentradi
+1900 21 sqdn
+1975   Sink the 3 enemy
+2000   Nupetiet-Vergnitzs ships!
+4008 Hikaru told me about them. They say it's an army of nothing but women.
+=S04_R01
+475 My room's pretty bare compared to the Skipper's.
+=S04_R03
+1856 We've been asking Major Ijuin too, but he won't give us a good answer...
+2309 If you go in alone now, the odds of you coming back alive are zero!
+=S04_R04
+360 Yes, of course.
+1327 That's not what I came here to tell you...
+1406 Then what is it?
+1448 Tomorrow I'll be flying the VF-X3...
+1697 Why...? Why are you flying that demon plane, Leader?!
+1778 It's the only way to break through the enemy's lines and rescue Gina...
+1873 Don't! If you do that, you'll end up like Lyle...
+1968 Oh, the plane without wings?
+2358 I'm sorry. I was the one who asked Major Ijuin for it...
+2491 Do you really have to go out in that VF-X3?
+3579 Why does she have a picture of me there, and not Lieutenant Haskade?
+3991 Kei, did you see this photo?
+4051 N-no, I didn't...
+4101 Oh, good. I was afraid you had.
+4793 Actually, I've also... Hiromi, I...
+4883 But... what about Gina?
+5056 Gina made her debut as a singer. I realized that somebody like me shouldn't be at her side...
+5791 No, that's not true. I want to be with you, Kei.
+6408 I'm sorry, it was all my fault.
+6454 Please go home...
+=S04_R05
+1189 Oh, Kei!
+2355 Aah, I envy Gina, having somebody who cares about her so much.
+=S04_R06
+1549 Rianna, please let me fly the VF-X3 tomorrow!
+1814 You're here too, Major? Then that makes it easier...
+2059 I want to save Gina, Major. Please let me do it!
+2142 It must be nice to be young. Eh, Rianna...?
+2566 I am...
+2724 Listen, no sudden braking! Use its speed, and nothing else!
+2805 Thank you, Major.
+2863 Izuchi... Don't you die...
+3170 (It's nothing like ours, that's for sure. It smells nice. Is that lavender?)
+=S04_R07
+240 Hey, Kei!
+372 Well, come on in.
+1187 You've come to ask me for something, about rescuing Gina, haven't you?
+1318 Heheh, looks like I hit the mark.
+1496 You saw right through me.
+1520 I can't hide anything from you, Dee.
+1749 You were a test pilot too! You know better than anybody how dangerous it is!
+4327 You're the only one I can ask for something like this...

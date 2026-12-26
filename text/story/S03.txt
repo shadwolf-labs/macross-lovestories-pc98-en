@@ -1,0 +1,108 @@
+# Chapter 3, Mars Festival. Kei is a leader now: Hiromi and Doris say "Leader"
+=S03_ADV
+98 Central Plaza
+=S03_VIS
+609 Hurrying back toward the Earth, the Macross reached Saturn.
+669 Britai's fleet, close behind, had learned that|there were Micronians aboard the Macross,|and set out to find out more about them.
+811 In the battle, Hikaru Ichijyo of Vermilion|Platoon saved Lynn Minmay from an enemy in the|ship, but the two were trapped in a closed area.
+1009 So began a strange life for two. When they were|rescued, the media made a scandal of it,|and gossip made them famous overnight.
+1201 To cheer her up, Hikaru took Minmay into space.|The enemy found them, and captured them along|with Focker and the others who came after them.
+1722 Operations Room
+1881 Major! Please ask for a rescue team, quickly!
+1921 We know they're being held in there!!
+2000 ...Lieutenant, I know how you feel, but this all began with Lieutenant Ichijyo acting on his own...
+2479 Major Ijuin, I have an idea.
+2631 A surprise attack by a bomber squadron... could be our chance to rescue the prisoners!
+2817 I'm asking you too, Major!
+2904 Me too, sir! Please!
+3323 ...I see... Very well.
+3357 You have my permission to form a bomber squadron.
+4545 None of you did anything wrong...
+4648 That's right. Don't blame yourselves.
+4798 Now it's up to you to carry on for Roy and Hikaru...
+5212 No... it's not your fault...
+6387 Dee, Max! Please report to the Macross for me!
+7477 Dee, Max, hold Izuchi back! Bring him here, even if you have to drag him!!
+=S03_C04
+3413 That's Central Park for you. Nothing but couples.
+3656 Sorry that it's only me you're with.
+3720 Don't worry. You're a lot better than the wimps around here!
+=S03_C07
+1038 Come to think of it, Gina used to work here, didn't she?
+4283 I'll have a coffee and pancakes.
+=S03_C08
+96 BAMBOO HOUSE
+1648 You're so good at this, Leader!
+1728 And we're not on duty, so don't call me Leader, okay?
+4019 I've known nothing but the military since I left high school...
+4342 Oh, it's you, Shammy.
+4591 You're asking me that now? I'm a platoon leader, you know!
+4792 What about you, Shammy? Are you used to air traffic control yet?
+5114 I'm going to be a fine leader, like Hikaru and Major Focker.
+5767 And today you're with another girl?
+6130 Oh, come on, tell me!
+6849 Well, you're a leader now, so have your fun with the girls, but don't overdo it.
+7441 I hear you've become a leader. That's wonderful, what a promotion!
+8017 BAMBOO HOUSE
+=S03_C10
+1095 Only our Leader would know a place like this!
+1172 Yeah, Rianna used to work here.
+1496 Do you like it?
+1582 It's the first time I've ever had food this good!
+1827 Huh, I never thought you'd know such a stylish place.
+1914 Rianna used to work here.
+2252 Yeah, it's the best! I've never had food this good!
+3219 So you're here too, Major.
+3383 Well? Are you beginning to see how hard it is to have people under you?
+4897 -
+=S03_C11
+778 Come to think of it, weren't you in Brown Platoon too, Dee?
+877 Afraid not. I'm getting the new Scarlet Platoon.
+1088 So you're a leader now too, Dee. Let's both keep up the good work!
+1401 Hiromi, you and I are leader and subordinate now.
+1445 So when we're on duty, I'll drop the "Miss" and just call you "Hiromi".
+2028 Happy about what?
+3254 I'm still pretty much a rookie myself, and here I am being your leader...
+3483 Heehee, I don't care how good a pilot my leader is.
+3717 VF-X3
+3728 SDP-1
+5028 That's the plane Lieutenant Haskade was testing...
+5382 The Stampede option. So I finally get to fly it.
+5531 Doris! I'm your leader, so don't just call me "Kei"!
+5640 Teehee, sorry, Kei... I mean, Leader!
+5902 From now on, Hiromi flies number two, and Doris flies number three.
+=S03_C12
+418 Honestly, in times like these, putting on a show just because we've reached Mars... Don't you think that's crazy?
+552 We've finally made it close to Earth. They say it's to give the people of the Macross hope.
+780 All we have to do is pull off this aerobatic flight, right?
+975 MBS Main Hall
+1070 That was the aerobatic flight of Vermilion|Platoon, led by the UN Forces' ace pilot,|Second Lieutenant Maximilian Jenius!!
+1244 And next, on stage, our new idol, Miss Gina Perona!
+2653 You really wanted to join the aerobatics too, didn't you, Leader?
+3476 You think so? Is it really all right to make merry like this in such serious times...?
+3705 You're right. I was so taken with the show that I forgot...
+4570 Yeah. If the enemy attacked us now, what would the military do?
+4987 Gina's got it hard too, having to sing for the military.
+5136 Max and the others get to do aerobatics. If I hadn't been made a leader, I'd be up there too...
+5314 Is another Valkyrie squadron flying besides Max's?
+7291 MBS Main Hall
+=S03_EVN
+381 Skull, Brown and Vermilion Platoons, stand by for takeoff, pleeease!!
+476 Brown Leader, roger!
+607 Vermilion Leader, roger!
+836 10
+858 11 sqdn
+878 17 sqdn
+964   defend the Macross for 10 turns!
+=S03_R01
+2602 Did you join the military because of what happened to Lieutenant Haskade?
+4955 My room's pretty bare compared to the Skipper's.
+6151 What brings you here, Major?
+6287 As of today, you are transferred from Vermilion Platoon to Brown Platoon.
+6382 Brown Platoon?
+6406 Does that mean I'm under you, Major?
+6468 No... You will be commanding Brown Platoon.
+7144 I'm still inexperienced, but I'll do my best. I look forward to learning from you, sir.
+7239 Major, why are the people under me women?
+9459 But Hiromi and Doris from Macrossnald's have joined up too, so I've got my hands full.
+9707 Hmph! Oh, look at the time!

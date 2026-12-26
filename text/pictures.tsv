@@ -1,0 +1,35 @@
+# Words drawn in pictures. Picture <tab> place (see tools/labels.py) <tab> English, / = new line
+TAC_MENU.OZM	move	MOVE
+TAC_MENU.OZM	attack	ATTACK
+TAC_MENU.OZM	tactics	TACTIC
+TAC_MENU.OZM	battle	BATTLE
+TAC_MENU.OZM	launch	LAUNCH
+TAC_MENU.OZM	refit	REFIT
+TAC_MENU.OZM	formation	FORM
+TAC_MENU.OZM	system	SYSTEM
+TAC_MENU.OZM	squads	SQUADS
+TAC_MENU.OZM	music	MUSIC
+TAC_MENU.OZM	play	PLAY
+TAC_MENU.OZM	stop	STOP
+TAC_MENU.OZM	screen	SCREEN
+TAC_MENU.OZM	detail	DETAIL
+TAC_MENU.OZM	simple	SIMPLE
+TAC_MENU.OZM	disk	DISK
+TAC_MENU.OZM	save	SAVE
+TAC_MENU.OZM	load	LOAD
+TAC_MENU.OZM	end	EXIT
+TAC_MENU.OZM	transform	SHIFT
+TAC_MENU.OZM	end turn	END/TURN
+STR_MENU.OZM	repair	REPAIR
+STR_MENU.OZM	build	BUILD
+STR_MENU.OZM	supplies	SUPPLY
+STR_MENU.OZM	aircraft	CRAFT
+STR_MENU.OZM	develop	RE-/SEARCH
+STR_MENU.OZM	city	CITY
+STR_MENU.OZM	weapons	WEAPON
+STR_MENU.OZM	industry	WORKS
+STR_MENU.OZM	end	EXIT
+TITLE0.OZM	credit 1	Translation by
+TITLE0.OZM	credit 2	shadwolf-labs
+TITLE1.OZM	credit 1	Translation by
+TITLE1.OZM	credit 2	shadwolf-labs

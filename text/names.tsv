@@ -1,0 +1,476 @@
+# group	Japanese	English	mark (? = spelling is my reading, no outside source; ! = please look at this one)	remark
+PEOPLE	一条　輝	Hikaru Ichijyo		hero of the first story
+PEOPLE	早瀬　未沙	Misa Hayase
+PEOPLE	リン・ミンメイ	Lynn Minmay
+PEOPLE	リン・カイフン	Lynn Kaifun
+PEOPLE	ロイ・フォッカー	Roy Focker
+PEOPLE	マクシミリアン・ジーナス	Maximilian Jenius		"Max Jenius" in battle lists (16 letters)
+PEOPLE	柿崎　速雄	Hayao Kakizaki
+PEOPLE	クローディア・ラサール	Claudia La Salle
+PEOPLE	グローバル艦長	Captain Global		full name Bruno J. Global
+PEOPLE	シャミー・ミリオム	Shammy Milliome
+PEOPLE	キム・キャビロフ	Kim Kabirov
+PEOPLE	ヴァネッサ・レイアード	Vanessa Laird
+PEOPLE	ミリア・ジーナス	Milia Jenius		before that Milia 639
+PEOPLE	ジャミス・メリン	Jamis Merin		star, favourite of the Miss Macross contest
+STORY2	出智　圭	Kei Izuchi		hero of the second story; the game itself spells out the reading "Izuchi Kei"
+STORY2	ジーナ・ペローナ	Gina Perona	?	heroine
+STORY2	佐伯　ひろみ	Hiromi Saeki		heroine
+STORY2	ドリス・グラバース	Doris Gravers	?	heroine
+STORY2	ディー・ヴァーミル	Dee Vermil	?	pilot
+STORY2	リアンナ・レーシッチ	Rianna Lesich	?	pilot, works at the disco; the original once writes シーレッチ by mistake
+STORY2	伊集院　義一	Giichi Ijuin	?	Kei's commander; 義一 could also be read Yoshikazu
+STORY2	ライル・ハスケード	Lyle Haskade	?	"Lyle" as in Eternal Love Song
+STORY2	オリビエ・パーカー	Olivier Parker	?
+STORY2	エーリッヒ・ラインダース	Erich Reinders	?
+ENEMY	ゼントラーディ	Zentradi		the people; one man: Zentran
+ENEMY	メルトランディ	Meltrandi		the people; one woman: Meltran
+ENEMY	ゴル・ボドルザー	Golg Boddole Zer		"Boddole Zer" as in Eternal Love Song
+ENEMY	モルク・ラプラミズ	Moruk Laplamiz
+ENEMY	ブリタイ7018	Britai 7018
+ENEMY	エキセドル4970	Exsedol 4970
+ENEMY	カムジン03350	Kamjin 03350		as in Eternal Love Song
+ENEMY	ミリア639	Milia 639
+ENEMY	ゲオルグ３５９４	Georg 3594	?
+ENEMY	デワントン3665	Dewanton 3665	?	the battle list says 3565, the story 3665: we use 3665 in both
+ENEMY	ワレラ25258	Warera 25258
+ENEMY	ロリー28356	Rori 28356		"Loli" in the Compendium; Rori by the user's choice
+ENEMY	コンダ88333	Conda 88333
+ENEMY	ミリア・レン・ティン・ナン	Milia Ren Tin Nan	?	said once, in the Zentradi manner
+TERM	マイクローン	Micronian		as in Eternal Love Song
+TERM	プロトカルチャー	Protoculture
+TERM	デ・カルチャ	Deculture		as in Eternal Love Song
+TERM	ヤック	Yack		as in Eternal Love Song
+TERM	バルキリー	Valkyrie
+TERM	ファイター / ガウォーク / バトロイド	Fighter / GERWALK / Battroid
+TERM	統合軍	UN Forces
+TERM	統合宇宙軍	UN Spacy		the usual Macross name of the space force
+TERM	統合戦争	UN Wars
+TERM	フォールド	fold		travel faster than light
+TERM	ピンポイントバリア	pinpoint barrier
+TERM	反応弾	reaction missile
+TERM	スカル・リーダー	Skull Leader
+TERM	ミス・マクロス	Miss Macross
+TERM	小白竜	Little White Dragon		Minmay's kung-fu film
+TERM	愛・おぼえていますか	Do You Remember Love?		the song
+SHORT	未沙	Misa
+SHORT	クローディア	Claudia
+SHORT	柿崎	Kakizaki
+SHORT	ミンメイ	Minmay
+SHORT	ひろみ	Hiromi
+SHORT	ジーナ	Gina
+SHORT	ドリス	Doris
+SHORT	ディー	Dee
+SHORT	リアンナ	Rianna
+SHORT	義一	Giichi
+SHORT	ライル	Lyle
+SHORT	マックス	Max
+SHORT	ミリア	Milia
+SHORT	ヴァネッサ	Vanessa
+SHORT	キム	Kim
+SHORT	シャミー	Shammy
+SHORT	フォッカー	Focker
+SHORT	圭	Kei
+SHORT	輝	Hikaru
+SHORT	グローバル准将	General Global
+SHORT	ボドルザー	Boddole Zer
+SHORT	ブリタイ司令	Commander Britai
+SHORT	リアンナ・シーレッチ	Rianna Lesich
+SHORT	ディーヴァーミル	Dee Vermil
+SHORT	伊集院義一	Giichi Ijuin
+SHORT	アルバイト	Part-timer
+SHORT	ウエイトレス	Waitress
+SHORT	司会者	Host
+SHORT	観客	Audience
+SHORT	ホステス	Hostess
+SHORT	店員	Shop Clerk
+SHORT	映画監督	Film Director
+SHORT	記者団	Reporters
+SHORT	アナウンス	Announcement
+SHORT	ゼントラーディ兵士	Zentran Soldier
+SHORT	ゼントラーディ兵	Zentran Soldier
+SHORT	メルトランディ兵士	Meltran Soldier
+SHORT	メルトランディ兵	Meltran Soldier
+LOCATION	マクロス	Macross
+LOCATION	アームド０１	ARMD-01		carrier docked to the Macross
+LOCATION	プロメテウス	Prometheus
+LOCATION	メガロード	Megaroad
+LOCATION	マクロス・シティ	Macross City
+LOCATION	南アタリア	South Ataria		"S. Ataria" on the battle map (10 letters)
+LOCATION	カッシーニ	Cassini		region at Saturn
+LOCATION	コマンドオフィス	Command Office
+LOCATION	士官食堂	Officers' Mess
+LOCATION	軍人クラブ	Military Club
+LOCATION	中央公園	Central Park
+LOCATION	展望台	Observation Deck
+LOCATION	喫茶店	Café		written "Cafe" in the game
+LOCATION	ファーストフード	Fast Food
+LOCATION	ゲームセンター	Arcade
+LOCATION	映画館	Cinema
+LOCATION	ディスコ	Disco
+LOCATION	格納庫	Hangar
+LOCATION	マクロスナルド	Macrossnald's		burger shop, a joke on McDonald's
+LOCATION	バリエーション	Variation		the café
+LOCATION	バンブーハウス	Bamboo House		the disco
+LOCATION	エストカープ	Estcarp	?	a shop
+LOCATION	聖バレンシア女学院	St. Valencia Girls' Academy	?	the girls' school
+LOCATION	ＭＢＳ	MBS		Macross Broadcasting Station
+CHOICE	輝の部屋	Hikaru's Room
+CHOICE	フォッカーの部屋	Focker's Room
+CHOICE	圭の部屋	Kei's Room
+CHOICE	ひろみの部屋	Hiromi's Room
+CHOICE	ディーの部屋	Dee's Room
+CHOICE	ドリスの部屋	Doris's Room
+CHOICE	リアンナの部屋	Rianna's Room
+CHOICE	洋品店	Boutique
+CHOICE	艦橋	Bridge
+CHOICE	見る	Look
+CHOICE	話す	Talk
+CHOICE	移動する	Go
+CHOICE	移動	Go
+CHOICE	ゲームをする	Play a Game
+CHOICE	ゲームする	Play a Game
+CHOICE	宇宙	Space
+CHOICE	注文する	Order
+CHOICE	外に出る	Go Out
+CHOICE	機能	System
+CHOICE	電話	Phone
+CHOICE	睡眠	Sleep
+CHOICE	格納庫内	Hangar
+CHOICE	店内	The Place
+CHOICE	窓の外	Window
+CHOICE	室内	The Room
+CHOICE	公園内	The Park
+CHOICE	Ａセット	Set A
+CHOICE	Ｂセット	Set B
+CHOICE	Ｃセット	Set C
+CHOICE	コーヒー	Coffee
+CHOICE	ケーキセット	Cake Set
+CHOICE	チョコパフェ	Choco Parfait
+EPISODE	ＥＰＳＯＤＥ．1	EPISODE 1
+EPISODE	ＥＰＳＯＤＥ．2	EPISODE 2
+EPISODE	ＥＰＳＯＤＥ．3	EPISODE 3
+EPISODE	ＥＰＳＯＤＥ．4	EPISODE 4
+EPISODE	ＥＰＳＯＤＥ．5	EPISODE 5
+EPISODE	ＥＰＳＯＤＥ．6	EPISODE 6
+EPISODE	ＥＰＳＯＤＥ．7	EPISODE 7
+EPISODE	ＥＰＳＯＤＥ．8	EPISODE 8
+EPISODE	ＥＰＳＯＤＥ．9	EPISODE 9
+EPISODE	ＥＰＳＯＤＥ．10	EPISODE 10
+EPISODE	ブービー・トラップ	Booby Trap
+EPISODE	ファースト・コンタクト	First Contact
+EPISODE	ヤング・ライバル	Young Rival
+EPISODE	ブロークン・ハート	Broken Heart
+EPISODE	ラブ・コンサート	Love Concert
+EPISODE	ビッグ・エスケープ	Big Escape
+EPISODE	マーズ・フェスティバル	Mars Festival
+EPISODE	スクランブル・メデューサ	Scramble Medusa
+EPISODE	マクロス・アタック	Macross Attack
+EPISODE	トランス・フォーメーション	Transformation
+EPISODE	リン・ミンメイ	Lynn Minmay
+EPISODE	メッセンジャー	Messenger
+EPISODE	愛・おぼえていますか	Do You Remember Love?
+EPISODE	カウントダウン	Countdown
+EPISODE	ジーナ・ペローナ	Gina Perona	?
+EPISODE	テストパイロット	Test Pilot
+RANK	准将	Br. Gen.
+RANK	大佐	Colonel
+RANK	中佐	Lt. Col.
+RANK	少佐	Major
+RANK	大尉	Captain
+RANK	中尉	1st Lt.
+RANK	少尉	2nd Lt.
+RANK	軍曹	Sergeant
+RANK	伍長	Corporal
+RANK	艦隊司令	Admiral		fleet commander
+RANK	記録参謀	Recorder		Exsedol's post
+RANK	親衛隊長	Gd. Cdr.		commander of the guard
+RANK	総司令	Sup.Cdr.		supreme commander
+RANK	親衛隊	Guard
+RANK	艦長	Captain		of a ship
+RANK	中隊長	Sqn Ldr		squadron leader
+RANK	一般兵	Soldier
+RANK	民間人	Civilian
+SQUAD	SDF-1 マクロス	SDF-1 Macross
+SQUAD	ｽｶﾙｽﾞ	Skulls
+SQUAD	ﾌﾞﾗｯｸ･ｴｲｾｽ	Black Aces
+SQUAD	ﾌﾞﾙｰ･ﾗﾝｻｰｽﾞ	Blue Lancers
+SQUAD	ｴﾝｼﾞｪﾙ･ﾗｲﾀﾞｰｽﾞ	Angel Riders
+SQUAD	ﾌﾞﾗｳﾝ･ﾎｰｸｽ	Brown Hawks
+SQUAD	ﾛｰｽﾞ･ﾀﾞﾝｻｰｽﾞ	Rose Dancers
+SQUAD	ｱﾎﾟﾛ･ｽﾀｰｽﾞ	Apollo Stars
+SQUAD	ﾗｲﾃﾞｨｰﾝ･ﾊﾞｰｽﾞ	Raideen Birds	?
+SQUAD	ｽｶｰﾚｯﾄ･ｺﾒｯﾂ	Scarlet Comets
+SQUAD	ｸﾞﾘｰﾝ･ｱﾛｰｽﾞ	Green Arrows
+SQUAD	ﾌﾞﾗｳﾝﾎｰｸｽ	Brown Hawks
+SQUAD	SDF-2 ﾒｶﾞﾛｰﾄﾞ	SDF-2 Megaroad
+SQUAD	ｶﾑｼﾞﾝ隊	Kamjin's Unit
+SQUAD	青い風隊	Blue Wind Unit
+SQUAD	ﾘｶﾞｰﾄﾞ隊	Regult Unit
+SQUAD	ﾘｶﾞｰﾄﾞLMC隊	Regult LMC Unit
+SQUAD	ﾘｶﾞｰﾄﾞHMC隊	Regult HMC Unit
+SQUAD	ｸﾞﾗｰｼﾞ隊	Glaug Unit
+SQUAD	ﾇｰｼﾞｬﾃﾞﾙ･ｶﾞ-隊	Nousjadeul Unit
+SQUAD	ｹﾙ･ｶﾘｱ隊	Quel-Quallie Unit
+SQUAD	ｺﾞﾙ･ﾎﾞﾄﾞﾙｻﾞｰ	Golg Boddole Zer
+SQUAD	ｹﾞｵﾙｸﾞ分岐艦隊	Georg Branch Fleet	?
+SQUAD	ﾌﾞﾘﾀｲ艦隊	Britai's Fleet
+SQUAD	ｾﾞﾝﾄﾗｰﾃﾞｨ艦隊	Zentradi Fleet
+SQUAD	ﾐﾘｱ隊	Milia's Unit
+SQUAD	ｸｱﾄﾞﾗﾝ･ﾛｰ隊	Queadluun Unit
+SQUAD	ﾓﾙｸ･ﾗﾌﾟﾗﾐｽﾞ	Moruk Laplamiz
+SQUAD	親衛隊	Elite Guard
+SQUAD	ﾒﾙﾄﾗﾝﾃﾞｨ艦隊	Meltrandi Fleet
+PILOT	ﾌﾞﾙｰﾉ･J･ｸﾞﾛｰﾊﾞﾙ	Bruno Global
+PILOT	ﾛｲ･ﾌｫｯｶｰ	Roy Focker
+PILOT	一条　輝	Hikaru Ichijyo
+PILOT	ﾏｸｼﾐﾘｱﾝ･ｼﾞｰﾅｽ	Max Jenius
+PILOT	柿崎 速雄	Hayao Kakizaki
+PILOT	ﾐﾘｱ･ｼﾞｰﾅｽ	Milia Jenius
+PILOT	ﾏﾙｺｽ･ﾏｲﾔｰ	Marcos Meyer	?
+PILOT	ﾌﾚｯﾄﾞ･ﾍﾞﾝﾄﾞﾙﾄﾝ	Fred Bendleton	?
+PILOT	ｹﾝ･ﾏｸﾞﾘﾌ	Ken McGriff	?
+PILOT	ﾚｲﾉｰｿ･ﾏﾆｸｰﾙ	Reynoso Manicour	?
+PILOT	ﾀｷ･ﾛｽﾏﾝ	Taki Rossman	?
+PILOT	ﾓﾘｽ･ｲﾘｭｰｼｭﾝ	Morris Illusion	?
+PILOT	ｸﾞﾚｯｸﾞ･ﾗﾝｶｽﾀｰ	Gregg Lancaster	?
+PILOT	ｾﾙﾘｱ･ﾗｲﾅﾙ	Selria Rinal	?
+PILOT	ｼﾞｬｽﾃｨﾝ･ﾎﾞｰｸﾞﾅｲﾝ	Justin Borgnine	?
+PILOT	ｱﾝﾄﾆｵ･ﾃﾞｭﾏ	Antonio Dumas	?
+PILOT	ﾄｰﾏｽ･ｸﾞﾘﾌｨｰ	Thomas Griffey	?
+PILOT	ｼﾝﾌﾟｿﾝ･ﾆｰﾄﾞ	Simpson Need	?
+PILOT	伊集院 義一	Giichi Ijuin	?
+PILOT	ﾗｲﾙ･ﾊｽｹｰﾄﾞ	Lyle Haskade	?
+PILOT	ﾃﾞｨｰ･ｳﾞｧｰﾐﾙ	Dee Vermil	?
+PILOT	出智 圭	Kei Izuchi
+PILOT	ﾘｱﾝﾅ･ﾚｰｼｯﾁ	Rianna Lesich	?
+PILOT	佐伯ひろみ	Hiromi Saeki
+PILOT	ﾄﾞﾘｽ･ｸﾞﾗﾊﾞｰｽ	Doris Gravers	?
+PILOT	ｸﾘｽﾁｰﾅ･ﾌﾚｯﾁｬｰ	C. Fletcher		Christina
+PILOT	ﾌﾘｰﾀﾞ･ｴｯｼｪﾝﾊﾞｯﾊ	F. Eschenbach		Frieda
+PILOT	ｱﾘｱｰﾅ･ﾋﾞｼﾝｽｷｰ	Ariana Vishinsky	?
+PILOT	ｼﾝﾃﾞｨ･ﾌﾞﾗｳﾝ	Cindy Brown
+PILOT	ﾔﾝ･ﾙｳ	Yan Lu	?
+PILOT	ﾀﾞｸﾞﾗｽ･ﾗｲﾅﾙ	Douglas Rinal	?
+PILOT	ﾌﾞﾗｲｱﾝ･ﾗｲﾅﾙ	Brian Rinal	?
+PILOT	ｱｰﾏﾝﾄﾞ･ｹﾞﾊﾟｰﾄﾞ	Armand Gephard	?
+PILOT	ﾛｯｷｰ･ｶｰｸﾗﾝﾄﾞ	Rocky Kirkland
+PILOT	ｵﾘﾋﾞｴ･ﾅｲﾏﾝ	Olivier Nyman	?
+PILOT	ﾃﾘｰ･ﾒｲﾔｰ	Terry Mayer
+PILOT	ｼﾞｮｾﾌ･ｳｲﾘｱﾑｽ	Joseph Williams
+PILOT	ｱﾏﾝﾀﾞ･ﾊｼｰﾅ	Amanda Hasina	?
+PILOT	ﾘﾘｰ･ﾄﾏｰｻｰ	Lily Tomaser	?
+PILOT	ﾐｼｪｰﾙ･D･ｱﾝﾀﾞｰｿﾝ	M. D. Anderson		Michelle
+PILOT	ﾊﾘｽ･ｳｲﾝｻﾞｰ	Harris Winzer	?
+PILOT	ｴｳﾅｽ･ﾍﾞｲﾝﾀﾞｰ	Eunas Vainder	?
+PILOT	ﾄﾞﾘｰﾑ･ﾚｲﾉｰｿ	Dream Reynoso	?
+PILOT	ﾀﾞｸﾞ･ｽﾀｲﾅｰ	Doug Steiner
+PILOT	ｳﾞｫﾙｸ･ﾌﾗｲ	Volk Frei	?
+PILOT	ﾀﾞﾆｰ･ｳｲﾘｱﾑｽ	Danny Williams
+PILOT	ｳｲﾝ･ﾙｯﾃﾝ	Win Rutten	?
+PILOT	ﾎｰｸ･ﾌｧｰﾅｽ	Hawk Furness	?
+PILOT	ﾋｸｿﾝ･ｴｰｽ	Hickson Ace	?
+PILOT	早瀬 未沙	Misa Hayase
+PILOT	ｺﾞﾙ･ﾎﾞﾄﾞﾙｻﾞｰ	Golg Boddole Zer
+PILOT	ｹﾞｵﾙｸﾞ3594	Georg 3594	?
+PILOT	ﾌﾞﾘﾀｲ7018	Britai 7018
+PILOT	ｶﾑｼﾞﾝ03350	Kamjin 03350
+PILOT	ﾜﾚﾗ25258	Warera 25258
+PILOT	ﾛﾘｰ28356	Rori 28356
+PILOT	ｺﾝﾀﾞ88333	Conda 88333
+PILOT	ｾﾞﾝﾄﾗｰﾃﾞｨ兵	Zentran Soldier
+PILOT	ｾﾞﾝﾄﾗｰﾃﾞｨ艦長	Zentran Captain
+PILOT	ﾓﾙｸ･ﾗﾌﾟﾗﾐｽﾞ	Moruk Laplamiz
+PILOT	ﾐﾘｱ639	Milia 639
+PILOT	ﾃﾞﾜﾝﾄﾝ3565	Dewanton 3665	?
+PILOT	ﾒﾙﾄﾗﾝﾃﾞｨ兵	Meltran Soldier
+PILOT	ﾒﾙﾄﾗﾝﾃﾞｨ中隊長	Meltran Leader
+PILOT	ﾒﾙﾄﾗﾝﾃﾞｨ艦長	Meltran Captain
+UNIT	ﾊﾞﾙｷﾘｰ･ﾌｧｲﾀｰ	Valkyrie Fighter
+UNIT	ﾊﾞﾙｷﾘｰ･ｶﾞｳｫｰｸ	Valkyrie GERWALK
+UNIT	ﾊﾞﾙｷﾘｰ･ﾊﾞﾄﾛｲﾄﾞ	Valkyrie Battroid
+UNIT	ｽｰﾊﾟｰ･ﾊﾞﾙｷﾘｰ･ﾌｧｲﾀｰ	Super Fighter
+UNIT	ｽｰﾊﾟｰ･ﾊﾞﾙｷﾘｰ･ｶﾞｳｫｰｸ	Super GERWALK
+UNIT	ｽｰﾊﾟｰ･ﾊﾞﾙｷﾘｰ･ﾊﾞﾄﾛｲﾄﾞ	Super Battroid
+UNIT	ｽﾄﾗｲｸ･ﾊﾞﾙｷﾘｰ･ﾌｧｲﾀｰ	Strike Fighter
+UNIT	ｽﾄﾗｲｸ･ﾊﾞﾙｷﾘｰ･ｶﾞｳｫｰｸ	Strike GERWALK
+UNIT	ｽﾄﾗｲｸ･ﾊﾞﾙｷﾘｰ･ﾊﾞﾄﾛｲﾄﾞ	Strike Battroid
+UNIT	ｽﾀﾝﾋﾟｰﾄﾞ･ﾊﾞﾙｷﾘｰ･ﾌｧｲﾀｰ	Stampede Fighter
+UNIT	ｽﾀﾝﾋﾟｰﾄﾞ･ﾊﾞﾙｷﾘｰ･ﾊﾞﾄﾛｲﾄﾞ	Stampede Battroid
+UNIT	ｱｰﾏｰﾄﾞ･ﾊﾞﾙｷﾘｰ	Armored Valkyrie
+UNIT	ｽﾀｰ･ｸﾙｾｲﾀﾞｰ･ﾌｧｲﾀｰ	Crusader Fighter
+UNIT	ｽﾀｰ･ｸﾙｾｲﾀﾞｰ･ﾊﾞﾄﾛｲﾄﾞ	Crusader Battroid
+UNIT	ﾊﾞﾙｷﾘｰ	Valkyrie
+UNIT	ﾘｶﾞｰﾄﾞ	Regult
+UNIT	小型ﾐｻｲﾙ装備型ﾘｶﾞｰﾄﾞ	Light Msl. Regult
+UNIT	大型ﾐｻｲﾙ装備型ﾘｶﾞｰﾄﾞ	Heavy Msl. Regult
+UNIT	ｸﾞﾗｰｼﾞ	Glaug
+UNIT	ﾇｰｼﾞｬﾃﾞﾙ･ｶﾞｰ	Nousjadeul-Ger
+UNIT	ｹﾙ･ｶﾘｱ	Quel-Quallie
+UNIT	ｸｱﾄﾞﾗﾝ･ﾛｰ	Queadluun-Rau
+UNIT	ﾏｸﾛｽ	Macross
+UNIT	ｺﾞﾙ･ﾎﾞﾄﾞﾙｻﾞｰ	Golg Boddole Zer
+UNIT	ﾉﾌﾟﾃｨ･ﾊﾞｶﾞﾆｽ5631	Nupetiet-Vergnitzs 5631		Macross Compendium
+UNIT	ｹｱﾄﾞｳﾙ･ﾏｸﾄﾞﾐﾗ10107	Queadol-Magdomilla		its number 10107 does not fit
+UNIT	ｽｳﾞｧｰﾙ･ｻﾗﾝ	Thuverl-Salan
+UNIT	ﾋﾟｹｯﾄ艦	Picket Ship
+UNIT	ﾓﾙｸ･ﾗﾌﾟﾗﾐｽﾞ	Moruk Laplamiz
+UNIT	大型戦艦	Large Battleship
+UNIT	中型砲艦	Medium Gunship
+UNIT	ﾒｶﾞﾛｰﾄﾞ	Megaroad
+UNIT	工場衛星	Factory Satellite
+TYPE	基幹艦隊旗艦	Main Flagship
+TYPE	中型艦隊旗艦	Mid Flagship
+TYPE	指揮用戦艦	Command Ship
+TYPE	標準戦艦	Std Battleship
+TYPE	斥候艦	Scout Ship
+TYPE	艦隊旗艦	Fleet Flagship
+TYPE	機動要塞	Mobile Fort
+WEAPON	長距離誘導弾	Guided Missile
+WEAPON	対艦ﾐｻｲﾙ	AntiShip Missile
+WEAPON	対艦大型反応弾	Reaction Missile
+WEAPON	大型ﾐｻｲﾙﾎﾟｯﾄﾞ	Hvy. Missile Pod
+WEAPON	小型ﾐｻｲﾙﾎﾟｯﾄﾞ	Lt. Missile Pod
+WEAPON	ﾊﾞｽﾀｰ･ｷｬﾉﾝ	Buster Cannon
+WEAPON	対空ﾃﾞｽﾄﾛｲﾄﾞ	AA Destroid
+WEAPON	対艦ﾏｰﾍﾞﾘｯｸﾐｻｲﾙ	Maverick Missile
+WEAPON	長距離ﾐｻｲﾙ	LR Missile
+WEAPON	誘導収束ﾋﾞｰﾑ砲	Converging Beam
+WEAPON	対空ﾐｻｲﾙﾗﾝﾁｬｰ	AA Missiles
+WEAPON	長距離ﾋﾞｰﾑ砲	LR Beam Gun
+WEAPON	艦首主砲	Main Bow Gun
+WEAPON	ｱｰﾑﾄﾞ･ｱﾀｯｸ	ARMD Attack
+WEAPON	対空ﾚｰｻﾞｰ	Anti-Air Laser
+WEAPON	ｶﾞﾝﾎﾟｯﾄﾞ	Gun Pod
+WEAPON	ﾏｲｸﾛﾐｻｲﾙﾎﾟｯﾄﾞ	Micro-Missiles
+WEAPON	ﾋﾞｰﾑｷｬﾉﾝ	Beam Cannon
+WEAPON	荷電粒子ﾋﾞｰﾑｷｬﾉﾝ	Particle Beam
+WEAPON	35mmｶﾞﾄﾘﾝｸﾞ砲	35mm Gatling Gun
+WEAPON	ﾐｻｲﾙｸﾗｽﾀｰ	Missile Cluster
+WEAPON	ｸﾞﾚﾈｰﾄﾞ･ｸﾗｯｼｬｰ	Grenade Crusher
+WEAPON	高速徹甲ｸﾗｯｼｬｰ	HVAP Crusher		high-velocity armour-piercing
+WEAPON	大型ﾊﾝﾄﾞｸﾞﾚﾈｰﾄﾞ	Heavy Grenade
+WEAPON	荷電粒子ﾗﾝﾁｬｰ	Particle Gun
+WEAPON	ｸﾞﾚﾈｰﾄﾞﾗﾝﾁｬｰ	Grenade Launcher
+WEAPON	赤外線ﾚｰｻﾞｰ	Infrared Laser
+WEAPON	ﾐｻｲﾙ･ﾌｧﾗﾝｸｽ	Missile Phalanx
+WEAPON	ﾋﾞｰﾑﾗﾝﾁｬｰ	Beam Launcher
+WEAPON	ﾋﾞｰﾑ砲	Beam Gun
+WEAPON	ﾚｰｻﾞｰ対人機銃	Anti-Pers. Laser
+WEAPON	ﾚｰｻﾞｰ対空機銃	AA Laser Gun
+WEAPON	小型ﾐｻｲﾙ	Light Missile
+WEAPON	大型ﾐｻｲﾙ	Heavy Missile
+WEAPON	ｲﾝﾊﾟｸﾄ･ｷｬﾉﾝ	Impact Cannon
+WEAPON	ｲﾝﾊﾟｸﾄ･ｶﾞﾝ	Impact Gun
+WEAPON	追尾ﾐｻｲﾙ	Homing Missile
+WEAPON	ﾌﾟﾗｽﾞﾏｷｬﾉﾝ	Plasma Cannon
+WEAPON	ﾚｰｻﾞｰﾏｼﾝ･ﾋﾟｽﾄﾙ	Laser Pistol
+WEAPON	ﾊﾝﾄﾞ･ｸﾞﾚﾈｰﾄﾞ	Hand Grenade
+WEAPON	荷電粒子砲	Particle Cannon
+WEAPON	自己誘爆ﾐｻｲﾙ	Self-Det Missile
+WEAPON	ｲﾝﾊﾟｸﾄｷｬﾉﾝ	Impact Cannon
+WEAPON	ﾚｰｻﾞｰ･ﾊﾟﾙｽ･ｶﾞﾝ	Pulse Laser Gun
+WEAPON	格闘	Melee
+WEAPON	ﾋﾞｶﾞｰｽ400mmﾓﾝｽﾀｰｷｬﾉﾝ	400mm Monster Cannon
+PLACE	南アタリア	S. Ataria
+PLACE	冥王星	Pluto
+PLACE	海王星	Neptune
+PLACE	天王星	Uranus
+PLACE	土星	Saturn
+PLACE	地球	Earth
+# Only in Love Stories
+RANK	戦闘隊長	Btl Cdr		battle commander (Kamjin)
+SQUAD	SDF-1 ﾏｸﾛｽ	SDF-1 Macross
+SQUAD	ｽｶﾙ中隊	Skull Sqdn.
+SQUAD	ｱﾎﾟﾛ中隊	Apollo Sqdn.
+SQUAD	ｴﾝｼﾞｪﾙ中隊	Angel Sqdn.
+SQUAD	ﾌﾞﾗｳﾝ中隊	Brown Sqdn.
+SQUAD	ﾛｰｽﾞ中隊	Rose Sqdn.
+SQUAD	ｾﾋﾟｱ中隊	Sepia Sqdn.
+SQUAD	ﾊﾞｰﾐﾘｵﾝ中隊	Vermilion Sqdn.
+SQUAD	ﾓｽ中隊	Moss Sqdn.	?	could also be Moth
+SQUAD	ｽｶｰﾚｯﾄ中隊	Scarlet Sqdn.
+SQUAD	ｸﾞﾘｰﾝ中隊	Green Sqdn.
+SQUAD	645ﾎﾞﾄﾞﾙ旗艦艦隊	645 Boddole Fleet
+SQUAD	7018ｱﾄﾞｸﾗｽ艦隊	7018 Adoclas Flt.
+SQUAD	3594ｱﾄﾞｸﾗｽ艦隊	3594 Adoclas Flt.
+SQUAD	大型戦艦	Large Battleship
+SQUAD	指揮用戦艦	Command Ship
+SQUAD	標準戦艦	Std Battleship
+SQUAD	斥候艦	Scout Ship
+SQUAD	中型砲艦	Medium Gunship
+SQUAD	基幹艦隊	Main Fleet
+SQUAD	機動要塞	Mobile Fortress
+SQUAD	艦隊旗艦	Fleet Flagship
+PILOT	ｴｰﾘｯﾋ･ﾗｲﾝﾀﾞｰｽ	Erich Reinders	?
+PILOT	ｼﾞｪﾌ･ｳｴﾘﾝﾄﾝ	Jeff Wellington	?
+PILOT	ｳｫﾝ･ﾊﾞｽﾃｨｰﾙ	Won Bastille	?
+PILOT	ﾋﾙﾀﾞ･ｼﾙﾃｨ	Hilda Schildt	?
+PILOT	ﾏｲｸ･ｸﾞﾘｰﾝｳｪﾙ	Mike Greenwell	?
+PILOT	ﾏﾘｱ･ﾌﾞﾗｰﾄﾞ	Maria Brad	?
+PILOT	ﾅﾀｰｼｬ･ﾁｰﾊﾞｰ	Natasha Cheever	?
+PILOT	ｱﾗﾝ･ﾗﾝﾊﾞｰﾄ	Alan Lambert	?
+PILOT	ｱﾝﾄﾞﾘｭｰ･ｽｺｯﾄ	Andrew Scott	?
+PILOT	ｱｽﾀﾙﾃ･ﾌﾞﾗｰﾄﾞ	Astarte Brad	?
+PILOT	ﾏｰｸ･ﾗﾝｸﾞｽﾄﾝ	Mark Langston	?
+PILOT	ｸﾚｱ･ｳｲﾝｻﾞｰ	Claire Windsor	?
+PILOT	ﾛｻﾞﾝﾅ･ﾍﾞｲﾝﾀﾞｰ	Rosanna Bainder	?
+PILOT	ﾌﾛｰﾗ･ﾊﾐﾙﾄﾝ	Flora Hamilton	?
+PILOT	伊集院　義一	Giichi Ijuin	?
+PILOT	ｵﾘﾋﾞｱ･ﾊｰｷｰ	Olivia Harkey	?
+PILOT	ﾐﾊｴﾙ･ﾊﾙﾄﾏﾝ	Michael Hartmann	?
+PILOT	ﾙﾄﾞﾙﾌ･ｼｭﾐｯﾄ	Rudolf Schmidt	?
+PILOT	ｴｺﾞﾝ･ﾏｲﾔｰ	Egon Meier	?
+PILOT	ﾗｲﾅ･ﾋﾞｭｰﾘｹﾞﾝ	Raina Buerigen	?
+PILOT	ﾌﾛｰﾗ･ｽﾃﾌｧﾆｰ	Flora Stephanie	?
+PILOT	ﾌﾗﾝﾂ･ｼｭｳﾞｧｲｶﾞｰ	Franz Schweiger	?
+PILOT	ﾌｨｸﾄﾙ･ﾊﾞｳｱｰ	Viktor Bauer	?
+PILOT	ｱﾝﾄｰﾝ･ﾊﾌﾅｰ	Anton Hafner	?
+PILOT	ｸﾘｽ･ﾌﾚｯﾁｬｰ	Chris Fletcher	?
+PILOT	ﾛﾆｰ･ﾀｰﾀﾌﾞﾙ	Ronnie Tartabull	?
+PILOT	ｼﾞｪｲﾆｰ･ﾅﾊﾞｰﾛ	Jaynie Navarro	?
+PILOT	柿崎　速雄	Hayao Kakizaki
+PILOT	ｼﾞｪﾌﾘｰ･ﾊﾓﾝｽﾞ	Jeffrey Hammonds	?
+PILOT	ﾊﾛﾙﾄﾞ･ﾚｲﾉﾙｽﾞ	Harold Reynolds	?
+PILOT	ﾛﾍﾞﾙﾄ･ﾍﾙﾅﾝﾃﾞｽ	Roberto Hernandz	?	the last e does not fit
+PILOT	ﾏﾝｳｪﾙ･ﾘｰ	Manuel Lee	?
+PILOT	ﾃﾞﾎﾞﾝ･ﾎﾜｲﾄ	Devon White	?
+PILOT	ｱﾙﾌﾚｯﾄﾞ･ﾌﾚｲﾔｰ	Alfred Freyer	?
+PILOT	ﾗﾝﾃﾞｨｰ･ｸﾗｰｸ	Randy Clark	?
+PILOT	ｱｲﾊﾞﾝ･ﾛﾄﾞﾘｹﾞｽ	Ivan Rodriguez	?
+PILOT	ﾃﾞｰﾋﾞｯﾄ･ﾊﾙｽ	David Hulse	?
+PILOT	ｹﾝﾄ･ﾊｰﾍﾞｯｸ	Kent Hrbek	?
+PILOT	ﾃﾞｰﾌﾞ･ｳｨﾝﾌｨｰﾙﾄﾞ	Dave Winfield	?
+PILOT	ｽｺｯﾄ･ﾚｲｱｽ	Scott Leius	?
+PILOT	ﾏｲｹﾙ･ﾄﾞﾉﾊﾞﾝ	Michael Donovan	?
+PILOT	鈴鹿　洸	Ko Suzuka	?
+PILOT	ﾏｷ･ｸﾙｻｰﾄﾞ	Maki Croussard	?
+PILOT	ﾀﾞﾝ･ｳｨﾙｿﾝ	Dan Wilson	?
+PILOT	ｲｻﾞﾍﾞﾗ･ｳｨｯﾄ	Isabella Witt	?
+PILOT	ﾘﾝﾀﾞ･ｽﾀｲﾝﾊﾞｯｸ	Linda Steinbach	?
+PILOT	麻生　祐里	Yuri Aso	?
+PILOT	ｽﾃｨｰﾌﾞ･ｴﾙﾄﾞﾚｯﾄﾞ	Steve Eldred	?
+PILOT	ﾏﾘｰ･ﾊｯﾁｬｰ	Marie Hatcher	?
+PILOT	鳴海有紀	Yuki Narumi	?
+PILOT	ｼﾞﾑ･ﾗｲﾝﾊﾞｯｸ	Jim Leinbach	?
+PILOT	ﾄｰﾏｽ･ﾌﾞﾘｰﾃﾞﾝ	Thomas Breeden	?
+PILOT	ﾃﾘｰ･ﾄﾗｯｸｽﾗｰ	Terry Traxler	?
+PILOT	ｱﾙﾚﾝ･ﾃｨｰﾌｧ	Arlen Tiefer	?
+PILOT	ｼﾞﾑ･ﾗﾐﾚｽ	Jim Ramirez	?
+PILOT	ﾚｯﾄﾞ･ｳｪｲﾅｰ	Red Weiner	?
+PILOT	出智　圭	Kei Izuchi
+PILOT	ｼｪｰﾝ･ﾏｯｸ	Shane Mack	?
+PILOT	早瀬　未沙	Misa Hayase
+UNIT	ｽﾀﾝﾋﾟｰﾄﾞ･ﾊﾞﾙｷﾘｰﾌｧｲﾀｰ	Stampede Fighter
+UNIT	ｽﾀﾝﾋﾟｰﾄﾞ･ﾊﾞﾙｷﾘｰﾊﾞﾄﾛｲﾄﾞ	Stampede Battroid
+UNIT	小型ﾐｻｲﾙ装備ﾘｶﾞｰﾄﾞ	Light Msl. Regult
+UNIT	大型ﾐｻｲﾙ装備ﾘｶﾞｰﾄﾞ	Heavy Msl. Regult
+UNIT	ﾉﾌﾟﾃｨ･ﾊﾞｶﾞﾆｽ5631改	Nupetiet-V. 5631 Custom
+TYPE	地球艦隊旗艦	Earth Flagship
+WEAPON	高速鉄鋼ｸﾗｯｼｬｰ	HVAP Crusher		high-velocity armour-piercing
+PLACE	土星宙域	Saturn
+PLACE	タイタン	Titan
+PLACE	火星宙域	Mars
+PLACE	地球宙域	Earth
+PLACE	冥王星宙域	Pluto
+PLACE	天王星宙域	Uranus

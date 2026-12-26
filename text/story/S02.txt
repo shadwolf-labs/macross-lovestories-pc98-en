@@ -1,0 +1,99 @@
+# Chapter 2, Broken Heart. Here Ijuin is a major and Haskade a second lieutenant
+=S02_ADV
+98 Central Plaza
+=S02_VIS
+752 Lynn Minmay, now Miss Macross, soon made her debut as an idol singer, and became the star of hope for the people of the Macross.
+1074 My Room
+1297 Lieutenant Lyle Haskade, Lieutenant Dee Vermil!
+1747 Operations Room
+2642 Developing a new plane takes all kinds of data. Bear that in mind, and put your hearts into it.
+2743 And I will be in command of the project myself!
+3000 Hikaru recommended you. He thinks very highly of your talent!
+3174 We need all kinds of data for the new plane.
+3220 Even a new recruit has to be able to fly it, so we need data from somebody like you too.
+3494 And so, with pilots chosen from every Valkyrie squadron and Major Ijuin in command, the testing of the new Valkyrie began...
+3968 Just great! It's amazing, Lieutenant! That's the new booster for you!
+4211 You're going too fast, Corporal Izuchi! It'll throw you around like that!!
+4511 ARMD-01 Hangar
+4672 Major! We have completed today's test flight!
+5643 Training Flight
+6308 Lieutenant! Hang on!
+6628 Who's Hiromi, Lieutenant?! Lieutenant! Lieutenant! Lieutenaaant!!
+6920 Major, I'm sorry... Lieutenant Haskade is...
+7021 By the time he reached the medical center, it was too late. His organs had ruptured...
+7153 Don't blame yourself... The plane's performance was unstable.
+7216 It was built to be agile above all, but the inertia control wasn't reliable...
+7432 The VF-X3 project has been canceled. The VF-X4 is now the candidate for our next main fighter.
+8111 Now we can look Lieutenant Haskade in the eye again...
+8196 We were test pilots together. Now we have to do his share too.
+=S02_C04
+1340 And he told me... she's the one he's serious about, and I was just a bit of fun...
+2650 Sorry I'm late, Doris.
+2680 Have you been waiting long?
+=S02_C05
+850 Cheerful Doris, off sick for three whole days? What on earth can be the matter?
+1051 Excuse me, could you give me Doris's phone number, please?
+1383 ...
+1602 Can I help you?
+2201 I'll have a Big Macross, Set A, with a small cola.
+=S02_C06
+540 So you're a Minmay fan, Kei. I'd never have guessed.
+625 Not as much as the Skipper is.
+675 Really? Hikaru is?
+727 Yeah, he's crazy about her.
+5428 Really? Hikaru is?
+5476 Yeah, these days it's photo books and songs. He's crazy about her.
+=S02_C07
+1343 ...Fly with...? Oh no, don't tell me...!
+1375 It isn't Hikaru, is it?!
+1431 Of course not. As if Hikaru could ever die!
+1514 Heehee, you're right.
+1546 As if Hikaru could ever die!
+1840 You were watching? I'm so happy!
+2010 But what have you been doing here, Hiromi?
+2097 I've been waiting for someone.
+2240 I've been waiting for three hours, but he hasn't come.
+2633 Huh? It's Lieutenant Lyle...
+2764 He told me he'd just been picked to be a test pilot...
+2889 (But what on earth do I do? The Lieutenant's dead!)
+3245 However long you wait, he won't be coming...
+3362 I'm a test pilot now too. That should tell you everything...
+3543 It was an accident...
+3683 Aah, he finally says yes to a date, and now he doesn't come. I wonder why.
+3887 Well, I'm used to being kept waiting. I'll wait a little longer.
+4209 Thank you for telling me, Kei.
+4269 It's nothing. That's about all I can do for you.
+5829 Artificial or not, it's nice to be able to see the twilight.
+=S02_C10
+1563 Hey, Izuchi! Are you on a date with Lieutenant Dee today?
+1648 Oh, come on, Major Focker. It's nothing like that.
+1855 Izuchi, let me guess why you've come here.
+1980 I hear Lyle died today, testing the prototype...
+2063 How do you know that...?!
+2123 Didn't you know?
+2151 He was in Skull Platoon. For years he was my second in command...
+2400 It's not your fault that he died, Izuchi.
+2453 From now on, you have to do your best at those tests, for him and the others we've lost.
+2556 Yes, sir!
+3335 Hey, Kei! Cut the jokes!
+4450 Well, I'll be off.
+=S02_C11
+287 VF-X3
+539 Lieutenant Haskade, I'll carry on what you began...
+=S02_EVN
+1004 Vermilion Platoon, taking off!
+1091 Vermilion Platoon, number four, taking off!
+1142 (Lieutenant Haskade, please watch over me...)
+1396 15 sqdn
+1471   Destroy all enemies, or
+1496   defend the Macross for 15 turns!
+1840 Skipper! Don't you think Izuchi's gotten better?
+2450 Delta One to Vermilion One. Enemies at three o'clock!
+=S02_R01
+4331 A friend of mine died in training today... He was Hiromi's boyfriend.
+5532 There's a Minmay concert tomorrow.
+7179 There's a Minmay concert tomorrow. Would you like to come with me?
+9202 My room's pretty bare compared to the Skipper's.
+9495 The movie tickets the Skipper put aside especially for me!
+10524 Aah, if this is how I'm doing, can I really go on being a test pilot...?
+10902 - Love Meter -

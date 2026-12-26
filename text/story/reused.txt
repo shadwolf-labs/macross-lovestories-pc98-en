@@ -1,0 +1,4188 @@
+# Made by tools/reuse.py from our own translation of the Complete Pack. Do not edit: a line in another file of this folder goes before the one here
+=ENDING
+152 Gina Perona
+221 Kei Izuchi
+241 Gina
+276 Gina Perona
+353 Kei Izuchi
+445 Gina Perona
+506 Kei Izuchi
+696 Gina Perona
+767 Kei Izuchi
+871 Kei Izuchi
+977 Kei Izuchi
+1083 Kei Izuchi
+1193 Kei Izuchi
+1266 Gina Perona
+1347 Kei Izuchi
+1451 Gina Perona
+1569 Gina Perona
+1681 Gina Perona
+1820 Kei Izuchi
+1840 Gina
+1875 Gina Perona
+1980 Kei Izuchi
+2041 Hiromi Saeki
+2106 Kei Izuchi
+2187 Hiromi Saeki
+2246 Kei Izuchi
+2297 Hiromi Saeki
+2401 Kei Izuchi
+2472 Kei Izuchi
+2578 Kei Izuchi
+2649 Hiromi Saeki
+2726 Kei Izuchi
+2859 Hiromi Saeki
+2916 Kei Izuchi
+2977 Kei Izuchi
+3048 Dee Vermil
+3131 Kei Izuchi
+3238 Doris Gravers
+3344 Kei Izuchi
+3405 Doris Gravers
+3478 Doris Gravers
+3580 Kei Izuchi
+3686 Doris Gravers
+3773 Doris Gravers
+3885 Kei Izuchi
+3950 Kei Izuchi
+4058 Doris Gravers
+4121 Kei Izuchi
+4186 Kei Izuchi
+4302 Kei Izuchi
+4371 Doris Gravers
+4401 Kei
+4436 Kei Izuchi
+4536 Kei Izuchi
+4677 Doris Gravers
+4748 Kei Izuchi
+4851 Kei Izuchi
+4910 Dee Vermil
+4983 Kei Izuchi
+5075 Dee Vermil
+5181 Kei Izuchi
+5283 Dee Vermil
+5405 Kei Izuchi
+5480 Dee Vermil
+5609 Kei Izuchi
+5674 Dee Vermil
+5757 Kei Izuchi
+5869 Dee Vermil
+5952 Kei Izuchi
+7168 (C) Family Soft
+7189 (C) Big West
+7326 After a desperate battle, the Macross was finally defeated... With its loss, the culture of the Protoculture vanished forever...
+7639 Gina Perona
+7658 The game will end now. What would you like to do?
+7731 Back to Title
+7746 Quit Game
+7865 Then let's go back to the title.
+7945 Please take out the disk and switch off the power.
+=S01_ADV
+68 Kei Izuchi
+156 Kei Izuchi
+227 Command Office
+244 ARMD-01
+257 Military Club
+268 Fast Food
+285 Central Park
+294 Arcade
+476 Kei Izuchi
+547 Command Office
+564 ARMD-01
+577 Military Club
+588 Fast Food
+605 Central Park
+614 Arcade
+629 Cafe
+817 Kei Izuchi
+884 Command Office
+901 Military Club
+912 Fast Food
+929 Central Park
+938 Disco
+947 Observation Deck
+954 Arcade
+1351 Kei Izuchi
+1568 Kei Izuchi
+=S01_C01
+66 Kei Izuchi
+96 Observation Deck
+149 Talk
+156 Look
+287 Talk
+294 Look
+301 Go Out
+448 Gina
+694 Gina Perona
+722 Gina Perona
+741 Wow, it's beautiful!
+767 I never knew there was a place like this on the Macross.
+868 Kei Izuchi
+922 Gina Perona
+941 Yeah! I've never seen the stars from this close before.
+1109 Gina Perona
+1137 Gina Perona
+1156 You're so lucky, Kei...
+1193 Kei Izuchi
+1204 Why?
+1229 Gina Perona
+1248 Because you're a pilot, so you can see the stars from even closer.
+1330 Kei Izuchi
+1341 Flying near a star is pretty hard, you know.
+1392 There's the pull of gravity and all that.
+1525 Gina Perona
+1553 Gina Perona
+1572 Say, Kei, how many enemies have you beaten so far?
+1707 Kei Izuchi
+1718 Why do you ask that?
+1769 Gina Perona
+1886 Kei Izuchi
+1897 So a pilot who's shot down a lot of enemies is a great one?!
+1958 They may be aliens, but it's still killing people. Is that a great thing to do?!
+2042 Gina Perona
+2061 I'm sorry, I didn't mean it that way...
+2128 Kei Izuchi
+2139 I'm sorry, I went too far...
+2175 It's just that I don't want you to become someone who glorifies war.
+2257 Gina Perona
+2276 Thank you...
+2309 Kei Izuchi
+2320 As long as you understand...
+2360 And as for your question, I haven't been in a real battle yet.
+2440 Gina Perona
+2459 Oh, I see...
+2584 Gina Perona
+2612 Kei Izuchi
+2623 Shall we go?
+2662 Gina Perona
+2681 Okay!
+2731 Observation Deck
+2740 Window
+2978 Gina Perona
+3006 Kei Izuchi
+3017 It's so big. Well, giants used to use this deck.
+3091 Gina Perona
+3110 It really is huge.
+3237 Gina Perona
+3265 Kei Izuchi
+3276 For a battleship full of overtechnology, it's surprisingly old-fashioned inside.
+3366 Gina Perona
+3385 It is. With the stone on the walls and all, it's like an old European castle.
+3599 Gina Perona
+3627 Kei Izuchi
+3638 Anyway, it really is a great view.
+3692 Gina Perona
+3836 Gina Perona
+3864 Kei Izuchi
+3875 We'll be near Saturn soon. It'll be even more beautiful then.
+3955 Gina Perona
+3974 When we get there, let's come here again, just the two of us.
+4199 Kei Izuchi
+4229 Observation Deck
+=S01_C02
+66 Kei Izuchi
+195 Talk
+202 Look
+333 Talk
+340 Look
+347 Go Out
+494 Talk
+501 Look
+508 Play a Game
+521 Go Out
+682 Max
+691 Kakizaki
+824 Gina
+1048 Gina Perona
+1076 Kei Izuchi
+1087 Do you often go to arcades, Gina?
+1138 Gina Perona
+1157 Hmm, not very often.
+1200 Gina Perona
+1219 And when I do, it's with other girls, and we only do things like fortune-telling...
+1289 Kei Izuchi
+1300 Huh, really?
+1425 Gina Perona
+1453 Gina Perona
+1472 Oh, that robot game looks like fun.
+1532 Kei Izuchi
+1543 Ah, Battroid Attack.
+1588 Gina Perona
+1607 Say, isn't that the same robot you fly, Kei?
+1681 Kei Izuchi
+1692 Well, it's meant to be.
+1748 Gina Perona
+1767 You're a pilot, right? Show me how it's done.
+1959 Maximilian Jenius
+1995 Maximilian Jenius
+2084 Hikaru Ichijyo
+2165 Kei Izuchi
+2242 Maximilian Jenius
+2439 Maximilian Jenius
+2475 Kei Izuchi
+2568 Maximilian Jenius
+2649 Hikaru Ichijyo
+2753 Maximilian Jenius
+2951 Hikaru Ichijyo
+2971 Hikaru Ichijyo
+3048 Kei Izuchi
+3125 Hayao Kakizaki
+3286 Hayao Kakizaki
+3306 Hayao Kakizaki
+3444 Kei Izuchi
+3511 The Place
+3659 Kei Izuchi
+3670 Huh, it has two floors? That's a pretty big arcade.
+3737 Oh, they've even got the latest Battroid Attack. Not bad!!
+3835 Kei Izuchi
+3846 What's this? I don't know this game. What, a re-release of a 20th century one?
+3919 This is a video game from 30 years ago!!
+4123 Gina Perona
+4151 Gina Perona
+4170 That game looks like fun. Let's play it together, Kei.
+4234 Kei Izuchi
+4245 All right, I'll show you what I can do.
+4283 Like this. Enter a command here, and the gun pod fires a spread shot!
+4371 Gina Perona
+4390 Wow! That's amazing!!
+4519 Gina Perona
+4547 Kei Izuchi
+4558 I'll show you something even better!
+4598 Like this. Enter this command here, and you can fire everything at once!
+4690 Gina Perona
+4709 That's amazing! You're the best!!
+4739 I never knew you had such a talent, Kei.
+4906 Maximilian Jenius
+4942 Maximilian Jenius
+4969 Oh, Colonel.
+5027 Hikaru Ichijyo
+5279 Kei Izuchi
+=S01_C04
+66 Kei Izuchi
+96 Central Park
+216 Talk
+225 Look
+358 Look
+367 Go Out
+500 Talk
+509 Look
+518 Go Out
+665 Talk
+674 Look
+683 Go Out
+830 Hikaru
+839 Hiromi
+972 Gina
+1196 Hikaru Ichijyo
+1216 Kei Izuchi
+1362 Hikaru Ichijyo
+1567 Hikaru Ichijyo
+1587 Kei Izuchi
+1598 Oh, she isn't?
+1630 And I thought you'd make a pretty good couple.
+1692 Hikaru Ichijyo
+1882 Hiromi Saeki
+1904 Kei Izuchi
+1915 Nice to meet you. I'm Kei Izuchi.
+1973 Hiromi Saeki
+1986 I'm Hiromi Saeki. Nice to meet you.
+2031 Huh, "Kei Izuchi"... I feel like I've heard that name somewhere.
+2117 Kei Izuchi
+2128 What? My name?!
+2167 Hiromi Saeki
+2180 That's it, it's the name of Gina's friend!
+2222 She said he went missing when the Earth was bombed...
+2304 Kei Izuchi
+2315 Did you say Gina?!
+2438 Hiromi Saeki
+2460 Kei Izuchi
+2471 You said Gina, didn't you?
+2509 You don't mean Gina Perona, do you?
+2583 Hiromi Saeki
+2596 I do, but what about...
+2632 No way, are you him?!
+2671 Kei Izuchi
+2682 So where is she? What is Gina doing now?
+2744 Hiromi Saeki
+2843 Kei Izuchi
+2854 Really?!
+2973 Hiromi Saeki
+2995 Hiromi Saeki
+3094 Kei Izuchi
+3105 Thank you for telling me all this. I'll go there right away!
+3321 Gina Perona
+3349 Kei Izuchi
+3429 She told me where to find you, so I went to Variation to see you.
+3517 Gina Perona
+3536 So Hiromi remembered what I'd told her about you.
+3702 Gina Perona
+3730 Kei Izuchi
+3741 Say, Gina, what did you tell Hiromi about me?
+3815 Gina Perona
+3834 Heehee, it's a se-cret!
+3898 The Park
+4046 Kei Izuchi
+4057 It's quite a pretty park. Lots of green, and even an artificial river.
+4147 Kei Izuchi
+4158 I bet this park is full of couples at night.
+4330 Hiromi Saeki
+4379 Lynn Minmay
+4405 Hiromi Saeki
+4418 Tomorrow's the big day, Minmay!
+4472 Lynn Minmay
+4489 Yes. Let's both do our best.
+4565 Kei Izuchi
+4612 Hikaru Ichijyo
+4623 ...Huh, is that Hiromi? Who's that with her...?
+4699 Kei Izuchi
+4710 Do you know that girl, sir?
+4757 Hikaru Ichijyo
+4768 Yeah, sort of.
+4820 Lynn Minmay
+4873 Hiromi Saeki
+4931 Lynn Minmay
+5058 Hiromi Saeki
+5071 Goodbye.
+5129 Kei Izuchi
+5176 Hikaru Ichijyo
+5187 I wonder who that girl was. She was beautiful...
+5253 Kei Izuchi
+5264 Let's!
+5466 Kei Izuchi
+5496 Central Park
+=S01_C05
+66 Kei Izuchi
+96 Macrossnald's
+201 Talk
+208 Look
+339 Talk
+346 Look
+353 Go Out
+500 Talk
+507 Look
+638 Talk
+645 Look
+652 Go Out
+799 Hikaru
+808 Doris
+941 Gina
+950 Doris
+1188 Hikaru Ichijyo
+1208 Kei Izuchi
+1277 Hikaru Ichijyo
+1474 Hikaru Ichijyo
+1494 Kei Izuchi
+1581 Hikaru Ichijyo
+1696 Kei Izuchi
+1886 Doris Gravers
+1916 Kei Izuchi
+1927 I'm Kei Izuchi. Nice to meet you.
+1999 Doris Gravers
+2020 I'm Doris Gravers. Nice to meet you too.
+2182 Doris Gravers
+2212 Doris Gravers
+2278 Kei Izuchi
+2289 Huh? I'm 17.
+2326 Doris Gravers
+2455 Kei Izuchi
+2466 Did you have to mention the baby face?
+2504 It actually bothers me quite a bit.
+2551 Doris Gravers
+2572 Oh, I'm sorry.
+2716 Doris Gravers
+2746 Doris Gravers
+2849 Kei Izuchi
+2860 Sure, I will.
+3025 Gina Perona
+3053 Gina Perona
+3072 Say, how long have you known that girl?
+3134 Kei Izuchi
+3297 Gina Perona
+3325 Gina Perona
+3430 Kei Izuchi
+3441 That's just the way she is.
+3547 Gina Perona
+3566 I am not! Hmph!
+3745 Doris Gravers
+3775 Doris Gravers
+3796 Say, is that girl your girlfriend, Izuchi?
+3845 Kei Izuchi
+3856 W-well, I guess you could say that.
+3903 Doris Gravers
+3924 Hmm, she's quite cute.
+4063 Doris Gravers
+4093 Doris Gravers
+4202 Kei Izuchi
+4213 Hey, cut it out.
+4245 You're being so friendly with me that she's probably jealous.
+4321 Doris Gravers
+4342 I see, jealous, is she? That's kind of sweet.
+4498 Doris Gravers
+4528 Doris Gravers
+4549 Come and eat here again if you like.
+4587 The two of you, if possible!
+4626 Kei Izuchi
+4637 Oh, stop teasing me.
+4707 The Place
+4843 Kei Izuchi
+4909 And all the girls working here are so cute.
+5111 Doris Gravers
+5141 Doris Gravers
+5162 Welcome!
+5188 What can I get you?
+5225 Kei Izuchi
+5339 Gina Perona
+5463 Doris Gravers
+5484 Sorry to have kept you waiting.
+5617 Gina Perona
+5645 Gina Perona
+5664 Hey, Kei, you're going to eat even more?
+5716 What?!
+5743 Gina Perona
+5762 If you go and get fat, I'm never speaking to you again!!
+5829 Haha... Sorry, sorry.
+6002 Doris Gravers
+6032 Doris Gravers
+6053 Welcome!
+6147 Hikaru Ichijyo
+6287 Doris Gravers
+6317 Doris Gravers
+6338 Welcome!
+6493 Doris Gravers
+6523 Doris Gravers
+6544 Welcome!
+6805 Kei Izuchi
+6835 Macrossnald's
+=S01_C07
+66 Kei Izuchi
+182 Talk
+189 Look
+196 Order
+343 Talk
+350 Look
+357 Go Out
+528 Gina
+537 Hikaru
+670 Gina
+918 Gina Perona
+946 Gina Perona
+1028 I really did...
+1086 Kei Izuchi
+1097 Don't cry... I'm alive and well, see?
+1155 Gina Perona
+1174 I was... so lonely...
+1219 All by myself...
+1254 Kei Izuchi
+1265 What have you been doing since we ended up in space, Gina?
+1335 Gina Perona
+1354 I work here part-time and go to St. Valencia Girls' Academy.
+1419 What are you doing now, Kei?
+1464 Kei Izuchi
+1475 I'm in the military. I'm a fighter pilot.
+1531 Gina Perona
+1550 Really?
+1577 Kei Izuchi
+1588 ...I can hardly believe it myself.
+1633 Gina Perona
+1652 I never knew you were so fond of fighting.
+1720 Kei Izuchi
+1731 Cut it out, it's not like that.
+1869 Gina Perona
+1897 Kei Izuchi
+1959 Gina Perona
+2009 Kei Izuchi
+2063 Gina Perona
+2125 Kei Izuchi
+2183 Gina Perona
+2276 Kei Izuchi
+2345 Gina Perona
+2407 Kei Izuchi
+2547 Gina Perona
+2575 Gina Perona
+2594 You know what? I passed the first selection for Miss Macross.
+2670 Kei Izuchi
+2681 Huh? What's that?
+2714 Gina Perona
+2846 Kei Izuchi
+2908 Gina Perona
+2927 Yeah, and the live show is tomorrow. They say Jamis Merin's in it too!
+3015 Kei Izuchi
+3026 ...But do you think you can beat Jamis?
+3102 Gina Perona
+3121 What do you think, Kei?
+3154 Kei Izuchi
+3165 It wouldn't be fair if I said anything, would it?
+3216 Gina Perona
+3301 Kei Izuchi
+3355 Gina Perona
+3419 Kei Izuchi
+3430 It's live, right? I'll watch it on TV.
+3479 Gina Perona
+3498 Really?
+3529 Kei Izuchi
+3540 Yeah, really.
+3609 Gina Perona
+3659 Kei Izuchi
+3721 Gina Perona
+3740 Wait, are you asking me out on a date?
+3808 Kei Izuchi
+3819 Yeah...
+3846 Gina Perona
+3949 Kei Izuchi
+3960 Is it?
+4030 Hikaru Ichijyo
+4172 Kei Izuchi
+4183 Skipper!
+4210 Hikaru Ichijyo
+4277 Gina Perona
+4296 Please come again, Hikaru.
+4433 Gina Perona
+4461 Gina Perona
+4694 Hikaru Ichijyo
+4714 Kei Izuchi
+4783 Hikaru Ichijyo
+4856 Kei Izuchi
+4992 Hikaru Ichijyo
+5012 Hikaru Ichijyo
+5125 Kei Izuchi
+5136 Skipper!
+5163 Hikaru Ichijyo
+5230 Gina Perona
+5249 Please come again, Hikaru.
+5365 The Place
+5374 Window
+5600 Gina Perona
+5628 Kei Izuchi
+5639 This is a pretty nice place.
+5678 Gina Perona
+5697 It's quite popular. People like the antique furnishings and the music.
+5769 Kei Izuchi
+5780 I see...
+5931 Gina Perona
+5959 Kei Izuchi
+5970 Huh?!
+5990 I can see the sky.
+6021 Gina Perona
+6040 The military made it, and you didn't know?
+6089 They show the sky just in the mornings and evenings.
+6132 Kei Izuchi
+6205 Gina Perona
+6224 I think it's lovely, being able to see a beautiful twilight every day.
+6302 Kei Izuchi
+6313 Twilight?
+6460 Waitress
+6484 Waitress
+6499 What can I get you?
+6563 Hikaru Ichijyo
+6574 I'll have a coffee and pancakes.
+6619 Kei Izuchi
+6630 I'll have a coffee and a pear tart.
+6704 Gina Perona
+6723 I'll have an apple tea and a chiffon cake.
+6810 Waitress
+6825 Here you are. Take your time.
+6969 Gina Perona
+6997 Gina Perona
+7016 Oh, Hikaru!
+7108 Hikaru Ichijyo
+7206 Gina Perona
+7281 Kei Izuchi
+7292 Gina?!
+7312 ...It's been a long time.
+7372 Hikaru Ichijyo
+7441 Kei Izuchi
+7452 S-sure...
+7510 Gina Perona
+7633 Gina Perona
+7652 Thanks for waiting!
+7854 Kei Izuchi
+=S01_C08
+66 Kei Izuchi
+158 Talk
+165 Look
+172 Go Out
+319 Gina
+330 Shammy
+341 Kim
+352 Vanessa
+620 Gina Perona
+648 Gina Perona
+723 Kei Izuchi
+766 Hey, let's go in!
+807 Gina Perona
+826 But...
+941 Gina Perona
+969 Gina Perona
+988 Say, are we really going to dance?
+1031 Kei Izuchi
+1042 Don't you want to, Gina?
+1081 Gina Perona
+1100 Actually, I'm not very good with noisy places like this...
+1164 Kei Izuchi
+1175 I see. Then let's go somewhere else...
+1235 Gina Perona
+1254 Okay!
+1409 Shammy Milliome
+1439 Shammy Milliome
+1460 I'm Shammy Milliome, I'm an operator. Nice to meet you!
+1527 You poor thing, you!
+1564 Kei Izuchi
+1575 Why?
+1608 Shammy Milliome
+1695 Kei Izuchi
+1706 Yes, I have.
+1831 Shammy Milliome
+1861 Shammy Milliome
+2011 Kei Izuchi
+2022 Is he really that bad?
+2065 Shammy Milliome
+2086 Oh, he's just awful!
+2257 Kim Kabirov
+2285 Kim Kabirov
+2435 Kei Izuchi
+2446 Yes, that's right.
+2571 Kim Kabirov
+2599 Kim Kabirov
+2694 Kei Izuchi
+2705 Yes, sir!
+2860 Vanessa Laird
+2894 Vanessa Laird
+2919 I'm Vanessa Laird, an operator on the bridge. Nice to meet you.
+3060 Kei Izuchi
+3071 Yes, that's right.
+3196 Vanessa Laird
+3230 Vanessa Laird
+3337 Kei Izuchi
+3577 Kei Izuchi
+3588 Wow. They've even built one of these on the Macross.
+3780 Vanessa Laird
+3814 Vanessa Laird
+3839 Oh, could that be him?!
+3911 Kim Kabirov
+4025 Shammy Milliome
+4116 Vanessa Laird
+4141 That's him.
+4170 Kei Izuchi
+4181 Who are you?
+4249 Shammy Milliome
+4482 Kei Izuchi
+=S01_C09
+169 Kei Izuchi
+199 Command Office
+250 Kei Izuchi
+328 Officers' Mess
+337 Go Out
+471 Kei Izuchi
+545 Go Out
+850 Kei Izuchi
+880 Command Office
+=S01_C10
+66 Kei Izuchi
+96 Prometheus
+224 Talk
+231 Look
+362 Talk
+369 Look
+376 Go Out
+523 Go Out
+642 Hikaru
+651 Focker
+662 Rianna
+809 Focker
+820 Rianna
+1046 Hikaru Ichijyo
+1066 Kei Izuchi
+1137 Hikaru Ichijyo
+1350 Roy Focker
+1378 Roy Focker
+1438 Kei Izuchi
+1498 Roy Focker
+1667 Roy Focker
+1695 Roy Focker
+1835 Kei Izuchi
+1846 Yes, ma'am.
+1883 Roy Focker
+2089 Rianna Lesich
+2121 Kei Izuchi
+2216 Rianna Lesich
+2321 Kei Izuchi
+2332 Yes, ma'am!
+2447 Rianna Lesich
+2479 Rianna Lesich
+2502 Oh, that reminds me.
+2642 Kei Izuchi
+2825 Rianna Lesich
+2857 Rianna Lesich
+2956 Kei Izuchi
+2967 I will.
+3027 The Place
+3163 Kei Izuchi
+3174 It's quite a big place.
+3206 Most of the guests seem to be military.
+3383 Rianna Lesich
+3415 Rianna Lesich
+3533 Hikaru Ichijyo
+3612 Kei Izuchi
+3756 Rianna Lesich
+3788 Rianna Lesich
+4034 Rianna Lesich
+4066 Rianna Lesich
+4089 Welcome, Izuchi. Oh, are you with your girlfriend this time?
+4163 Kei Izuchi
+4174 Oh, come on, Rianna. Don't tease me.
+4269 Gina Perona
+4288 Say, who is she... that woman?
+4331 Kei Izuchi
+4342 Oh, Rianna? She works here.
+4412 Gina Perona
+4431 Argh! That's not what I'm asking!
+4497 Kei Izuchi
+4508 Then what are you asking?
+4549 Gina Perona
+4568 How long have you known her?
+4600 ...That woman?
+4633 Kei Izuchi
+4718 Gina Perona
+4737 But, Kei! You're still a minor, so you mustn't come to a place like this too often!
+4833 Kei Izuchi
+4844 A-all right, let's go!
+4887 Gina Perona
+4906 Heehee, that's better!
+5033 Gina Perona
+5061 Gina Perona
+5080 Hey, Kei! Do you want to go into this bar that badly?
+5142 Kei Izuchi
+5153 No, we just happened to walk by it!
+5213 Gina Perona
+5232 Liar!
+5257 Kei Izuchi
+5268 It's true!
+5292 Let's go somewhere else, then.
+5425 Gina Perona
+5453 Gina Perona
+5472 Hey, Kei! You do want to go into this bar after all, don't you?
+5542 Kei Izuchi
+5553 I told you, I don't!
+5592 Gina Perona
+5611 Then why do you keep coming back to it?!
+5688 Say you're sorry
+5703 Keep denying it
+5829 Kei Izuchi
+5840 I'm sorry, it's my fault.
+5872 Just because we go in doesn't mean we have to drink alcohol.
+5953 Let's have dinner here. It's on me.
+6011 Gina Perona
+6030 Why does it have to be this place? There are plenty of others.
+6106 Kei Izuchi
+6117 I heard the food's good here too, so I've been wanting to try it.
+6197 Gina Perona
+6216 Is that really all?
+6242 It's not because Rianna is here?
+6295 Kei Izuchi
+6306 What?
+6322 Is that what's been bothering you all this time, Gina?
+6402 Gina Perona
+6421 Well, whenever you're in front of Rianna you go all starry-eyed...
+6499 Kei Izuchi
+6510 Getting angry over a silly little misunderstanding like that!
+6565 But I never knew you had such a cute side to you, Gina.
+6647 Gina Perona
+6666 Oh, Kei, you're so mean!
+6717 Kei Izuchi
+6728 What are you so jealous for? It isn't cute!
+6777 Gina Perona
+6830 Fine, so I'm not cute!
+6881 Kei Izuchi
+6892 Hey, wait, Gina! Gina!!
+7082 Gina Perona
+7110 Gina Perona
+7129 We've ended up here again.
+7172 Kei Izuchi
+7183 Come on, let's go somewhere else.
+7228 Gina Perona
+7247 Okay!
+7457 Kei Izuchi
+7487 Prometheus
+7677 Kei Izuchi
+7707 Prometheus
+7814 Gina Perona
+=S01_C11
+66 Kei Izuchi
+96 ARMD-01
+170 Talk
+177 Look
+308 Talk
+315 Look
+322 Go Out
+469 Hikaru
+478 Dee
+716 Hikaru Ichijyo
+736 Hikaru Ichijyo
+887 Kei Izuchi
+960 Hikaru Ichijyo
+1020 Kei Izuchi
+1170 Hikaru Ichijyo
+1190 Kei Izuchi
+1269 Hikaru Ichijyo
+1376 Kei Izuchi
+1428 Hikaru Ichijyo
+1653 Dee Vermil
+1683 Kei Izuchi
+1766 Dee Vermil
+1984 Kei Izuchi
+2116 Dee Vermil
+2146 Kei Izuchi
+2229 Dee Vermil
+2453 Dee Vermil
+2483 Dee Vermil
+2504 You're a pilot now too. Don't forget to check your plane!
+2586 Kei Izuchi
+2597 Yes, ma'am.
+2659 Hangar
+2885 Hikaru Ichijyo
+2905 Kei Izuchi
+2992 Hikaru Ichijyo
+3048 Kei Izuchi
+3059 So this is the plane of Corporal Max, the one they call a genius.
+3231 Hikaru Ichijyo
+3251 Kei Izuchi
+3350 Hikaru Ichijyo
+3361 Oh, that?
+3385 That's a new pack for the bomber squadron. It's called the Stampede Pack.
+3471 Kei Izuchi
+3482 That big gun... Could it be a charged particle beam cannon?
+3558 Hikaru Ichijyo
+3569 Yeah.
+3583 So they've finally put one to use.
+3634 Hikaru Ichijyo
+3807 Dee Vermil
+3837 Dee Vermil
+3858 Hey, it's Hikaru.
+3888 I don't often see you in a place like this.
+3979 Hikaru Ichijyo
+3990 Yeah, I guess so.
+4243 Kei Izuchi
+4273 ARMD-01
+=S01_C12
+50 And then, the next day...
+192 Host
+417 Host
+444 Host
+780 Captain Global
+926 Bridge
+977 Misa Hayase
+1024 Vanessa Laird
+1064 Vanessa Laird
+1151 Misa Hayase
+1267 Claudia La Salle
+1396 Misa Hayase
+1465 Claudia La Salle
+1650 Misa Hayase
+1736 Vanessa Laird
+1817 Claudia La Salle
+1964 Shammy Milliome
+2041 Kim Kabirov
+2114 Claudia La Salle
+2139 What's wrong?
+2197 Shammy Milliome
+2360 Claudia La Salle
+2385 What?
+2437 Kim Kabirov
+2512 Vanessa Laird
+2603 Claudia La Salle
+2702 Misa Hayase
+2987 Misa Hayase
+3034 Kei Izuchi
+3090 Misa Hayase
+3101 Roger! Delta One to ARMD-01, ARMD-02 and all Valkyrie platoons!
+3182 Enemy attack! Enemy attack! All aircraft, scramble!!
+3237 I repeat! Valkyrie squadrons! All aircraft, scramble!!
+3332 Kei Izuchi
+=S01_EVN
+185 Hikaru Ichijyo
+232 Kei Izuchi
+252 Hikaru Ichijyo
+345 Hikaru Ichijyo
+451 Kei Izuchi
+1091 Hikaru Ichijyo
+1243 Misa Hayase
+1343 Hikaru Ichijyo
+1354 Huh? I'm getting noise... Is something wrong with it?
+1426 Misa Hayase
+1437 What? It's no use... We've been cut off.
+1528 Claudia La Salle
+1553 Honestly, what is going on here?
+1799 Hikaru Ichijyo
+1846 Hayao Kakizaki
+1866 Hikaru Ichijyo
+1877 The swimsuit round, at last...
+1920 Hayao Kakizaki
+1931 Skipper! Nicely done!!
+2007 Maximilian Jenius
+2034 So that's why you've been so on edge, Skipper...
+2141 Kei Izuchi
+2257 Host
+2266 Entry number 8, Miss Gina Perona!
+2392 Kei Izuchi
+2403 It really is Gina. She looks so cute on screen...
+2609 Host
+2655 Host
+2664 Next, entry number 10, Miss Hiromi Saeki!
+2837 Hikaru Ichijyo
+2848 So Hiromi's taking part too...
+2937 Kei Izuchi
+2948 Hey, Hiromi's wearing a red one-piece...
+3164 Host
+3210 Host
+3219 Next, entry number 12, Miss Lynn Minmay!
+3396 Hikaru Ichijyo
+3407 Oh, it's the girl I saw in Central Park...
+3492 Hayao Kakizaki
+3608 Maximilian Jenius
+3635 Yeah... A real pocket Venus, as they say. And a cute face too... What a nice girl.
+3736 Hikaru Ichijyo
+3747 (...What's this? They've had their eye on her too...?)
+3858 Lynn Minmay
+3875 Eek! Owww!
+3941 Host
+3950 Are you all right?
+4023 Lynn Minmay
+4040 Aaah, it huuurts!
+4079 Hikaru Ichijyo
+4090 (...She... she's so cute...)
+4158 Kei Izuchi
+4169 With so many cute girls in it, Gina might not even make it to the final.
+4407 Host
+4453 Host
+4462 Next, entry number 14, Miss Doris Gravers!
+4643 Hikaru Ichijyo
+4736 Kei Izuchi
+4747 Wow, I never knew Doris looked that good all dressed up.
+4812 Now Gina's really in trouble.
+5011 Host
+5057 Host
+5066 Next, entry number 16, Miss Rianna Lesich!
+5249 Hikaru Ichijyo
+5260 Wow, it's Rianna. She sure is beautiful...
+5355 Hayao Kakizaki
+5366 Woohoo! It's Rianna! What a perfect figure!
+5467 Kei Izuchi
+5478 Against a grown-up woman like Rianna, Gina doesn't stand a chance...
+=S01_R01
+66 Kei Izuchi
+179 Talk
+186 System
+317 Talk
+324 System
+331 Go Out
+478 Talk
+485 System
+492 Go Out
+639 Hikaru
+758 Gina
+994 Gina Perona
+1022 Kei Izuchi
+1033 So, what do you think of my room?
+1084 Gina Perona
+1103 Let me see... It's tidier than I expected.
+1257 Gina Perona
+1285 Kei Izuchi
+1296 I know, shall I make some coffee?
+1345 Gina Perona
+1364 No, it's all right.
+1388 I'm going home soon, so don't bother.
+1525 Gina Perona
+1553 Gina Perona
+1572 Oh, this!
+1594 Is this your uniform, Kei?
+1635 Kei Izuchi
+1646 Y-yeah...
+1677 Gina Perona
+1696 So it's true that you've become a pilot.
+1766 Kei Izuchi
+1777 Gina...
+1806 Gina Perona
+1825 What?!
+1843 Wh-what's the matter, Kei?
+2028 Hikaru Ichijyo
+2048 Hikaru Ichijyo
+2131 Kei Izuchi
+2142 No, not at all.
+2183 Hikaru Ichijyo
+2305 Kei Izuchi
+2465 Hikaru Ichijyo
+2527 Kei Izuchi
+2663 Hikaru Ichijyo
+2683 Hikaru Ichijyo
+2770 Kei Izuchi
+2910 Hikaru Ichijyo
+3044 Hikaru Ichijyo
+3064 Hikaru Ichijyo
+3225 Kei Izuchi
+3302 Hikaru Ichijyo
+3377 Save
+3396 Load
+3415 Music On
+3434 Music Off
+3453 Quit
+3804 Kei Izuchi
+4056 Kei Izuchi
+4154 Kiss her
+4165 Grab her
+4363 Gina Perona
+4391 Kei Izuchi
+4402 Gina... I...
+4437 Gina Perona
+4456 K-Kei?!
+4495 ...!
+4513 ...
+4571 Kei Izuchi
+4582 I'm so glad you're alive...
+4629 Gina Perona
+4648 Kei...
+4673 Kei Izuchi
+4684 I felt responsible...
+4718 I kept thinking that none of this would have happened if I hadn't asked you to come...
+4789 So, to make up for it at least a little, I joined the military and became a pilot...
+4871 Gina Perona
+4890 So that's why...
+4925 Kei Izuchi
+4936 It didn't happen the way I imagined, but my dream of becoming a pilot came true.
+5092 Gina Perona
+5111 Yeah, thank you.
+5137 Well, it's late. I'm going home now...
+5205 Kei Izuchi
+5216 Yeah...
+5243 Gina Perona
+5262 I had fun today. Good night...
+5320 Kei Izuchi
+5331 Good night...
+5500 Gina Perona
+5528 Kei Izuchi
+5539 Gina... I...
+5574 Gina Perona
+5593 What?!
+5611 Stop! What are you doing?!
+5652 Kei Izuchi
+5663 Gina, I love you...
+5700 Gina Perona
+5719 Stop it!!
+5750 Kei Izuchi
+5761 Gina...
+5790 Gina Perona
+5809 There's something wrong with you today, Kei!
+5845 We'd only just found each other again, and now this... I don't want this!!
+5919 Kei Izuchi
+5930 I'm sorry...
+5959 Gina Perona
+5978 I'm going home!!
+6236 Kei Izuchi
+6453 Kei Izuchi
+6587 Gina Perona
+6744 Hiromi Saeki
+6757 This will end the game. Are you sure?
+6828 No
+6835 Yes
+7117 Kei Izuchi
+7140 What would you like to do?
+7190 Back to Title
+7205 Quit Game
+7324 Then let's go back to the title.
+7404 Please take out the disk and switch off the power.
+=S01_R03
+68 Kei Izuchi
+98 Officers' Mess
+158 Talk
+165 Look
+172 Go Out
+319 Hikaru
+334 Misa
+349 Claudia
+595 Hikaru Ichijyo
+615 Hikaru Ichijyo
+773 Kei Izuchi
+860 Hikaru Ichijyo
+871 Yeah, it is.
+1085 Misa Hayase
+1105 Kei Izuchi
+1167 Misa Hayase
+1311 Misa Hayase
+1331 Kei Izuchi
+1416 Misa Hayase
+1631 Claudia La Salle
+1692 Kei Izuchi
+1785 Claudia La Salle
+1903 The Place
+2039 Kei Izuchi
+2050 This is a lot bigger and nicer than our cafeteria at school.
+2119 I guess it's this big because it was the giants who used it at first.
+2319 Claudia La Salle
+2353 Claudia La Salle
+2465 Hikaru Ichijyo
+2476 S-sure...
+2597 Misa Hayase
+2709 Hikaru Ichijyo
+2946 Kei Izuchi
+2976 Officers' Mess
+=S01_R05
+68 Kei Izuchi
+98 Hikaru's Room
+170 Talk
+287 Talk
+294 Look
+425 Hikaru
+649 Hikaru Ichijyo
+669 Kei Izuchi
+758 Hikaru Ichijyo
+917 Hikaru Ichijyo
+937 Kei Izuchi
+1028 Hikaru Ichijyo
+1039 I see...
+1063 I was just about to go into town. Want to come along?
+1139 Kei Izuchi
+1150 Y-yes, sir.
+1202 The Room
+1426 Hikaru Ichijyo
+1446 Kei Izuchi
+1541 Hikaru Ichijyo
+1757 Hikaru Ichijyo
+1777 Kei Izuchi
+1854 Hikaru Ichijyo
+2021 Hikaru Ichijyo
+2043 Hikaru Ichijyo
+2054 Here you are.
+2093 Kei Izuchi
+2104 Excuse us, sir.
+2135 Hikaru Ichijyo
+2348 Kei Izuchi
+2378 Hikaru's Room
+=S01_VIS
+727 Gina Perona
+746 Aah, this is boring.
+783 Kei Izuchi
+794 Huh? What?
+823 Gina Perona
+842 Come on, let's at least go inside the Macross.
+972 Kei Izuchi
+983 Being out in the sun is good for your looks and your health.
+1042 If you want to see it that badly, why don't you go on your own?
+1116 Gina Perona
+1228 Sulking over a thing like that... You're such a child, Kei.
+1306 Kei Izuchi
+1317 Who's the child here?!
+1356 Gina Perona
+1375 If you love planes that much, why don't you become a pilot or something?
+1451 Kei Izuchi
+1462 And if you love songs that much, why don't you become a singer?
+1544 Gina Perona
+1563 Pfft...
+1590 Kei Izuchi
+1601 Heh heh heh...
+1630 Kei Izuchi
+1641 All right, let's go to the Macross. And after that, some lunch.
+1719 Gina Perona
+1738 No, I'll go and buy it. You can stay and look at the planes.
+1808 Kei Izuchi
+1819 Thanks. Dinner's on me, then.
+1868 Gina Perona
+1887 Don't mention it.
+1928 Kei Izuchi
+1939 The Macross, huh... I'd like to go to space too...
+2070 It happened less than an hour later...
+2129 Detecting the Zentradi fleet near Earth, the Macross was taken over by a hidden Meltrandi booby trap, and fired its main gun...
+2437 The Macross tried to escape by a fold, but took part of South Ataria Island and many civilians along, and came out of the fold near Pluto...
+2601 Separated from Gina by the Zentradi attack, Kei found himself a refugee on the Macross and volunteered for the military.
+2714 In the months that followed, the new recruit endured hard training day after day, and sharpened his skills as a pilot.
+2825 ...Then came the day of his first assignment.
+3149 Giichi Ijuin
+3198 Kei Izuchi
+3253 Everyone seems to be here. Let us begin.
+3293 You who are gathered here have come through hard training, from the day the Macross went into space until now.
+3445 Roy Focker
+3464 Today your training is over, and each of you has been assigned to a Valkyrie platoon.
+3581 Misa Hayase
+3592 Corporal Izuchi!
+3648 Kei Izuchi
+3659 Y-yes, ma'am!
+3717 Misa Hayase
+3849 Focker
+3959 Kei Izuchi
+3970 Yes, sir!
+4311 Vanessa Laird
+4336 Enemy aircraft confirmed destroyed.
+4402 Claudia La Salle
+4427 Stand down from anti-air alert.
+4485 Shammy Milliome
+4506 Quick, let's watch the rest!
+4572 Host
+4581 And now, the moment we've been waiting for... The final round!!
+4634 Who will win the crown of Miss Macross?!
+4702 Shammy Milliome
+4723 Oh no, they're already at the final round.
+4810 Kim Kabirov
+4829 Aww, we missed nearly all of it.
+4908 Shammy Milliome
+5023 Kim Kabirov
+5042 Well of course she is, silly.
+5112 Vanessa Laird
+5137 Apart from Jamis, there doesn't seem to be anyone special left...
+5236 Shammy Milliome
+5257 But that Chinese girl is pretty cute too...
+5348 Claudia La Salle
+5472 Kim Kabirov
+5491 Hey, that girl's from Macrossnald's!
+5565 Vanessa Laird
+5683 Hikaru Ichijyo
+5730 Hayao Kakizaki
+5814 Hah... hah... We made it! It's still on, Skipper!!
+5888 Hikaru Ichijyo
+5899 Yeah...
+5953 Kei Izuchi
+6091 Host
+6100 Now let's hear from our happy finalists!
+6207 Hiromi Saeki
+6220 To be honest, I'm a bit bewildered.
+6258 I keep wondering if someone like me should be in the final...
+6359 Doris Gravers
+6380 To be honest, I got this far by pure luck!
+6433 I'm, like, super lucky!
+6497 Rianna Lesich
+6520 Well, it's an honor to have made the final...
+6571 ...I hope this has been of some help to my club.
+6666 Gina Perona
+6685 I've come this far thanks to all of you...
+6742 Thank you so much.
+6814 Lynn Minmay
+6831 I'd given up hope already. It really feels like a dream.
+6934 Jamis Merin
+7100 Roy Focker
+7192 Well, it only proves you're healthy men!
+7239 Hikaru Ichijyo
+7250 R-Roy!
+7306 Maximilian Jenius
+7333 All right!
+7353 At this rate, that Minmay girl might actually do it...
+7454 Hayao Kakizaki
+7465 No way! It's got to be Rianna!!
+7542 Roy Focker
+7561 I doubt it...
+7589 This contest is only meant to make Jamis more popular...
+7688 Kei Izuchi
+7699 She's famous, sure, but you never know.
+7794 Roy Focker
+7813 An actress of her standing would normally be a guest judge.
+7876 If she takes part herself instead...
+7963 Maximilian Jenius
+8065 Hikaru Ichijyo
+8076 So that's it!
+8138 Hayao Kakizaki
+8149 No!
+8165 Today the whole audience gets to vote! I won't let them get away with it!!
+8278 Host
+8287 ...These six beauties are the finalists chosen by our panel of judges!
+8368 And now you, the audience, will vote to decide which one of them becomes Miss Macross!
+8482 Have you made up your minds, ladies and gentlemen?
+8541 The Miss Macross Contest! It's time to vote!!
+8600 Is everybody ready?
+8634 On my signal, please press the button in your hand!
+8689 And now... Switch on!!
+8769 Jamis Merin
+8788 (...At last. My victory is certain, of course. The only question is how badly I'll beat those girls...)
+8941 Host
+8950 We have a winner! We have a winner!!
+8988 Miss Macross is... Miss Lynn Minmay!!
+9111 Jamis Merin
+9130 (Th-that... that can't be...)
+9211 Host
+9220 The Miss Macross Contest, celebrating the opening of MBS, the Macross Broadcasting Station.
+9289 Miss Lynn Minmay has been chosen as our queen!
+9350 Congratulations! Our glorious idol, Miss Macross!
+9407 Congratulations, Lynn Minmay!!
+9483 Lynn Minmay
+9500 Thank you all so much for supporting me!!
+9607 Hikaru Ichijyo
+9618 So that girl is Miss Macross...
+9780 After a desperate battle, the Macross was finally defeated... With its loss, the culture of the Protoculture vanished forever...
+10093 Gina Perona
+10112 The game will end now. What would you like to do?
+10185 Back to Title
+10200 Quit Game
+10319 Then let's go back to the title.
+10399 Please take out the disk and switch off the power.
+=S02_ADV
+68 Kei Izuchi
+133 Kei Izuchi
+144 Where shall I go?
+194 Command Office
+211 ARMD-01
+224 Cafe
+231 Fast Food
+248 Central Park
+611 Kei Izuchi
+=S02_C04
+78 Kei Izuchi
+108 Central Park
+202 Kei Izuchi
+232 Central Park
+304 Look
+311 Go Out
+444 Talk
+451 Look
+582 Doris
+830 Doris Gravers
+860 Doris Gravers
+881 I... My boyfriend broke up with me.
+926 Kei Izuchi
+937 He broke up with you?
+1058 Doris Gravers
+1088 Doris Gravers
+1109 He was going out with somebody else at the same time.
+1149 And I happened to see the two of them together...
+1227 Kei Izuchi
+1238 What a creep...
+1279 Doris Gravers
+1300 So I asked him to his face.
+1510 Doris Gravers
+1540 Kei Izuchi
+1551 Don't cry anymore, Doris...
+1585 Just forget about a guy like that.
+1630 Doris Gravers
+1651 Kei...
+1695 Kei Izuchi
+1706 Doris...
+1855 Doris Gravers
+1885 Kei Izuchi
+1896 It's late, so...
+1939 Doris Gravers
+1960 Yeah. See you tomorrow, then.
+1999 Kei Izuchi
+2010 Yeah, see you.
+2068 The Park
+2216 Kei Izuchi
+2227 It's quite a pretty park. Lots of green, and even an artificial river.
+2329 Kei Izuchi
+2340 I bet this park is full of couples at night.
+2436 Kei Izuchi
+2447 Of course, at night there's nothing but couples here.
+2609 Doris Gravers
+2639 Kei Izuchi
+2707 Doris Gravers
+2728 Kei...
+2755 Kei Izuchi
+2766 What's the matter, Doris?
+2992 Kei Izuchi
+3022 Central Park
+3210 Kei Izuchi
+3240 Central Park
+=S02_C05
+66 Kei Izuchi
+96 Macrossnald's
+153 Talk
+160 Look
+167 Order
+176 Go Out
+337 Shop Clerk
+573 Shop Clerk
+591 Kei Izuchi
+602 Um, excuse me.
+639 Shop Clerk
+648 What can I do for you?
+689 Kei Izuchi
+700 I don't see Doris. Is she off today?
+760 Shop Clerk
+769 I'm told she isn't feeling well. She's been off for three days.
+839 Kei Izuchi
+1022 Shop Clerk
+1040 Kei Izuchi
+1131 Shop Clerk
+1140 I'm terribly sorry, but we're not allowed to give that out to customers.
+1232 Kei Izuchi
+1243 Please, just this once!
+1278 Shop Clerk
+1287 I'm terribly sorry.
+1322 Kei Izuchi
+1333 I'm really worried about her!
+1374 Shop Clerk
+1404 You win! Here you are.
+1445 Kei Izuchi
+1456 Thank you!
+1575 Shop Clerk
+1593 Shop Clerk
+1639 Kei Izuchi
+1650 No, nothing...
+1708 The Place
+1844 Kei Izuchi
+1910 And all the girls working here are so cute.
+2100 Shop Clerk
+2118 Shop Clerk
+2127 Welcome!
+2153 What can I get you?
+2190 Kei Izuchi
+2298 Shop Clerk
+2307 Sorry to have kept you waiting.
+2524 Shop Clerk
+2542 Shop Clerk
+2551 Welcome!
+2757 Kei Izuchi
+2787 Macrossnald's
+=S02_C06
+102 And then, the next day...
+290 Kei Izuchi
+428 Hiromi Saeki
+456 Kei Izuchi
+467 Wow, Minmay really is popular.
+527 Hiromi Saeki
+614 Kei Izuchi
+662 Hiromi Saeki
+716 Kei Izuchi
+855 Film Director
+908 Film Director
+919 Thank you all so much for coming so early today.
+982 With the military's tremendous support, we have completed "Little White Dragon"!
+1061 We owe it all to your kind encouragement, and we are truly grateful.
+1130 And now, let's welcome our two leading stars!!
+1203 Lynn Kaifun! And Lynn Minmay!!
+1292 Lynn Minmay
+1309 I caused the director and the staff no end of trouble.
+1374 But I did my very best, in my own way.
+1443 Please enjoy the film to the end.
+1579 Hiromi Saeki
+1634 Kei Izuchi
+1645 Hey, those are pretty good special effects. They're really well done...
+1725 Hiromi Saeki
+1738 You know a lot about movies too, Kei?
+1794 Kei Izuchi
+1805 Yeah... Is that a surprise too?
+1848 Hiromi Saeki
+1861 Heehee, not at all.
+1939 Lynn Minmay
+1998 Lynn Minmay
+2015 "Little White Dragon!"
+2037 "Wait! Little White Dragon!"
+2069 "Little White Dragon! Please! Come back!!"
+2153 Hiromi Saeki
+2175 Kei Izuchi
+2186 That was a pretty good movie.
+2231 Hiromi Saeki
+2244 Yeah, I enjoyed it.
+2281 Kei Izuchi
+2292 Well, now that the movie's over, let's take a stroll around town.
+2363 Hiromi Saeki
+2376 Oh...
+2405 Kei Izuchi
+2416 Ah, oh...
+2440 What's Gina doing here...?
+2510 Gina Perona
+2529 But why...?
+2564 Kei Izuchi
+2575 Huh...?
+2602 Gina Perona
+2621 Why are you and Hiromi at the movies together, Kei?
+2714 Hiromi Saeki
+2727 You've got it wrong, Gina...
+2766 Kei Izuchi
+2777 It's all right, Hiromi. You've got nothing to apologize for...
+2862 Explain yourself
+2877 Don't explain
+3003 Kei Izuchi
+3014 Hiromi's been feeling down, so I asked her out to cheer her up.
+3125 Gina Perona
+3144 Why would you do a thing like that, Kei?
+3193 Kei Izuchi
+3204 Why not?! We're friends!!
+3253 Gina Perona
+3272 You're nice to just any girl, aren't you, Kei?!
+3338 Kei Izuchi
+3349 Hey, you don't have to put it like that!
+3400 Gina Perona
+3419 That's enough! Kei, you idiot!!
+3462 Kei Izuchi
+3473 Hey, Gina!
+3536 Hiromi Saeki
+3585 Kei Izuchi
+3596 Oh no, a scramble?!
+3634 I'm sorry, Hiromi. I have to go out there too.
+3710 Hiromi Saeki
+3723 It's all right. Good luck, Kei!
+3846 Kei Izuchi
+3857 It's none of your business who I go out with, or where!
+3899 Do showbiz people have so much time that they can meddle in other people's private lives?!
+4002 Gina Perona
+4021 So you are angry... about me making my debut...
+4124 Hiromi Saeki
+4137 I'm sorry, Gina...
+4171 But it's not Kei's fault. It's mine...
+4266 Gina Perona
+4285 I don't want to hear it!!
+4317 I've had enough! Kei, you idiot!!
+4370 Kei Izuchi
+4381 Hey, Gina! Wait!!
+4456 Hiromi Saeki
+4505 Kei Izuchi
+4516 Oh no, a scramble?!
+4554 I'm sorry, Hiromi. I have to go out there too.
+4630 Hiromi Saeki
+4643 It's all right. Good luck, Kei!
+4831 ...And then, the next day
+5019 Kei Izuchi
+5157 Doris Gravers
+5193 Kei Izuchi
+5204 Wow, Minmay really is popular.
+5264 Doris Gravers
+5285 So you're a Minmay fan, Kei. I never knew that.
+5359 Kei Izuchi
+5407 Doris Gravers
+5465 Kei Izuchi
+5627 Film Director
+5680 Film Director
+5691 Thank you all so much for coming so early today.
+5754 With the military's tremendous support, we have completed "Little White Dragon"!
+5833 We owe it all to your kind encouragement, and we are truly grateful.
+5902 And now, let's welcome our two leading stars!!
+5975 Lynn Kaifun! And Lynn Minmay!!
+6064 Lynn Minmay
+6081 I caused the director and the staff no end of trouble.
+6146 But I did my very best, in my own way.
+6215 Please enjoy the film to the end.
+6351 Doris Gravers
+6414 Kei Izuchi
+6425 Hey, those are pretty good special effects. It's really well made...
+6505 Doris Gravers
+6526 Do you know a lot about movies too, Kei?
+6562 Don't tell me you're a nerd?
+6601 Kei Izuchi
+6612 You don't have to put it like that.
+6657 Doris Gravers
+6678 Ahaha, sorry, sorry.
+6754 Lynn Minmay
+6813 Lynn Minmay
+6830 Thank you, Little White Dragon!
+6860 Little White Dragon! Little White Dragon!!
+6926 Doris Gravers
+6956 Kei Izuchi
+6967 That was a pretty good movie.
+7012 Doris Gravers
+7033 Yeah, I guess it was pretty good.
+7084 Kei Izuchi
+7095 Well, now that the movie's over, let's take a stroll around town.
+7166 Doris Gravers
+7187 Hey, that girl... Isn't she the Miss Macross runner-up?
+7257 Kei Izuchi
+7268 Ah, oh...
+7292 What's Gina doing here...?
+7362 Gina Perona
+7381 But why...?
+7416 Kei Izuchi
+7427 Huh...?
+7454 Gina Perona
+7473 Why are you and Doris at the movies together, Kei?
+7570 Doris Gravers
+7591 So what? It's just a movie. He can see it with anyone he likes!
+7700 Gina Perona
+7719 Well! Aren't you being familiar! Don't you talk about Kei as if he were yours!
+7810 Explain yourself
+7825 Don't explain
+7951 Kei Izuchi
+7962 Listen to me, Gina!
+7992 Doris was feeling down, so I asked her out to cheer her up.
+8097 Gina Perona
+8116 Why do you have to go and do a thing like that, Kei?
+8186 Kei Izuchi
+8197 Why not?! We're friends!!
+8246 Gina Perona
+8265 You're nice to just any girl, aren't you, Kei?!
+8331 Kei Izuchi
+8342 Hey, you don't have to put it like that!
+8393 Gina Perona
+8412 That's enough! Kei, you idiot!!
+8455 Kei Izuchi
+8466 Hey, Gina!
+8529 Doris Gravers
+8586 Kei Izuchi
+8597 Oh no, a scramble?!
+8635 I'm sorry, Doris. I have to go out there too.
+8703 Doris Gravers
+8724 It's all right. Good luck, Kei!
+8813 Kei Izuchi
+8824 It's none of your business who I go out with, or where!
+8866 Do showbiz people have so much time that they can meddle in other people's private lives?!
+8942 Gina Perona
+8961 So you are angry... about me making my debut...
+9064 Doris Gravers
+9085 Kei, isn't that going a bit too far?
+9127 I feel sorry for Gina!
+9205 Gina Perona
+9224 I don't need your pity!
+9262 I've had enough! Kei, you idiot!!
+9315 Kei Izuchi
+9326 Hey, Gina! Wait!!
+9401 Doris Gravers
+9458 Kei Izuchi
+9469 Oh no, a scramble?!
+9507 I'm sorry, Doris. I have to go out there too.
+9575 Doris Gravers
+9596 It's all right. Good luck, Kei!
+9838 Kei Izuchi
+9976 Hiromi Saeki
+10157 Kei Izuchi
+10295 Doris Gravers
+=S02_C07
+66 Kei Izuchi
+188 Talk
+195 Look
+326 Talk
+333 Look
+340 Go Out
+487 Talk
+494 Look
+501 Go Out
+648 Hiromi
+661 Waitress
+798 Waitress
+1050 Hiromi Saeki
+1072 Hiromi Saeki
+1085 Oh, Kei.
+1109 What's wrong? You look so down.
+1165 Kei Izuchi
+1176 One of the older pilots I fly with died in an accident today.
+1218 He was a good man... And then something like that has to happen.
+1302 Hiromi Saeki
+1315 Oh, no...
+1420 Kei Izuchi
+1501 Hiromi Saeki
+1593 Kei Izuchi
+1604 We haven't seen each other in so long, and you have to see me in this sorry state.
+1688 Hiromi Saeki
+1701 No, not at all.
+1742 Kei Izuchi
+1753 Oh, by the way, you came so close at Miss Macross the other day.
+1827 Hiromi Saeki
+1977 Hiromi Saeki
+1999 Kei Izuchi
+2084 Hiromi Saeki
+2134 Kei Izuchi
+2145 Someone?
+2168 Hiromi Saeki
+2181 He promised me he'd come when he was done with his work in the military.
+2287 Kei Izuchi
+2298 His work in the military?!
+2335 Kei Izuchi
+2346 It can't be...
+2375 Hiromi Saeki
+2388 What's wrong, Kei?
+2517 Hiromi Saeki
+2539 Kei Izuchi
+2550 Can I ask you something? The person you're waiting for... what's his name?
+2620 Hiromi Saeki
+2695 Kei Izuchi
+2706 What kind of work does he do?
+2751 Hiromi Saeki
+2854 Kei Izuchi
+2865 (I knew it...)
+2984 Tell the truth
+2997 Cover it up
+3121 Kei Izuchi
+3132 Hiromi, please try to stay calm and listen.
+3188 Hiromi Saeki
+3201 O-okay...
+3234 Kei Izuchi
+3311 Hiromi Saeki
+3324 What?!
+3351 Kei Izuchi
+3450 Hiromi Saeki
+3463 N-no!!
+3489 Why? Why?!
+3532 Kei Izuchi
+3571 I was right there with him, and I couldn't do a thing...
+3670 Hiromi Saeki
+3765 Kei Izuchi
+3776 Y-yeah...
+3802 (No, it's not that he isn't coming. He can't come...)
+3874 Hiromi Saeki
+3969 Kei Izuchi
+3980 Y-yeah...
+4006 (I can't. I just can't tell her...)
+4162 Hiromi Saeki
+4196 Hiromi Saeki
+4258 Kei Izuchi
+4425 Hiromi Saeki
+4447 Kei Izuchi
+4458 Well, I'd better be going...
+4503 Hiromi Saeki
+4516 I'm going to wait a little longer, then.
+4575 Goodbye.
+4604 Kei Izuchi
+4615 Goodbye...
+4776 Waitress
+4800 Kei Izuchi
+4811 Excuse me, isn't Gina working today?
+4879 Waitress
+4894 Oh, Gina quit yesterday.
+4962 Kei Izuchi
+4973 She quit?!
+5094 Waitress
+5118 Kei Izuchi
+5129 Why did she quit?
+5180 Waitress
+5195 She said she'd been scouted by a talent agency.
+5271 Kei Izuchi
+5282 A talent agency?
+5441 Waitress
+5465 Waitress
+5514 The Place
+5523 Window
+5673 Kei Izuchi
+5684 The antique furnishings and the classical music always calm me down here.
+5818 Kei Izuchi
+5993 Waitress
+6017 Waitress
+6032 Welcome!
+6242 Kei Izuchi
+6462 Kei Izuchi
+6599 Hiromi Saeki
+=S02_C09
+70 Kei Izuchi
+100 Command Office
+171 Go Out
+395 Dee Vermil
+425 Dee Vermil
+446 Don't let it get you down, Izuchi...
+497 Let's go and get something to eat. It's on me today...
+578 Take up the offer
+593 Not today
+719 Kei Izuchi
+730 ...You're right. I'll take you up on that, then.
+798 Dee Vermil
+819 Yeah, that's more like it.
+851 It's not like you to be so down.
+911 Kei Izuchi
+922 What's up, Dee?
+954 It's not like you to be so nice all of a sudden.
+1016 Dee Vermil
+1037 Oh, come off it. Let's go!
+1095 Kei Izuchi
+1106 H-hey! Wait!
+1180 Kei Izuchi
+1191 No, I'll pass for today...
+1236 Dee Vermil
+1257 Izuchi...
+1284 Kei Izuchi
+1295 I'm just not in the mood. Sorry, but could you leave me alone...?
+1565 Kei Izuchi
+1595 Command Office
+1787 Kei Izuchi
+1817 Command Office
+1926 Dee Vermil
+=S02_C10
+66 Kei Izuchi
+96 Prometheus
+164 Talk
+171 Look
+302 Talk
+309 Look
+316 Go Out
+463 Rianna
+472 Focker
+483 Dee
+733 Rianna Lesich
+765 Rianna Lesich
+788 Oh, Kei, are you on a date with a different girl today?
+852 Kei Izuchi
+863 Please don't tease me. She's not my girlfriend.
+1025 Rianna Lesich
+1057 Kei Izuchi
+1068 Rianna, you came so close at the Miss Macross contest.
+1144 Rianna Lesich
+1167 I guess it was hopeless for an old lady like me.
+1233 Kei Izuchi
+1244 That's not true, you're still young and beautiful.
+1314 Rianna Lesich
+1337 Heehee, thank you.
+1516 Roy Focker
+1544 Roy Focker
+1637 Kei Izuchi
+1808 Roy Focker
+1836 Roy Focker
+1923 Kei Izuchi
+1934 What?
+1961 Roy Focker
+2052 Kei Izuchi
+2104 Roy Focker
+2227 Kei Izuchi
+2238 Oh!
+2353 Roy Focker
+2381 Roy Focker
+2545 Kei Izuchi
+2556 Yes, ma'am!
+2725 Dee Vermil
+2755 Dee Vermil
+2803 Kei Izuchi
+2814 What's up, Dee?
+2855 Dee Vermil
+2876 Huh? Oh...
+2909 Kei Izuchi
+2920 (I see... Dee's troubled too.)
+3067 Dee Vermil
+3097 Kei Izuchi
+3108 Hey, Dee?
+3141 Dee Vermil
+3162 What?
+3187 Kei Izuchi
+3198 The two of us having dinner alone at the same table like this...
+3271 It's almost as if we were a couple.
+3314 Dee Vermil
+3380 Kei Izuchi
+3391 What's this, Dee?! Are you embarrassed?
+3537 Dee Vermil
+3567 Kei Izuchi
+3578 You're more innocent than I thought, Dee...
+3638 Dee Vermil
+3659 I said, stop it! If you keep teasing me, I'll get angry!!
+3733 Kei Izuchi
+3744 Hahaha, I was only joking. Sorry about that.
+3823 The Place
+3959 Kei Izuchi
+3970 It's quite a big place.
+4002 Most of the customers seem to be soldiers.
+4137 Rianna Lesich
+4169 Rianna Lesich
+4192 Oh, welcome.
+4317 Dee Vermil
+4347 Kei Izuchi
+4358 Thanks for the dinner.
+4388 That was a lot of fun.
+4429 Dee Vermil
+4487 Kei Izuchi
+4498 Yeah, see you.
+4694 Kei Izuchi
+4724 Prometheus
+=S02_C11
+66 Kei Izuchi
+96 ARMD-01
+147 Look
+154 Go Out
+287 VF-X3
+437 Kei Izuchi
+448 Damn it! If it weren't for this thing... If only it didn't exist...
+528 Kei Izuchi
+539 Captain Haskade, I'll carry on what you began...
+598 Please rest in peace...
+810 Kei Izuchi
+840 ARMD-01
+=S02_EVN
+177 Shammy Milliome
+198 Defold reaction at three o'clock!
+276 Vanessa Laird
+301 Message from the radar room! Unidentified objects closing in fast from behind!
+414 Misa Hayase
+425 Large numbers of enemy battle pods approaching!
+510 Captain Global
+527 So they've come! Misa, battle stations, immediately!!
+617 Misa Hayase
+628 Roger! Delta One to ARMD-01, ARMD-02 and all Valkyrie platoons!
+709 Enemy attack! Enemy attack! All aircraft, scramble!!
+764 I repeat! Valkyrie squadrons! All aircraft, scramble!!
+879 Roy Focker
+898 Skull One to Delta One. Skull Squadron, taking off!
+993 Hikaru Ichijyo
+1080 Kei Izuchi
+1142 (Captain Haskade, please watch over me...)
+1247 Broken Heart
+1762 Hayao Kakizaki
+1809 Kei Izuchi
+1829 Hayao Kakizaki
+1937 Hikaru Ichijyo
+1948 Yes, he's come a remarkably long way in such a short time.
+2008 Kei Izuchi
+2019 Oh, it's nothing.
+2253 Claudia La Salle
+2314 Captain Global
+2340 Claudia La Salle
+2365 Captain! There are too many of them!
+2439 Misa Hayase
+2551 Hikaru Ichijyo
+2562 Roger!
+=S02_R01
+66 Kei Izuchi
+155 Use the phone
+164 Look
+173 System
+182 Go Out
+379 Gina
+510 Gina
+519 Doris
+652 Gina
+661 Hiromi
+794 Gina
+803 Doris
+812 Hiromi
+1012 Kei Izuchi
+1023 Huh, no answer... Is she out again today?
+1078 I wonder what's up with Gina lately.
+1223 Gina Perona
+1257 Gina Perona
+1276 Y-yes, hello! This is Gina Perona!
+1327 Kei Izuchi
+1338 What's the rush?
+1387 Gina Perona
+1406 Huh? Kei?
+1437 Kei Izuchi
+1448 It's me. What's going on?
+1491 Gina Perona
+1510 Oh, sorry! Was that you who called just now too?
+1584 Kei Izuchi
+1595 Yeah, that was me.
+1630 Gina Perona
+1649 Sorry, I was in the shower.
+1696 Kei Izuchi
+1707 I heard you were the Miss Macross runner-up. Congratulations!
+1785 Gina Perona
+1804 Thank you!
+1835 Kei Izuchi
+1846 I haven't been able to reach you lately. Are you busy these days, Gina?
+1924 Gina Perona
+1943 Sorry I haven't been in touch.
+1977 You see, an agency has scouted me. They asked if I'd like to become a singer.
+2061 Kei Izuchi
+2072 I bet they did. You were the runner-up, after all.
+2108 So, what did you say?
+2143 Gina Perona
+2162 Well, I thought I'd try taking some lessons first, and then think it over...
+2257 Don't do that!
+2276 I'll support you!
+2406 Kei Izuchi
+2417 Don't do that!
+2445 You, a singer? That's just not you!!
+2496 Gina Perona
+2515 Why...?
+2544 Kei Izuchi
+2555 W-well, that's...
+2588 Gina Perona
+2607 I was sure you'd be happy for me... Why? Why can't you just be happy for me?!
+2703 Kei Izuchi
+2741 Gina Perona
+2760 You became a pilot too, didn't you, Kei? This could be my dream coming true!
+2852 Kei Izuchi
+2863 W-well, that's...
+2887 I joined the military because I wanted to protect you, Gina.
+2944 It's not as if being a pilot was my dream...
+3016 Gina Perona
+3035 Liar! You joined before we even found each other again!
+3090 That's it, I've had enough!
+3123 Kei Izuchi
+3134 Hey, Gina!
+3158 She hung up...
+3224 Kei Izuchi
+3235 That's great!
+3257 It's the chance of a lifetime. I'll support you!
+3327 Gina Perona
+3346 Kei?!
+3371 Kei Izuchi
+3382 What's the matter? Why so surprised?
+3427 Gina Perona
+3446 Well... I thought you'd be against it.
+3497 Kei Izuchi
+3508 Why would I be against it? Being a singer is your dream, isn't it?
+3567 My dream of becoming a pilot came true. Now it's your turn.
+3647 Gina Perona
+3666 Thank you, Kei...
+3694 I'll do my best!
+3762 Kei Izuchi
+3773 It's late, so I'll hang up now.
+3813 Good night, Gina...
+3852 Gina Perona
+3871 Good night...
+3920 Kei Izuchi
+3931 Oh, that's right!
+3955 Gina, you know Hiromi's phone number, don't you?
+4027 Gina Perona
+4046 I do... Why?
+4091 Kei Izuchi
+4102 Oh, don't get me wrong.
+4130 I met Hiromi in town today, and she seemed to be feeling really down...
+4224 Gina Perona
+4243 Why should you be the one to call her?
+4283 I have something to do with the reason she's feeling down.
+4425 Gina Perona
+4444 So that's why...
+4470 I see. I'll give you the number.
+4513 Kei Izuchi
+4524 Thank you, Gina.
+4552 It's late, so I'll hang up now.
+4592 Good night, Gina...
+4631 Gina Perona
+4650 Good night...
+4734 Kei Izuchi
+4745 Huh, no answer...
+4775 Maybe she's gone out somewhere.
+4964 Doris Gravers
+4997 Doris Gravers
+5018 Yes... This is Gravers...
+5067 Kei Izuchi
+5078 Hello, my name is Izuchi. Is Doris at home, please?
+5158 Doris Gravers
+5179 This is Doris... Is that you, Kei?
+5224 Kei Izuchi
+5235 Yeah, it's me...
+5265 You did great at Miss Macross. A special prize, I hear!
+5347 Doris Gravers
+5368 Kei...
+5393 Kei Izuchi
+5404 What's wrong, Doris? Are you crying?
+5457 Doris Gravers
+5478 No... It's nothing.
+5521 Kei Izuchi
+5578 I happened to get some tickets, so I was wondering if you'd like to come with me.
+5672 Doris Gravers
+5693 Sure... I'd like that...
+5723 But can I see you right now?
+5774 Kei Izuchi
+5785 Huh? Why, what's the matter?
+5828 Doris Gravers
+5849 ...I really have to see you. I'll be waiting in Central Park...
+5921 Kei Izuchi
+5932 Hey, wait a mi...
+5964 She hung up... I wonder what's wrong with Doris...
+6079 Kei Izuchi
+6090 Huh, no answer...
+6120 She may have left home already...
+6312 Hiromi Saeki
+6340 Hiromi Saeki
+6353 Yes... This is Saeki...
+6396 Kei Izuchi
+6407 Hello, my name is Izuchi. Is Hiromi at home, please?
+6487 Hiromi Saeki
+6500 Kei?!
+6529 Kei Izuchi
+6540 Yeah...
+6567 Hiromi Saeki
+6580 If it's about him, I've heard...
+6627 Kei Izuchi
+6638 Huh...?
+6665 Hiromi Saeki
+6678 He never came, so I asked the military...
+6752 Kei Izuchi
+6790 Hiromi Saeki
+6803 Why didn't you tell me then?
+6871 Kei Izuchi
+6882 I'm sorry. I didn't think I could bear to see you so sad...
+6953 But then I thought... I had to tell you after all, so I called...
+7035 Hiromi Saeki
+7048 I'm sorry, I didn't mean to blame you...
+7120 Kei Izuchi
+7131 It's all right.
+7161 I know!
+7259 Hiromi Saeki
+7272 What?!
+7299 Kei Izuchi
+7310 At a time like this, shutting yourself up at home only makes you brood.
+7400 Hiromi Saeki
+7413 Thank you very much.
+7452 Kei Izuchi
+7463 I'm glad!
+7483 It's late, so I'll hang up now.
+7523 Good night, Hiromi...
+7568 Hiromi Saeki
+7581 Good night...
+7763 Hiromi Saeki
+7791 Hiromi Saeki
+7804 Yes... This is Saeki...
+7847 Kei Izuchi
+7858 Hello, my name is Izuchi. Is Hiromi at home, please?
+7938 Hiromi Saeki
+7951 Kei?!
+7980 Kei Izuchi
+7991 I thought you might be feeling down.
+8046 Hiromi Saeki
+8059 And you called me just for that?
+8116 Kei Izuchi
+8127 Yeah...
+8154 Hiromi Saeki
+8167 I'm so happy...
+8198 Kei Izuchi
+8209 I'm relieved, though.
+8233 I thought you'd be feeling even worse, but you sound all right...
+8317 Hiromi Saeki
+8330 I'm sorry to be so much trouble...
+8375 Kei Izuchi
+8386 I know!
+8484 Hiromi Saeki
+8497 What?!
+8524 Kei Izuchi
+8535 At a time like this, shutting yourself up at home only makes you brood.
+8625 Hiromi Saeki
+8638 Thank you very much.
+8677 Kei Izuchi
+8688 I'm glad!
+8708 It's late, so I'll hang up now.
+8748 Good night, Hiromi...
+8793 Hiromi Saeki
+8806 Good night...
+8901 The Room
+9020 The Room
+9029 On the desk
+9191 Kei Izuchi
+9202 My room's pretty bare compared to the Colonel's.
+9273 Well, the less you own, the less there is to tidy up.
+9342 Maybe a room like this is actually quite comfortable.
+9458 Kei Izuchi
+9469 Oh, I almost forgot!
+9568 Let's see, it's called "Little White Dragon", and it opens... tomorrow?
+9664 Kei Izuchi
+9675 Now I'm in trouble. Who should I ask?
+9749 Save
+9768 Load
+9787 Music On
+9806 Music Off
+9825 Quit
+10176 Kei Izuchi
+10428 Kei Izuchi
+10513 Kei Izuchi
+10794 Kei Izuchi
+10928 Gina
+10936 Hiromi
+10944 Doris
+10952 Dee
+11126 Kei Izuchi
+11260 Gina Perona
+11417 Hiromi Saeki
+11430 This will end the game. Are you sure?
+11501 No
+11508 Yes
+11790 Kei Izuchi
+11813 What would you like to do?
+11863 Back to Title
+11878 Quit Game
+11997 Then let's go back to the title.
+12077 Please take out the disk and switch off the power.
+=S02_VIS
+476 Broken Heart
+602 The Miss Macross contest, held to celebrate the opening of the ship's TV station, was won by an unknown girl named Lynn Minmay.
+1128 Shammy Milliome
+1185 Kei Izuchi
+1211 Shammy Milliome
+1232 The following persons will report to Joint Operations Command!
+1394 Kei Izuchi
+1405 They could just contact people directly instead of announcing it to the whole ship...
+1480 Anyway, a summons like that has nothing to do with me...
+1554 Shammy Milliome
+1575 Lieutenant Erich Reinders, Corporal Kei Izuchi. That is all!
+1645 Kei Izuchi
+1656 Why are they calling me?
+1800 Giichi Ijuin
+1849 Kei Izuchi
+1875 Giichi Ijuin
+1888 Everyone seems to be here. Let us begin.
+1928 You who are gathered here have been chosen as test pilots for a newly developed Valkyrie.
+2055 Kei Izuchi
+2066 ...I'm a test pilot?
+2142 Roy Focker
+2161 Our Valkyries are no match for the Zentradi battle pods in space combat, so for now they fly with extra weapons bolted on.
+2301 But the Valkyrie has already reached its limits, and we can't go on forever just adding weapons.
+2396 So the military has decided to go ahead with a project that's long been planned: developing the next main Valkyrie!
+2558 Giichi Ijuin
+2571 You are the best pilots, chosen from every Valkyrie squadron!
+2793 Dismissed!!
+2849 Kei Izuchi
+2860 Major Focker, why was somebody like me chosen as a test pilot?
+2981 Roy Focker
+3101 Kei Izuchi
+3112 Even so, I'm still...
+3155 Roy Focker
+3337 Kei Izuchi
+3348 I understand. I'll do my best, sir!
+3837 Lyle Haskade
+3867 Kei Izuchi
+3893 Lyle Haskade
+3914 Corporal Izuchi, how's it going?
+3957 Kei Izuchi
+4037 And the VF-X3 is going to have four of these, isn't it?
+4109 Lyle Haskade
+4130 Yes, that's right.
+4190 Dee Vermil
+4297 Kei Izuchi
+4308 Roger! Slowing down!
+4374 Lyle Haskade
+4395 It's about time! All aircraft, return to the ship!
+4568 Lyle Haskade
+4625 Kei Izuchi
+4651 Lyle Haskade
+4777 Giichi Ijuin
+4790 Good work!
+4808 Get a good rest, all of you!
+4846 Izuchi! You stay here!!
+4887 Kei Izuchi
+4898 Yes, sir!
+4923 Giichi Ijuin
+4936 Izuchi, what do you call that kind of flying?!
+4974 Since when have I been teaching you acrobatics?!
+5046 Kei Izuchi
+5057 I'm sorry...
+5081 But, sir, our mission is to collect all kinds of data!
+5159 Giichi Ijuin
+5172 If just one of you breaks the pace, the whole plan is thrown off!
+5247 I thought you had a bit more foresight than that...
+5422 And then, the next day...
+5723 Lyle Haskade
+5753 Kei Izuchi
+5779 Lyle Haskade
+5800 That's the VF-X3 for you! It responds well!
+5846 I'm moving on to the rapid acceleration test! Izuchi, Dee, back me up!
+5955 Dee Vermil
+5976 Roger! Izuchi, you take the left!
+6025 Kei Izuchi
+6036 Roger!
+6095 Lyle Haskade
+6116 Gwah, what the...!!
+6144 Why?! Why won't it slow down?!
+6190 Oh no, aaargh! My body...! I'm being crushed!!
+6287 Dee Vermil
+6355 Kei Izuchi
+6366 What on earth is going on?! It's not slowing down at all!!
+6498 Lyle Haskade
+6519 Ugh... I'm sorry, Izuchi! I'm done for. Look after Hiromi... Please look after Hiromi... Guh!
+6617 Kei Izuchi
+6826 Dee Vermil
+6883 Kei Izuchi
+6909 Kei Izuchi
+7000 Dee Vermil
+7021 By the time he reached the medical center, it was too late. His internal organs had ruptured...
+7140 Giichi Ijuin
+7216 It was designed for maneuverability above all, but the inertia control system wasn't reliable...
+7289 I knew that, and I went ahead with the test anyway. I'm responsible too.
+7361 Kei Izuchi
+7372 ...What's going to happen to it?
+7419 Giichi Ijuin
+7530 Kei Izuchi
+7541 I see...
+7920 Dee Vermil
+7950 Kei Izuchi
+7976 Dee Vermil
+7997 Kei, we managed to protect the ship.
+8040 Kei Izuchi
+8051 Yeah, somehow...
+8090 Dee Vermil
+8185 Kei Izuchi
+8309 Hikaru Ichijyo
+8320 Izuchi, we're heading back!!
+8367 Kei Izuchi
+8378 Roger!
+8522 After a desperate battle, the Macross was finally defeated... With its loss, the culture of the Protoculture vanished forever...
+8835 Gina Perona
+8854 The game will end now. What would you like to do?
+8927 Back to Title
+8942 Quit Game
+9061 Then let's go back to the title.
+9141 Please take out the disk and switch off the power.
+=S03_ADV
+68 Kei Izuchi
+133 Kei Izuchi
+144 Where shall I go?
+194 Command Office
+211 Cafe
+218 Central Park
+227 Disco
+576 Kei Izuchi
+=S03_C04
+66 Kei Izuchi
+96 Central Park
+180 Talk
+187 Look
+318 Talk
+325 Look
+332 Go Out
+503 Hiromi
+622 Doris
+741 Dee
+989 Hiromi Saeki
+1011 Kei Izuchi
+1022 Come to think of it, this is where I first met you, Hiromi...
+1108 Hiromi Saeki
+1121 Yes, come to think of it...
+1254 Hiromi Saeki
+1276 Kei Izuchi
+1287 It's been three months since then...
+1319 It seems long, and yet it went by so quickly.
+1360 Hiromi Saeki
+1373 Yes. And now I'm a pilot...
+1428 Kei Izuchi
+1439 And I'm your leader...
+1572 Hiromi Saeki
+1594 Kei Izuchi
+1605 The two of us here together... I wonder if we look like a couple.
+1683 Hiromi Saeki
+1723 Kei Izuchi
+1734 Oh, sorry, sorry, I was only joking...
+1796 Hiromi Saeki
+1809 Aah, if only you were my boyfriend, Kei...
+1875 Kei Izuchi
+1886 What?!
+2001 Hiromi Saeki
+2023 Hiromi Saeki
+2036 Say, let's go somewhere else.
+2096 Kei Izuchi
+2107 Yeah, let's...
+2298 Doris Gravers
+2328 Doris Gravers
+2349 It's been a while since I was in this park.
+2398 Kei Izuchi
+2409 Yeah, it has.
+2530 Doris Gravers
+2560 Doris Gravers
+2581 The two of us here together... People might take us for a couple.
+2655 Kei Izuchi
+2666 What?!
+2783 Doris Gravers
+2813 Doris Gravers
+2834 What's that face for, Kei?!
+2860 Would you hate it if they did?
+2909 Kei Izuchi
+2920 N-no, not at all.
+3049 Doris Gravers
+3079 Doris Gravers
+3100 Say, let's go somewhere else.
+3160 Kei Izuchi
+3171 Yeah, let's...
+3362 Dee Vermil
+3392 Dee Vermil
+3483 Kei Izuchi
+3494 Yeah, you're right.
+3615 Dee Vermil
+3645 Kei Izuchi
+3699 Dee Vermil
+3794 Kei Izuchi
+3805 What?!
+3920 Dee Vermil
+3950 Dee Vermil
+3971 What's up? Your face is all red!
+4018 Kei Izuchi
+4029 It's nothing. Don't tease me.
+4076 Dee Vermil
+4097 I'm not teasing you. I meant what I just said!
+4167 Kei Izuchi
+4178 Dee...
+4295 Dee Vermil
+4325 Dee Vermil
+4346 Hey, let's go somewhere else!
+4404 Kei Izuchi
+4415 Yeah, let's.
+4473 The Park
+4621 Kei Izuchi
+4632 It's a pretty nice park. Lots of green, and there's even an artificial river.
+4722 Kei Izuchi
+4733 If I were here with someone, people would take us for a couple.
+4980 Kei Izuchi
+5010 Central Park
+=S03_C07
+66 Kei Izuchi
+164 Talk
+173 Look
+182 Order
+329 Talk
+338 Look
+347 Order
+356 Go Out
+541 Hiromi
+660 Doris
+779 Dee
+1003 Hiromi Saeki
+1025 Hiromi Saeki
+1108 Kei Izuchi
+1119 Yeah...
+1137 And now Gina's made her debut and she's an idol singer...
+1295 Hiromi Saeki
+1317 Hiromi Saeki
+1330 Have you seen Gina lately?
+1388 Kei Izuchi
+1399 No, I haven't even called her since I heard she'd made her debut.
+1477 Hiromi Saeki
+1490 Why not?
+1525 Kei Izuchi
+1536 If the press found out and made a scandal of it, I'd get her into trouble...
+1627 I don't want to cause her any trouble...
+1821 Doris Gravers
+1851 Doris Gravers
+1872 Come to think of it, Gina used to work here, didn't she?
+1948 Kei Izuchi
+1959 Yeah...
+1977 And now Gina's made her debut and she's an idol singer...
+2135 Doris Gravers
+2165 Doris Gravers
+2186 Do you see Gina often these days?
+2246 Kei Izuchi
+2257 No, I haven't even called her since I heard she'd made her debut.
+2335 Doris Gravers
+2356 Why not?
+2385 Kei Izuchi
+2396 If the press found out and made a scandal of it, I'd get her into trouble...
+2487 I don't want to cause her any trouble...
+2681 Dee Vermil
+2711 Dee Vermil
+2732 Come to think of it, Gina used to work here, didn't she?
+2808 Kei Izuchi
+2819 Yeah...
+2837 And now Gina's made her debut and she's an idol singer...
+2995 Dee Vermil
+3025 Dee Vermil
+3046 Do you see Gina often these days?
+3106 Kei Izuchi
+3117 No, I haven't even called her since I heard she'd made her debut.
+3195 Dee Vermil
+3216 Why not?
+3245 Kei Izuchi
+3256 If the press found out and made a scandal of it, I'd get her into trouble...
+3347 I don't want to cause her any trouble...
+3478 The Place
+3487 Window
+3637 Kei Izuchi
+3648 The antique furnishings and the classical music always calm me down here.
+3782 Kei Izuchi
+3957 Waitress
+3981 Waitress
+3996 Welcome!
+4163 Waitress
+4187 Waitress
+4202 What can I get you?
+4263 Kei Izuchi
+4354 Hiromi Saeki
+4367 I'll have an apple tea and a chiffon cake.
+4454 Waitress
+4469 Thank you for waiting. Enjoy your meal.
+4613 Doris Gravers
+4643 Kei Izuchi
+4707 Doris Gravers
+4728 I'll have an apple tea and a chiffon cake.
+4815 Waitress
+4830 Thank you for waiting. Enjoy your meal.
+4974 Dee Vermil
+5004 Kei Izuchi
+5095 Dee Vermil
+5116 I'll have an apple tea and a chiffon cake.
+5203 Waitress
+5218 Thank you for waiting. Enjoy your meal.
+5386 Hiromi Saeki
+5408 Hiromi Saeki
+5421 Leader, you're going to eat even more?
+5466 Kei Izuchi
+5477 What?
+5493 Okay, I'll stop. If I get fat, Hiromi won't like me anymore.
+5579 Hiromi Saeki
+5592 Heehee.
+5707 Doris Gravers
+5737 Doris Gravers
+5758 Kei, you're going to eat even more?
+5795 Kei Izuchi
+5806 What?
+5822 I'll stop. If I get fat, Doris won't like me anymore.
+5896 Doris Gravers
+5917 Oh, Kei, you!
+6040 Dee Vermil
+6070 Dee Vermil
+6091 Kei, you're going to eat even more?
+6130 Kei Izuchi
+6141 What?
+6157 I'll stop. If I get fat, Dee won't like me anymore.
+6233 Dee Vermil
+6254 Hey, stop joking around.
+6462 Kei Izuchi
+=S03_C08
+66 Kei Izuchi
+146 Talk
+155 Go Out
+312 Hiromi
+323 Shammy
+334 Kim
+345 Vanessa
+508 Doris
+519 Shammy
+530 Kim
+541 Vanessa
+704 Dee
+715 Shammy
+726 Kim
+737 Vanessa
+1017 Hiromi Saeki
+1039 Kei Izuchi
+1050 What's wrong, Hiromi? You came all the way here, and you're not dancing?
+1126 Hiromi Saeki
+1139 I've never... been to a place like this before...
+1211 Kei Izuchi
+1222 I see...
+1339 Hiromi Saeki
+1361 Kei Izuchi
+1372 Then I'll teach you!
+1423 Hiromi Saeki
+1436 Really?
+1467 Kei Izuchi
+1478 I'm not all that good at it, though.
+1613 Hiromi Saeki
+1635 Hiromi Saeki
+1689 Kei Izuchi
+1700 No, I'm not.
+1940 Doris Gravers
+1970 Doris Gravers
+1991 You're a good dancer, Kei.
+2034 Kei Izuchi
+2045 Look who's talking. You're much better, Doris.
+2107 Doris Gravers
+2128 Teehee, you think so?
+2253 Doris Gravers
+2283 Kei Izuchi
+2294 Where on earth did you learn to dance like that?
+2364 Doris Gravers
+2385 Oh, didn't I tell you, Kei?
+2429 I wanted to go into show business, so I took dancing lessons.
+2507 Kei Izuchi
+2518 Wow, I didn't know that.
+2645 Doris Gravers
+2675 Kei Izuchi
+2686 Come to think of it, didn't you win a special prize at Miss Macross?
+2780 Doris Gravers
+2801 I did. What about it?
+2850 Kei Izuchi
+2861 Then you could have gone into show business...
+2918 Why did you join the military instead?
+2965 Doris Gravers
+2986 Because... Heehee, I won't tell you.
+3031 Kei Izuchi
+3042 Hey, Doris! Tell me!
+3233 Dee Vermil
+3263 Dee Vermil
+3284 You're a better dancer than I thought, Kei.
+3333 Kei Izuchi
+3344 You think so? I haven't been to discos very often.
+3417 Hey, what's the matter?
+3449 Don't just stand there. Dance, Dee!
+3588 Dee Vermil
+3618 Dee Vermil
+3639 It's just that I've never been to a place like this, so I'm nervous.
+3717 Kei Izuchi
+3728 What? You've never been to one?
+3855 Dee Vermil
+3885 Kei Izuchi
+3896 I'm surprised, though.
+3928 I never thought you'd never been to a disco before, Dee.
+3998 Dee Vermil
+4239 Shammy Milliome
+4269 Shammy Milliome
+4290 Oh, it's Izuchi!
+4331 Kei Izuchi
+4467 Shammy Milliome
+4497 Shammy Milliome
+4518 So, are you used to flying a Valkyrie yet?
+4580 Kei Izuchi
+4751 Shammy Milliome
+4781 Kei Izuchi
+4862 Shammy Milliome
+4883 Well, I guess I'm better at it than before.
+4923 But I'm still nowhere near as good as Captain Hayase.
+5073 Shammy Milliome
+5103 Kei Izuchi
+5196 Shammy Milliome
+5217 I'll keep doing my very best at air traffic control too!
+5425 Kim Kabirov
+5453 Kim Kabirov
+5472 Izuchi, aren't you with that blonde girl?
+5534 Kei Izuchi
+5545 Blonde girl?
+5565 Oh, you mean Gina.
+5692 Kim Kabirov
+5720 Kim Kabirov
+5739 Aha, I see.
+5812 Kei Izuchi
+5823 W-well, yeah...
+5944 Kim Kabirov
+5972 Kim Kabirov
+5991 Heehee. The blonde or this one, which of them is it that you love?
+6059 Kei Izuchi
+6070 You can't just ask me which...
+6111 Kim Kabirov
+6239 Kei Izuchi
+6250 Gina was the Miss Macross runner-up, and now she's a singer...
+6328 Kim Kabirov
+6347 I see. So now it's this one that you love.
+6415 Kei Izuchi
+6426 Hmm. To be honest, I can't really say either one...
+6508 Kei Izuchi
+6519 What are you talking about?
+6549 It's Gina, of course.
+6592 Kim Kabirov
+6611 Then you're just playing around with this one?
+6656 Kei Izuchi
+6667 Oh, come on. She's a friend.
+6802 Kim Kabirov
+6830 Kim Kabirov
+6929 Kei Izuchi
+6940 You don't mince your words, Kim...
+7138 Vanessa Laird
+7172 Vanessa Laird
+7197 Oh, it's Izuchi!
+7238 Kei Izuchi
+7249 Hello, Vanessa.
+7382 Vanessa Laird
+7416 Vanessa Laird
+7515 Kei Izuchi
+7526 Oh, it's nothing.
+7653 Vanessa Laird
+7687 Vanessa Laird
+7712 I'm rooting for you too, so keep up the good work.
+7778 Kei Izuchi
+7789 Thank you very much.
+7987 Kei Izuchi
+=S03_C09
+66 Kei Izuchi
+96 Command Office
+155 Go Out
+460 Kei Izuchi
+490 Command Office
+=S03_C10
+66 Kei Izuchi
+96 Prometheus
+176 Talk
+183 Look
+314 Talk
+321 Look
+328 Go Out
+499 Hiromi
+506 Giichi
+639 Doris
+648 Giichi
+781 Dee
+790 Giichi
+1028 Hiromi Saeki
+1050 Hiromi Saeki
+1063 Wow, what a beautiful place.
+1161 Kei Izuchi
+1244 Hiromi Saeki
+1257 Oh, really?
+1388 Hiromi Saeki
+1410 Hiromi Saeki
+1423 Wow, this food is delicious!
+1485 Kei Izuchi
+1539 Hiromi Saeki
+1552 Yes, it's the best!
+1776 Doris Gravers
+1806 Doris Gravers
+1903 Kei Izuchi
+2070 Doris Gravers
+2100 Doris Gravers
+2121 Wow, this food is delicious!
+2177 Kei Izuchi
+2231 Doris Gravers
+2460 Dee Vermil
+2490 Dee Vermil
+2511 It's not often that you come to a place like this, Kei.
+2577 Kei Izuchi
+2588 You think so?
+2615 Dee Vermil
+2636 Yeah. You're a minor, and here you are in a bar.
+2790 Dee Vermil
+2820 Kei Izuchi
+2831 Sure, people come here to drink, but the food's actually pretty good too.
+2911 Dee Vermil
+2932 I see. So you were being thoughtful, in your own way.
+3134 Giichi Ijuin
+3156 Giichi Ijuin
+3169 Hey, if it isn't Izuchi.
+3208 Kei Izuchi
+3219 So you're here too, Colonel.
+3348 Giichi Ijuin
+3370 Giichi Ijuin
+3463 Kei Izuchi
+3474 Yes, a little...
+3500 I'm really glad I don't have somebody like me under my command.
+3605 The Place
+3741 Kei Izuchi
+3752 It's quite a big place.
+3784 Most of the guests seem to be military.
+3919 Hostess
+3939 Hostess
+3950 Welcome!
+4075 Rianna Lesich
+4134 Giichi Ijuin
+4156 Rianna Lesich
+4179 It's not often that you come here for a drink... Giichi.
+4236 Or did you start coming because I don't work here anymore?
+4312 Giichi Ijuin
+4325 What do you want, Rianna...? You didn't come here for small talk.
+4403 Rianna Lesich
+4426 I hear you've been training Kei very hard...
+4487 Don't you think you're overdoing it? I feel sorry for him.
+4565 Giichi Ijuin
+4578 You never change...
+4616 You couldn't trust me back then either, and so you left...
+4688 Rianna Lesich
+4711 Trust you, you say?
+4737 You toyed with us, with training that was harsher than it ever needed to be...
+4817 Giichi Ijuin
+4830 Do you still think so, even now? Then you'd never make a pilot of Kei...
+4921 You're right. With your training, Kei really is getting stronger...
+4996 So strong that he's no less a pilot than Roy...
+5045 Giichi Ijuin
+5058 Why couldn't you see that when it was you being trained...?
+5130 Rianna Lesich
+5153 Giichi...
+5171 Well, I'll be going, then.
+5237 Giichi Ijuin
+5250 Yeah...
+5304 Kei Izuchi
+5491 Kei Izuchi
+5521 Prometheus
+=S03_C11
+66 Kei Izuchi
+96 ARMD-01
+168 Talk
+175 Look
+306 Talk
+313 Look
+320 Go Out
+467 Dee
+476 Hiromi
+485 Doris
+737 Dee Vermil
+767 Kei Izuchi
+856 Dee Vermil
+1047 Dee Vermil
+1077 Kei Izuchi
+1172 Dee Vermil
+1193 Yeah, let's.
+1368 Hiromi Saeki
+1390 Kei Izuchi
+1445 So when we're on duty, I'll call you just by your name, without the "Miss".
+1525 Hiromi Saeki
+1538 What? Were you worried about that?
+1593 Kei Izuchi
+1604 Well, it's embarrassing, just using your name.
+1760 Hiromi Saeki
+1782 Kei Izuchi
+1793 Hiromi!
+1820 Hiromi Saeki
+1833 What is it, Leader?
+1868 Kei Izuchi
+1879 ...I just wanted to try saying it. Does it sound all right like that?
+1957 Hiromi Saeki
+1970 I'm so happy!
+1999 Kei Izuchi
+2010 What?!
+2063 Hiromi Saeki
+2076 Because you called me "Hiromi", Leader.
+2230 Hiromi Saeki
+2252 Kei Izuchi
+2263 Say, why does it make you so happy to be called just by your name?
+2341 Hiromi Saeki
+2354 Because... it's a se-cret!
+2539 Doris Gravers
+2569 Doris Gravers
+2590 Say, can't we change the color of our planes?
+2652 Kei Izuchi
+2663 Huh? Why?
+2784 Doris Gravers
+2814 Doris Gravers
+2835 Well, there are Valkyries of all kinds of colors in the hangar.
+2915 Kei Izuchi
+2926 Listen, you can ask for that sort of thing once you've proved yourself in battle.
+3096 Doris Gravers
+3126 Doris Gravers
+3147 Still, I'm glad I got assigned to your platoon, Kei.
+3213 Kei Izuchi
+3224 Do you mean that?
+3432 Doris Gravers
+3462 Doris Gravers
+3555 Kei Izuchi
+3566 What do you mean?
+3599 Doris Gravers
+3620 I'm just happy that I can be with you, Kei.
+3717 VF-X3
+3728 SDP-1
+3904 Kei Izuchi
+3915 (Oh no, I didn't expect the VF-X3 to be sitting in the hangar...)
+3994 (What am I supposed to say if Hiromi asks me about it...?)
+4164 Hiromi Saeki
+4186 Hiromi Saeki
+4199 Leader, what's that blue Valkyrie in the corner of the hangar?
+4289 Kei Izuchi
+4300 (Uh-oh... She's spotted it. What do I do? Do I tell her the truth?)
+4403 Just the plane
+4422 The accident too
+4550 Kei Izuchi
+4561 That's a new plane they're developing...
+4608 Hiromi Saeki
+4621 It's an unusual shape.
+4660 Kei Izuchi
+4671 It's called the VF-X3, I think. It has no wings because it's for space only.
+4856 Hiromi Saeki
+4878 Hiromi Saeki
+4891 Have you ever flown it, Leader?
+4951 Kei Izuchi
+4962 No, actually, I haven't.
+5017 Kei Izuchi
+5028 That's the plane Captain Haskade was testing...
+5098 Hiromi Saeki
+5111 That one...
+5140 Kei Izuchi
+5151 The VF-X3... the demon plane...
+5341 Doris Gravers
+5371 Kei Izuchi
+5456 Doris Gravers
+5477 You look so happy, Kei!
+5520 Kei Izuchi
+5619 Doris Gravers
+5706 Kei Izuchi
+5717 Honestly, who brought you up...?
+5869 Hiromi Saeki
+5891 Kei Izuchi
+5982 Hiromi Saeki
+5995 Yes, sir!
+6055 Doris Gravers
+6076 Got it!
+6195 Dee Vermil
+6225 Kei Izuchi
+6236 Hey, Dee.
+6277 Dee Vermil
+6298 I knew you'd come. If you're looking for the girls' Valkyries, they're over there.
+6372 Kei Izuchi
+6383 Thank you!
+6443 Ask Hiromi out
+6458 Ask Doris out
+6473 Ask Dee out
+6488 Ask no one
+6718 Hiromi Saeki
+6740 Kei Izuchi
+6751 Say, now that work's over, would you like to go into town?
+6827 Hiromi Saeki
+6840 Huh? Right now?
+6905 Hiromi Saeki
+6918 I'm so happy! You asking me out on a date, Leader... It's like a dream.
+7004 Kei Izuchi
+7015 Oh boy...
+7087 Hiromi Saeki
+7100 I'm sorry, I have something to do today, so I can't.
+7178 Kei Izuchi
+7189 I see. That's too bad.
+7316 Doris Gravers
+7346 Kei Izuchi
+7357 Hey, now that work's over, want to go into town?
+7435 Doris Gravers
+7456 Huh? Right now?
+7515 Doris Gravers
+7536 Sure. What's gotten into you, asking me out on a date?
+7620 Kei Izuchi
+7631 Nothing in particular...
+7657 If you don't really want to come, you don't have to!
+7725 Doris Gravers
+7746 I was joking, just joking. You don't have to get so angry.
+7857 Doris Gravers
+7878 Sorry, there's somewhere I have to be now.
+7946 Kei Izuchi
+7957 I see. That's too bad.
+8084 Dee Vermil
+8114 Kei Izuchi
+8125 Hey, now that work's over, want to go into town?
+8203 Dee Vermil
+8224 What? Right now?
+8285 Dee Vermil
+8306 Oh, all right. It's not every day that Kei asks somebody out on a date, is it?
+8406 Kei Izuchi
+8417 What's that supposed to mean?!
+8460 Dee Vermil
+8481 Never mind, forget it.
+8565 Dee Vermil
+8586 Sorry, I still have some work left to do.
+8658 Kei Izuchi
+8669 I see. That's too bad.
+8877 Kei Izuchi
+8907 ARMD-01
+9098 Kei Izuchi
+9128 ARMD-01
+9236 Hiromi Saeki
+9417 Kei Izuchi
+9447 ARMD-01
+=S03_C12
+78 ...And then, the next day
+296 Maximilian Jenius
+332 Hayao Kakizaki
+391 Maximilian Jenius
+541 Hayao Kakizaki
+673 Maximilian Jenius
+700 You think so?
+737 Hayao Kakizaki
+748 Yeah, that's how it is!
+937 Gina Perona
+1034 Host
+1061 Host
+1335 Good evening, everyone. I'm Gina Perona.
+1388 Thank you so much for coming to the Mars Festival tonight. There are so many of you!
+1551 Audience
+1558 Yeah, Gina!
+1584 Ginaaa!!
+1623 Gina Perona
+1642 Thank you!
+1664 Now that our Macross has reached Mars, the end of our long journey is finally in sight.
+1753 Tonight, I want you all to feel the joy of reaching Mars with your whole body!
+1849 Audience
+1856 Yeaaah! Gina!!
+1893 Gina Perona
+1912 And now, here's a medley of my hits!
+2018 Audience
+2025 Yeah! Yeah!
+2117 Kei Izuchi
+2210 Talk
+2217 Look
+2348 Hiromi
+2357 Doris
+2366 Dee
+2618 Hiromi Saeki
+2640 Hiromi Saeki
+2729 Kei Izuchi
+2740 Yeah. I'm not sure the military should be holding a show like this, but it's been my dream since I was a kid.
+2933 Hiromi Saeki
+2955 Hiromi Saeki
+2968 Max's aerobatics really were magnificent.
+3038 Kei Izuchi
+3049 I haven't shown you yet, Hiromi, but I can do some pretty good ones too!
+3129 Hiromi Saeki
+3142 Wow, really?! Please show me when you get the chance.
+3344 Doris Gravers
+3374 Doris Gravers
+3395 I never get tired of shows like this.
+3465 Kei Izuchi
+3654 Doris Gravers
+3684 Doris Gravers
+3766 We're in the middle of a war, aren't we?
+3815 Kei Izuchi
+3826 Yeah, that's right...
+3858 It's at times like this that we have to be on our guard.
+4040 Dee Vermil
+4070 Kei Izuchi
+4081 Why didn't you take part in the aerobatics, Dee?
+4149 Dee Vermil
+4170 Do you think I'd feel like being in a show at a time like this?
+4244 Kei Izuchi
+4255 So you've been thinking the same as me...
+4299 I'm only here because it's my job.
+4453 Dee Vermil
+4483 Kei Izuchi
+4494 Still, the crowd's really going wild.
+4549 Dee Vermil
+4677 The venue
+4686 Space
+4848 Kei Izuchi
+4859 Honestly, putting on a show like this just because we've reached Mars... The military really overdoes it.
+4976 Kei Izuchi
+5125 Kei Izuchi
+5259 Kei Izuchi
+5270 Hey, what's that? Those lights...
+5407 Kei Izuchi
+5418 No! Those are...!!
+5446 Those are Zentradi battle pods!!
+5623 Gina Perona
+5678 Kei Izuchi
+5707 Gina Perona
+5726 Eeeek!!
+5755 Kei Izuchi
+5766 Damn it, I can't believe it! They've let the enemy get on board!
+5871 Zentran Soldier
+5890 Is this the Meltran who sings mee-zone, the one that Lord Boddole Zer spoke of?
+6013 Zentran Soldier
+6032 There is no doubt. We will capture her and take her to Commander Georg.
+6141 Gina Perona
+6160 Eeek! Nooooo!!
+6230 Kei Izuchi
+6241 Oh no, have they got Gina?!
+6321 Dee Vermil
+6342 What have they done?!
+6402 Hiromi Saeki
+6415 Gina!!
+6473 Doris Gravers
+6494 Gina!
+6525 Kei Izuchi
+6536 Damn it, in that case...!!
+6612 Dee Vermil
+6633 Kei! What are you going to do?!
+6678 Kei Izuchi
+6689 What do you think?!
+6715 I'm going to save Gina, with my Valkyrie!
+6791 Hiromi Saeki
+6804 Leader, I'm coming too!
+6874 Doris Gravers
+6895 I'm coming too!
+6957 Dee Vermil
+6978 All right then, I'll back you up. They have a hostage, so do it properly.
+7261 Kei Izuchi
+=S03_EVN
+187 Shammy Milliome
+244 Kei Izuchi
+291 Shammy Milliome
+312 ASK contact line confirmed. Delta One to ARMD-01!
+465 Kei Izuchi
+510 Hang on, Gina!!
+580 Maximilian Jenius
+645 Izuchi, don't do anything reckless!
+733 Mars Festival
+1234 Zentran Soldier
+1253 Commander! Enemy squadron approaching!!
+1321 Georg 3594
+1340 Drive them off, every last one of them!
+1370 Do not let the enemy take back the Micronian we have captured!!
+1633 Doris Gravers
+1690 Kei Izuchi
+1710 Kei Izuchi
+1721 They're attacking harder than usual... What's going on?!
+1799 Doris Gravers
+1820 Eeeek! Why are there so many of them?!
+1913 Hiromi Saeki
+1926 Doris, calm down! It's dangerous to fight on your own!
+2021 Rianna Lesich
+2044 We've got rookies with us, and they have to attack harder than ever...
+2317 Maximilian Jenius
+2380 Kei Izuchi
+2400 Kei Izuchi
+2411 Damn it! I'm in a hurry here! Get out of my way!!
+2483 Maximilian Jenius
+2510 Izuchi, at this rate the enemy will get away!
+2605 Hayao Kakizaki
+2616 Leave this to us and go on ahead!
+2701 Dee Vermil
+2722 Scarlet Platoon will back up Brown Platoon too!
+2798 Kei Izuchi
+2809 Thanks, Dee!
+3039 Zentran Soldier
+3058 Commander, the captured Micronian will be aboard shortly!
+3161 Georg 3594
+3180 All ships, we are leaving the battlefield. Stand by for fold!!
+3258 Zentran Soldier
+3277 Yes, sir! Preparing to fold!!
+=S03_R01
+68 Kei Izuchi
+229 Talk
+236 Look
+243 System
+250 Go Out
+411 Look
+420 System
+429 Go Out
+563 Kei Izuchi
+574 Honestly, I never dreamed those girls would join the military...
+647 And under my command, of all places...
+726 Look
+735 Phone
+744 System
+891 Hiromi
+900 Doris
+1174 Hiromi Saeki
+1196 Kei Izuchi
+1207 I hadn't seen you for a while, so I was wondering what had happened.
+1276 To be honest, I never thought you'd become a pilot...
+1354 Hiromi Saeki
+1367 Heehee, were you surprised?
+1410 Kei Izuchi
+1421 Yeah...
+1536 Hiromi Saeki
+1558 Kei Izuchi
+1569 Why did you join the military?
+1616 Hiromi Saeki
+1629 Well, I didn't want to be away from the one I love...
+1690 That's all...
+1727 Kei Izuchi
+1738 The one... you love?
+1859 Hiromi Saeki
+1881 Kei Izuchi
+1892 Being a pilot is hard work, but don't give up!
+1964 Hiromi Saeki
+1977 I understand, I'll do my best! Right, Leader?
+2037 Kei Izuchi
+2048 Leader, huh...
+2068 It's kind of embarrassing, hearing it from you, Hiromi.
+2276 Hiromi Saeki
+2298 Kei Izuchi
+2309 To be honest, I never thought you'd become a pilot...
+2387 Hiromi Saeki
+2400 Heehee, were you surprised?
+2443 Kei Izuchi
+2454 Yeah...
+2569 Hiromi Saeki
+2591 Kei Izuchi
+2602 Did you join the military because of what happened to Captain Haskade?
+2686 Hiromi Saeki
+2699 No. I didn't want to be away from the one I love...
+2760 That's all...
+2797 Kei Izuchi
+2808 The one... you love?
+2929 Hiromi Saeki
+2951 Kei Izuchi
+2962 Being a pilot is hard work, but don't give up!
+3034 Hiromi Saeki
+3047 I understand, I'll do my best! Right, Leader?
+3107 Kei Izuchi
+3118 Leader, huh...
+3138 It's kind of embarrassing, hearing it from you, Hiromi.
+3346 Doris Gravers
+3376 Kei Izuchi
+3387 I never thought you'd become a pilot, Doris.
+3463 Doris Gravers
+3484 I just got tired of doing nothing but my part-time job every day.
+3636 Doris Gravers
+3666 Kei Izuchi
+3677 So you joined the military for some excitement?
+3737 Doris Gravers
+3758 Well, something like that.
+3937 Doris Gravers
+3967 Kei Izuchi
+3978 I never thought you'd become a pilot, Doris.
+4054 Doris Gravers
+4075 I just got tired of doing nothing but my part-time job every day.
+4227 Doris Gravers
+4257 Kei Izuchi
+4268 So you joined the military for some excitement?
+4328 Doris Gravers
+4349 Well, something like that.
+4474 Doris Gravers
+4504 Kei Izuchi
+4515 Becoming a pilot just for that... I'm impressed.
+4589 Doris Gravers
+4610 Well, that's not the only reason.
+4657 Kei Izuchi
+4668 Then what's the other one?
+4709 Doris Gravers
+4730 Heehee, I won't tell you.
+4796 The Room
+4944 Kei Izuchi
+4955 My room's pretty bare compared to the Colonel's.
+5026 Well, the less you own, the less there is to tidy up.
+5095 Maybe a room like this is actually quite comfortable.
+5182 Save
+5201 Load
+5220 Music On
+5239 Music Off
+5258 Quit
+5609 Kei Izuchi
+5858 Kei Izuchi
+5948 Kei Izuchi
+5959 Coming!
+6062 Giichi Ijuin
+6086 Giichi Ijuin
+6099 What's the matter? You look surprised.
+6140 Kei Izuchi
+6151 What brings you here, Colonel?
+6192 Giichi Ijuin
+6205 Just listen!
+6236 Kei Izuchi
+6247 Y-yes, sir.
+6274 Giichi Ijuin
+6371 Kei Izuchi
+6455 Giichi Ijuin
+6540 Kei Izuchi
+6551 I'm the leader?
+6584 Giichi Ijuin
+6597 Come in and introduce yourselves to your leader.
+6675 Hiromi Saeki
+6688 Excuse us, sir.
+6744 Doris Gravers
+6765 Excuse us!
+6827 Giichi Ijuin
+6840 Let me introduce you. This is your platoon leader, Second Lieutenant Kei Izuchi!
+6937 Doris Gravers
+6958 I'm honored to be in your platoon!
+6998 I'm Corporal Doris Gravers, sir!
+7097 Hiromi Saeki
+7110 And I'm Corporal Hiromi Saeki.
+7228 Kei Izuchi
+7239 Colonel, why are the people under me women?
+7326 Rianna Lesich
+7349 Excuse me, Kei.
+7377 Looking down on women? I don't like that, Kei.
+7474 Dee Vermil
+7495 Exactly.
+7517 There are plenty of women who are better pilots than the men.
+7593 Kei Izuchi
+7604 Rianna... Why are you dressed like that?
+7678 Rianna Lesich
+7701 I've gone back to the military.
+7763 Giichi Ijuin
+7776 Rianna and I were pilots together in the UN Wars.
+7841 Well, we'll be going back now.
+7915 Rianna Lesich
+7938 They're nice girls. Good luck, Kei.
+8008 Kei Izuchi
+8019 S-sure...
+8077 Dee Vermil
+8098 See you, Kei.
+8221 Hiromi Saeki
+8243 Hiromi Saeki
+8256 Leader, I had fun today. Good night.
+8318 Kei Izuchi
+8329 Yeah, good night.
+8482 Doris Gravers
+8539 Doris Gravers
+8560 See you tomorrow then, Leader.
+8605 Kei Izuchi
+8616 Yeah, take care.
+8773 Dee Vermil
+8803 Dee Vermil
+8824 See you, Kei!
+8857 Kei Izuchi
+8868 Yeah, take care.
+9031 Gina Perona
+9065 Gina Perona
+9084 Yes! This is Gina Perona!
+9129 Kei Izuchi
+9140 It's been a long time, Gina.
+9179 Gina Perona
+9198 Huh? Kei?
+9229 Kei Izuchi
+9240 I'm sorry about the other day.
+9268 I heard you made your debut. Congratulations.
+9321 Gina Perona
+9340 Thank you. You've been promoted too, haven't you? I hear you're a leader now.
+9422 Kei Izuchi
+9433 ...Yeah, sort of.
+9459 But Hiromi and Doris from Macrossnald's have joined the military too, so I've got my hands full.
+9553 Gina Perona
+9572 Hmph. How nice for you, being surrounded by girls, Kei.
+9634 Kei Izuchi
+9645 Are you jealous again?
+9688 Gina Perona
+9749 I have to go to bed. I've got an early start tomorrow...
+9813 Kei Izuchi
+9824 You've got it hard too...
+9859 Gina Perona
+9878 They want me on stage much more often now that Minmay's gone.
+9951 I'll be at the Mars Festival. You have to watch! Well?
+10037 Kei Izuchi
+10048 Rooo-ger. Good luck!
+10091 Gina Perona
+10110 Bye, then.
+10191 Kei Izuchi
+10202 All right, let's go to the hangar first and check the planes.
+10437 Kei Izuchi
+10624 Rianna Lesich
+10647 This will end the game. Are you sure?
+10718 No
+10725 Yes
+11007 Kei Izuchi
+11030 What would you like to do?
+11080 Back to Title
+11095 Quit Game
+11214 Then let's go back to the title.
+11294 Please take out the disk and switch off the power.
+=S03_VIS
+476 Mars Festival
+1384 Britai questioned his captives. That men and women live together aboard the Macross led him to take them for the Protoculture.
+1775 Dee Vermil
+1832 Giichi Ijuin
+1860 Dee Vermil
+1881 Colonel! Please ask for a rescue team, quickly!
+1987 Giichi Ijuin
+2128 Maximilian Jenius
+2155 That doesn't mean...
+2215 Hayao Kakizaki
+2226 That's right! Just because of that...
+2273 Giichi Ijuin
+2286 ...It's no use. Even if I ask, they won't form a rescue team.
+2391 Dee Vermil
+2412 Oh, no...
+2468 Kei Izuchi
+2528 Giichi Ijuin
+2541 Hm?! An idea...?
+2580 Kei Izuchi
+2591 We know where the enemy ship is!
+2631 If we send in a bomber squadron for a surprise attack... we could use the chance to rescue the prisoners!
+2717 Giichi Ijuin
+2730 I see...
+2790 Maximilian Jenius
+2893 Hayao Kakizaki
+2949 Giichi Ijuin
+2962 Hm, all right... I'll talk to the captain.
+3074 Captain Global
+3127 Giichi Ijuin
+3155 Captain Global
+3172 You want to send out a bomber squadron...?
+3213 Giichi Ijuin
+3226 Yes, sir. We know where the enemy ship is, so now is the time for a surprise attack...
+3306 Captain Global
+3391 I wish you all success...
+3529 Kei's plan was put into action, and Ijuin's men tried to rescue Hikaru and the others. But they were taken by surprise, and Focker was killed.
+3687 Having escaped, Hikaru and Misa went back into the enemy ship to save Minmay, but were caught up in its fold, and vanished without a trace...
+4015 Prometheus
+4069 Kei Izuchi
+4116 Maximilian Jenius
+4161 Maximilian Jenius
+4188 I'm sorry. We couldn't protect Major Focker...
+4289 Hayao Kakizaki
+4300 And after we went there to rescue them...
+4340 Lieutenant Ichijyo, Captain Hayase, and Minmay and Kaifun too...
+4414 Kei Izuchi
+4425 In the end, we couldn't save a single one of them...
+4520 Claudia La Salle
+4625 Rianna Lesich
+4708 Kei Izuchi
+4719 But...
+4773 Claudia La Salle
+4905 Giichi Ijuin
+4918 That's right!
+4978 Rianna Lesich
+5001 Giichi, you're here too...
+5073 Giichi Ijuin
+5086 Rianna, I'm sorry. Once again, I couldn't protect a friend...
+5189 Rianna Lesich
+5279 I'm going back to the military...
+5347 Giichi Ijuin
+5360 You... Do you mean that?
+5426 Rianna Lesich
+5449 Yes...
+5897 Gina Perona
+5952 Kei Izuchi
+5981 Gina Perona
+6000 Eeek!
+6056 Kei Izuchi
+6067 Oh no, they've gotten into the ship. I'm not letting them get away!
+6145 Gina Perona
+6164 Kei! Help me!!
+6229 Kei Izuchi
+6240 Damn it! Don't get in my way!!
+6278 Moooove!!
+6376 Kei Izuchi
+6484 Maximilian Jenius
+6511 Izuchi, what's going on?!
+6583 Dee Vermil
+6604 Kei, what are you doing?!
+6636 You're not...! You're not going in there alone?!
+6714 Hiromi Saeki
+6727 Leader! It's dangerous to go after them! Please come back!!
+6818 Doris Gravers
+6839 Kei, that's crazy! You can't take on the enemy fleet alone!!
+6907 Kei Izuchi
+6918 Don't stop me! They've got Gina in there. I can't just stand by and watch!!
+7029 Rianna Lesich
+7052 That's enough!
+7089 Kei Izuchi
+7100 Please don't stop me, Rianna!!
+7155 Rianna Lesich
+7178 If you rush in there with a single plane now, you'll only die for nothing!!
+7241 Do you think that would make Gina happy?
+7313 Kei Izuchi
+7324 That doesn't mean...
+7357 Rianna Lesich
+7380 Izuchi, your life is worth more than that!!
+7464 Giichi Ijuin
+7592 Maximilian Jenius
+7619 All right.
+7681 Dee Vermil
+7702 Roger...
+7724 (Kei...)
+7780 Giichi Ijuin
+7793 Skull One to Delta One. All aircraft returning to the ship!
+7890 Shammy Milliome
+7911 Good work! Please be careful on your way back.
+8092 After a desperate battle, the Macross was finally defeated... With its loss, the culture of the Protoculture vanished forever...
+8405 Gina Perona
+8424 The game will end now. What would you like to do?
+8497 Back to Title
+8512 Quit Game
+8631 Then let's go back to the title.
+8711 Please take out the disk and switch off the power.
+=S04_ADV
+68 Kei Izuchi
+98 Command Office
+137 Kei Izuchi
+148 Where shall I go?
+525 Hiromi's Room
+540 Doris's Room
+555 Dee's Room
+744 Hiromi's Room
+759 Doris's Room
+934 Hiromi's Room
+949 Dee's Room
+1136 Doris's Room
+1151 Dee's Room
+1294 Hiromi's Room
+1423 Doris's Room
+1552 Dee's Room
+1849 Kei Izuchi
+1879 Command Office
+=S04_EVN
+132 Shammy Milliome
+153 Attention, Valkyrie squadrons! The surprise attack will be carried out in Earth orbit!
+228 Valkyrie squadrons, each unit is to complete its roll call aboard ARMD-01 and 02 at once!
+395 Kei Izuchi
+459 Giichi Ijuin
+481 Giichi Ijuin
+494 Everybody here?!
+556 Dee Vermil
+577 Yes, sir!
+602 Kei Izuchi
+613 Yes, sir!
+650 Kei Izuchi
+661 Hiromi...
+723 Hiromi Saeki
+736 I'm all right now...
+766 Please save Gina and come back, no matter what.
+826 Kei Izuchi
+837 Okay...
+891 Giichi Ijuin
+904 Izuchi...
+931 Kei Izuchi
+942 Major...
+969 Giichi Ijuin
+982 Medusa is ready. You can take off anytime...
+1056 Kei Izuchi
+1067 Medusa?
+1098 Giichi Ijuin
+1111 That's what they call the VF-X3...
+1143 Hmph, actually, I was planning to fly it myself.
+1209 Kei Izuchi
+1220 ...I thought so...
+1269 Giichi Ijuin
+1282 You always take the best part for yourself...
+1339 Listen, Izuchi, whatever you do, don't push yourself too far. It'll all be for nothing if you die...
+1433 Kei Izuchi
+1508 Giichi Ijuin
+1521 Skull Squadron, all Valkyries, take off! Don't fall behind, people!!
+1616 Kei Izuchi
+1627 Valkyrie Brown Platoon, Kei Izuchi, taking off!
+1745 Scramble Medusa
+2252 Zentran Soldier
+2271 Commander! The Macross is charging right at us!
+2364 Georg 3594
+2383 Fools. What do they think they can do with that one battleship...?
+2482 Gina Perona
+2501 It's so noisy outside...
+2527 Could it be that they're fighting the Macross...?
+2784 Doris Gravers
+2841 Kei Izuchi
+2861 Kei Izuchi
+2872 Didn't Claudia say there'd been a message from the surface...?
+2958 Doris Gravers
+2979 Then why isn't there a single ship coming from Earth to help us?!
+3078 Hiromi Saeki
+3091 Could this be an enemy trap?
+3182 Rianna Lesich
+3205 It's possible. I can't imagine Earth came through that bombing six months ago unharmed.
+3476 Hiromi Saeki
+3525 Kei Izuchi
+3545 Hiromi Saeki
+3558 Leader! What's that light?!
+3597 Kei Izuchi
+3608 Are they reinforcements from Earth?
+3672 Giichi Ijuin
+3685 No, there's no battleship on Earth as huge as the Macross!!
+3794 Dee Vermil
+3815 Then what on earth is it?
+3856 Kei Izuchi
+3867 Th-those are the Meltrandi!
+3941 Doris Gravers
+3962 The Meltrandi?
+3997 Kei Izuchi
+4115 Milia 639
+4127 Is that the Protoculture battleship that the Zentran are chasing?
+4236 Meltran Soldier
+4255 Yes, there is no doubt.
+4503 Dee Vermil
+4560 Kei Izuchi
+4580 Kei Izuchi
+4591 Found it! That's the battleship! Gina must be in there!!
+4667 Dee Vermil
+4688 But, Kei, there are so many of them, we can't get close!
+=S04_R01
+66 Kei Izuchi
+155 Look
+162 System
+169 Go Out
+316 The Room
+464 Kei Izuchi
+475 My room's pretty bare compared to the Colonel's.
+546 Well, the less you own, the less there is to tidy up.
+615 Maybe a room like this is actually quite comfortable.
+702 Save
+721 Load
+740 Music On
+759 Music Off
+778 Quit
+1129 Kei Izuchi
+1378 Kei Izuchi
+1467 Kei Izuchi
+1478 I've said goodbye to everyone now...
+1524 Dee, Hiromi, Doris... And Gina...
+1581 Hang on... I'll come and save you, I promise!
+1758 Gina
+1766 Hiromi
+1774 Doris
+1782 Dee
+1959 Kei Izuchi
+2146 Gina Perona
+2165 This will end the game. Are you sure?
+2236 No
+2243 Yes
+2525 Kei Izuchi
+2548 What would you like to do?
+2598 Back to Title
+2613 Quit Game
+2732 Then let's go back to the title.
+2812 Please take out the disk and switch off the power.
+=S04_R03
+68 Kei Izuchi
+98 Officers' Mess
+182 Talk
+189 Look
+320 Talk
+327 Look
+334 Go Out
+493 Max
+612 Max
+621 Kakizaki
+859 Maximilian Jenius
+895 Maximilian Jenius
+922 We're trying to think of a good way to rescue Gina...
+1004 Kei Izuchi
+1015 Are they going to form a rescue team?
+1064 Maximilian Jenius
+1091 No, I'm afraid it's not that simple...
+1243 Maximilian Jenius
+1279 Kei Izuchi
+1290 What do you mean, it's not that simple?
+1358 Maximilian Jenius
+1385 The place where Gina is being held is right where the enemy fleet is gathering.
+1465 Kei Izuchi
+1476 I see. They can't approve such a dangerous operation...
+1556 Maximilian Jenius
+1583 Well, something like that...
+1617 And they probably won't approve a bomber squadron like last time either.
+1825 Hayao Kakizaki
+1845 Hayao Kakizaki
+1938 Kei Izuchi
+1949 She's a civilian!
+1983 What on earth is the military thinking?!
+2122 Hayao Kakizaki
+2142 Kei Izuchi
+2153 Kakizaki, if they won't give permission, I'll go alone!
+2225 Hayao Kakizaki
+2236 Izuchi, I know how you feel, but what could you do all by yourself?!
+2403 Kei Izuchi
+2414 I know that!!
+2461 Hayao Kakizaki
+2472 We can't just let you go and die for nothing! Please understand!!
+2646 Hayao Kakizaki
+2693 Maximilian Jenius
+2729 Hayao Kakizaki
+2740 What?! Not again!!
+2776 So the top brass are dragging their feet about a rescue team this time too?
+2877 Maximilian Jenius
+2904 It looks like it.
+2947 Hayao Kakizaki
+2958 Haven't they learned a thing from what happened to our Skipper?!
+3063 Maximilian Jenius
+3090 No, it's because they have that they can't make a careless move.
+3158 Hayao Kakizaki
+3169 Tch, what a bunch of spineless cowards!!
+3262 Kei Izuchi
+3374 Claudia La Salle
+3408 Claudia La Salle
+3433 So this is where you all are.
+3491 Kei Izuchi
+3502 What is it, Claudia?!
+3557 Claudia La Salle
+3582 The military has just given permission for a bomber squadron.
+3639 You're going out tomorrow...
+3701 Maximilian Jenius
+3728 What's happened?
+3798 Claudia La Salle
+3823 The Macross just received a fold transmission from Earth.
+3926 Hayao Kakizaki
+3937 So Earth is all right?!
+4009 Claudia La Salle
+4034 Well, we can't be sure of that.
+4072 The signal broke off before we could exchange more than a few words...
+4179 Maximilian Jenius
+4206 Then it could be an enemy trap?
+4280 Claudia La Salle
+4305 It doesn't seem to be that either...
+4337 Right after the transmission, the enemy fleet began to gather in orbit around Earth.
+4419 Kei Izuchi
+4430 I see. So to get back to Earth, we have to break through the enemy fleet...
+4543 Maximilian Jenius
+4570 And that's what finally got the military moving.
+4650 Kei Izuchi
+4661 Damn it, it's all very well to go out there!
+4699 But how are we supposed to break through that ring of enemies...?
+4761 First of all, let's talk to Rianna. She's the one to rely on at times like this.
+4866 The Place
+5002 Kei Izuchi
+5013 This is a lot bigger and nicer than our cafeteria at school.
+5082 I guess it's this big because it was the giants who used it at first.
+5329 Kei Izuchi
+5359 Officers' Mess
+=S04_R04
+66 Kei Izuchi
+96 Hiromi's Room
+219 Hiromi Saeki
+232 Oh, Leader!
+263 Kei Izuchi
+274 Sorry for dropping in on you.
+308 May I come in?
+347 Hiromi Saeki
+428 Talk
+437 Look
+570 Talk
+579 Look
+588 Go Out
+735 Hiromi
+983 Hiromi Saeki
+1005 Hiromi Saeki
+1018 What's the matter? It's so late...
+1067 Kei Izuchi
+1078 We're going out tomorrow.
+1123 Hiromi Saeki
+1136 Yes, the operations room just told me.
+1294 Hiromi Saeki
+1316 Kei Izuchi
+1393 Hiromi Saeki
+1437 Kei Izuchi
+1516 Hiromi Saeki
+1529 The VF-X3?!
+1650 Hiromi Saeki
+1684 Hiromi Saeki
+1767 Kei Izuchi
+1860 Hiromi Saeki
+1955 Hiromi Saeki
+2008 Why would you fly a thing like that?
+2051 Kei Izuchi
+2062 With the VF-X3, I might be able to break through the enemy's lines and rescue Gina.
+2234 Hiromi Saeki
+2268 Hiromi Saeki
+2281 Do you really have to go out in the VF-X3...?
+2347 Kei Izuchi
+2421 Don't worry, I won't die...
+2478 Hiromi Saeki
+2561 Kei Izuchi
+2572 It's the only thing that can force its way through the enemy...
+2635 Don't worry! It handles just like the Stampede.
+2742 The Room
+2861 The Room
+2870 On the desk
+3044 Kei Izuchi
+3055 Just like Hiromi. Everything's so neat and tidy.
+3143 Kei Izuchi
+3154 Are those dried flowers on the wall?
+3228 Kei Izuchi
+3239 Wow, she's even got flowers on her desk. It's a far cry from a guy's messy room.
+3393 Kei Izuchi
+3404 Of course the desk is tidy too.
+3438 Hm! What's that?
+3493 Kei Izuchi
+3504 That's a photo of me!
+3568 Kei Izuchi
+3579 Why does she have a picture of me there, and not Captain Haskade?
+3733 Hiromi Saeki
+3755 Hiromi Saeki
+3768 Oh, no! It's embarrassing!!
+3815 Kei Izuchi
+3826 What?
+3956 Hiromi Saeki
+3978 Hiromi Saeki
+4040 Kei Izuchi
+4088 Hiromi Saeki
+4240 Hiromi Saeki
+4253 Huh, who could that be?
+4281 Coming!
+4312 Hiromi Saeki
+4325 K-Kei...
+4437 Hiromi Saeki
+4459 Hiromi Saeki
+4472 Wait... Don't go...
+4515 Kei Izuchi
+4526 What?!
+4553 Hiromi Saeki
+4566 I love you...
+4637 Hiromi Saeki
+4650 Kei, I...
+4684 I knew you were my friend's boyfriend, and still...
+4754 Kei Izuchi
+4765 Don't cry anymore.
+4844 Hiromi Saeki
+4857 Really?!
+4924 Kei Izuchi
+4935 I haven't seen Gina since she made her debut...
+5007 Hiromi Saeki
+5020 Why not?
+5045 Kei Izuchi
+5171 Hiromi Saeki
+5184 Kei...
+5213 Kei Izuchi
+5224 Hiromi...
+5276 Hiromi Saeki
+5289 Aah...
+5350 Hiromi Saeki
+5363 Oh, you're awake.
+5398 Kei Izuchi
+5409 Yeah, good morning.
+5442 Hiromi Saeki
+5455 Breakfast is ready.
+5488 Kei Izuchi
+5499 Hiromi...
+5534 Hiromi Saeki
+5547 Come back to me, please...
+5586 Kei Izuchi
+5597 Yeah, I'll come back. I promise...
+5692 Kei Izuchi
+5703 That's why... I...
+5729 I'm not the kind of guy you should love.
+5778 Hiromi Saeki
+5869 Kei Izuchi
+5880 H-Hiromi...
+5917 Hiromi Saeki
+5930 No, don't run away!
+5960 Stay with me now...
+5990 Or I'll only have to regret it all over again.
+6043 Kei Izuchi
+6054 I-I'm sorry... But I...
+6088 I love somebody else.
+6132 So... so I just can't return your feelings...
+6214 Hiromi Saeki
+6227 I'm hopeless, aren't I...?
+6259 I know from the start I'll get hurt, but I only ever fall for other girls' boyfriends...
+6349 Kei Izuchi
+6360 Hiromi...
+6395 Hiromi Saeki
+6491 Kei Izuchi
+6529 Hiromi Saeki
+6542 Go home! Just go!!
+6583 Kei Izuchi
+6594 Wait! Hiromi!!
+6820 Kei Izuchi
+6850 Hiromi's Room
+=S04_R05
+66 Kei Izuchi
+96 Doris's Room
+219 Doris Gravers
+240 Oh, Leader!
+271 Kei Izuchi
+282 Sorry for dropping in on you.
+316 May I come in?
+355 Doris Gravers
+376 Sure, go ahead.
+440 Talk
+449 Look
+582 Talk
+591 Look
+600 Go Out
+771 Doris
+890 Doris
+1138 Doris Gravers
+1168 Doris Gravers
+1218 Kei Izuchi
+1229 Doris... There's something I'd like to ask of you...
+1291 Doris Gravers
+1312 Something to ask?
+1433 Doris Gravers
+1463 Kei Izuchi
+1474 When we go out tomorrow...
+1506 I'm going to break into the enemy ship on my own, to save Gina...
+1580 Doris Gravers
+1601 On your own?!
+1630 Kei Izuchi
+1641 I'll be flying the VF-X3 tomorrow.
+1702 Doris Gravers
+1723 That... demon plane?!
+1778 Doris Gravers
+1799 Oh, the plane without wings?
+1934 Doris Gravers
+1964 Kei Izuchi
+1975 It's the only thing that can force its way through the enemy...
+2047 Doris Gravers
+2068 So, what did you want to ask me?
+2113 Kei Izuchi
+2124 I'd like you to cover me until I get close to the enemy ship...
+2280 Doris Gravers
+2310 Doris Gravers
+2331 All right...
+2445 Kei Izuchi
+2456 You're embarrassing me.
+2492 But don't worry, there's no way the guys will leave a cute girl like you alone.
+2581 The right one's sure to come along!
+2624 Doris Gravers
+2645 You're right, I'm sure he will.
+2852 Doris Gravers
+2882 Kei Izuchi
+2893 Doris... There's something I want to tell you...
+2961 Doris Gravers
+2982 Something to tell me?
+3109 Doris Gravers
+3139 Kei Izuchi
+3150 When we go out tomorrow...
+3182 I'm going to break into the enemy ship on my own, to save Gina...
+3256 Doris Gravers
+3277 On your own?!
+3306 Kei Izuchi
+3317 I'll be flying the VF-X3 tomorrow.
+3366 Doris Gravers
+3387 That... demon plane?!
+3518 Doris Gravers
+3548 Kei Izuchi
+3559 It's the only thing that can force its way through the enemy...
+3631 Doris Gravers
+3652 You can't! There's no guarantee you'll come back alive in that plane!
+3728 Kei Izuchi
+3739 Yeah, I know...
+3778 Doris Gravers
+3799 And you're still going?
+3836 Kei Izuchi
+3847 Yeah, I still have to go...
+3885 Everyone on the Macross needs Gina now...
+4051 Doris Gravers
+4081 Doris Gravers
+4102 You're impossible!
+4124 Here I am, worrying about you!!
+4164 That's it! Do whatever you want!!
+4217 Kei Izuchi
+4228 Well, I'd better be going...
+4269 Doris Gravers
+4290 Wait!
+4334 Kei Izuchi
+4345 ...D-Doris?!
+4399 Doris Gravers
+4420 Come back to me! Please...
+4467 Kei Izuchi
+4478 Yeah... I'll come back, I promise. Wait for me in the park...
+4548 Doris Gravers
+4569 Okay...
+4659 The Room
+4795 Kei Izuchi
+4806 (So this is Doris's room...)
+4855 Kei Izuchi
+4866 (It's just like her, a room out of a fairy tale...)
+5113 Kei Izuchi
+5143 Doris's Room
+=S04_R06
+66 Kei Izuchi
+96 Rianna's Room
+220 Rianna Lesich
+243 Oh, welcome, Kei.
+288 Kei Izuchi
+299 Excuse me, Rianna.
+385 Talk
+394 Look
+527 Talk
+646 Go Out
+777 Rianna
+896 Giichi
+1120 Rianna Lesich
+1152 Kei Izuchi
+1163 I'm sorry for dropping in on you like this, Rianna.
+1239 Rianna Lesich
+1262 Don't worry about that.
+1300 But what's the matter? You look so serious...
+1452 Rianna Lesich
+1484 Kei Izuchi
+1495 Actually, I have a favor to ask.
+1538 Kei Izuchi
+1631 Rianna Lesich
+1654 What did you say?!
+1716 Giichi Ijuin
+1729 No, it's far too dangerous. I can't let you fly it!
+1803 Kei Izuchi
+2026 Giichi Ijuin
+2048 Kei Izuchi
+2129 Giichi Ijuin
+2241 Rianna Lesich
+2264 Heehee, it is...
+2391 Giichi Ijuin
+2440 Giichi Ijuin
+2453 If it means that much to you, then all right. You have my permission.
+2512 I take it you're prepared for the worst...
+2555 Kei Izuchi
+2689 Giichi Ijuin
+2711 Giichi Ijuin
+2794 Kei Izuchi
+2850 Giichi Ijuin
+2969 The Room
+3117 Kei Izuchi
+3128 (So this is a grown-up woman's room...)
+3278 Kei Izuchi
+3289 (Huh? I thought I saw something move at the back of the room.)
+3356 (Is somebody there?)
+3566 Kei Izuchi
+3596 Rianna's Room
+=S04_R07
+66 Kei Izuchi
+96 Dee's Room
+219 Dee Vermil
+269 Kei Izuchi
+280 Sorry for dropping in on you.
+312 May I come in?
+351 Dee Vermil
+446 Talk
+453 Look
+584 Talk
+591 Look
+598 Go Out
+769 Dee
+888 Dee
+1136 Dee Vermil
+1166 Dee Vermil
+1259 Kei Izuchi
+1270 What?!
+1297 Dee Vermil
+1455 Dee Vermil
+1485 Kei Izuchi
+1561 Dee Vermil
+1582 So, what is it you want?
+1625 Kei Izuchi
+1636 Well, I'm flying the VF-X3 tomorrow...
+1708 Dee Vermil
+1729 Are you crazy?!
+1939 Dee Vermil
+1969 Dee Vermil
+1990 What are you thinking...?
+2033 Kei Izuchi
+2044 I know the risks...
+2074 I'll go first and open a way through with it, and I'd like you to cover me from behind...
+2160 Dee Vermil
+2181 From behind?!
+2212 Kei Izuchi
+2223 I might die before I even reach the enemy ship.
+2286 If that happens, I'd like you to save Gina in my place...
+2364 Dee Vermil
+2385 Kei, you really are...
+2512 Dee Vermil
+2542 Kei Izuchi
+2553 I'm sorry...
+2577 You're the only one I can ask...
+2643 Dee Vermil
+2664 All right. I'll be there to see your last moments...
+2886 Dee Vermil
+2916 Dee Vermil
+3009 Kei Izuchi
+3020 What?!
+3047 Dee Vermil
+3205 Dee Vermil
+3235 Kei Izuchi
+3311 Dee Vermil
+3332 So, what is it you want?
+3375 Kei Izuchi
+3386 Well, I'm flying the VF-X3 tomorrow...
+3458 Dee Vermil
+3479 Are you crazy?!
+3689 Dee Vermil
+3719 Dee Vermil
+3740 What are you thinking...?
+3783 Kei Izuchi
+3794 I know the risks...
+3824 I'll go first and open a way through with it, and I'd like you to cover me from behind...
+3910 Dee Vermil
+3931 From behind?!
+3962 Kei Izuchi
+3973 I might die before I even reach the enemy ship.
+4036 If that happens, I'd like you to save Gina in my place...
+4114 Dee Vermil
+4135 Kei, you really are...
+4262 Dee Vermil
+4292 Kei Izuchi
+4303 I'm sorry...
+4397 Dee Vermil
+4418 I'll protect you. So... don't you dare die...
+4487 Don't you dare...
+4522 Kei Izuchi
+4533 Yeah...
+4551 Now that I've seen that look on your face, I can't die that easily...
+4616 I'll come back, I promise...
+4650 And when I do, I don't want to see tears, but your very best smile.
+4724 Dee Vermil
+4745 Kei...!
+4774 Kei Izuchi
+4785 Dee...!
+4899 The Room
+5035 Kei Izuchi
+5046 (So this is Dee's room...)
+5095 Kei Izuchi
+5106 (It's surprisingly bare, more like a guy's room...)
+5334 Kei Izuchi
+5364 Dee's Room
+=S04_VIS
+476 Scramble Medusa
+611 The Zentradi attacked the Macross at Sara Base on Mars as it took on supplies, seized Gina as she sang at the festival, and disappeared.
+949 Prometheus
+1003 Giichi Ijuin
+1052 Kei Izuchi
+1078 Kei Izuchi
+1089 Damn it! Why did they have to take Gina?!
+1163 Giichi Ijuin
+1176 Calm down, Izuchi!
+1204 We need to look coolly at what was happening when she was taken!
+1278 Kei Izuchi
+1289 That's easy to say!
+1357 Dee Vermil
+1378 Why was Gina the only one they took?
+1448 Kei Izuchi
+1459 ...That's it!
+1485 The songs!
+1537 Giichi Ijuin
+1550 Songs?!
+1579 Kei Izuchi
+1590 First Minmay and now Gina. It's always singers that they capture.
+1695 Rianna Lesich
+1718 I see. What the two have in common is that they're singers...
+1800 Dee Vermil
+1821 But couldn't it be that they were taken just because they stood out?
+1920 Giichi Ijuin
+1933 I don't think it's just a coincidence...
+1969 What on earth could songs have to do with them...?
+2296 Kei Izuchi
+2326 Command Office
+2365 Kei Izuchi
+=S05_EVN
+185 Roy Focker
+240 Misa Hayase
+253 ASK contact line confirmed. Delta One to ARMD-01.
+436 Roy Focker
+1030 Zentran Soldier
+1430 Misa Hayase
+1510 Course correction: 308, plus A15. They'll be in firing range in 30 seconds!
+1587 Prepare to intercept.
+1687 Roy Focker
+1706 You heard her! We're switching to intercept formation 17!
+1790 Roy Focker
+1809 Understood?
+1863 Hikaru Ichijyo
+1949 Kei Izuchi
+2022 Hayao Kakizaki
+2109 Hikaru Ichijyo
+2194 Hayao Kakizaki
+2441 Roy Focker
+2460 All right, match their speed and get ready to intercept!!
+2519 All aircraft, spread out and reverse thrust!
+2595 Hikaru Ichijyo
+2606 Roger!
+2639 All right!
+=S06_EVN
+177 Hikaru Ichijyo
+224 Shammy Milliome
+281 Hikaru Ichijyo
+385 Shammy Milliome
+491 Misa Hayase
+642 Claudia La Salle
+750 Gina Perona
+769 Yes, sir!!
+1299 Exsedol 4970
+1352 Britai 7018
+1559 Exsedol 4970
+1812 Britai 7018
+1956 Hikaru Ichijyo
+2116 Kei Izuchi
+=S07_EVN
+181 Captain Global
+234 Vanessa Laird
+316 It doesn't seem to be as effective as we'd hoped...
+407 Captain Global
+424 ...Hrm. Extend the broadcasting range and use more channels!
+496 Vanessa Laird
+521 Yes, sir.
+544 Captain Global
+561 (...So it has to be that song after all... It has to be Lynn Minmay's song...)
+697 Gina Perona
+716 ...I'll never chaaange, so don't forget meee, the way I am nooow...
+781 ...Huh?
+876 Lynn Minmay
+920 Gina Perona
+939 M-Miss Minmay?!
+978 Lynn Minmay
+995 I'm sorry... It's all my fault...
+1040 Gina Perona
+1059 No, it's all right... Please, take over from here.
+1121 Lynn Minmay
+1138 Will you back me up... when I sing?
+1183 Gina Perona
+1202 Y-yes! I'd be happy to!!
+1243 Lynn Minmay
+1260 Thank you.
+1348 Milia Jenius
+1403 Maximilian Jenius
+1442 Milia Jenius
+1461 I am coming with you...
+1498 Maximilian Jenius
+1525 Milia...
+1554 Milia Jenius
+1573 It was you who said a wife stays at her husband's side and helps him...
+1632 I will do just that...
+1671 Maximilian Jenius
+1698 We might die...
+1739 Milia Jenius
+1758 Max, to die together with you, and on the battlefield too, would be the best thing of all...
+1888 Do You Remember Love?
+2479 Hikaru Ichijyo
+2556 Kei Izuchi
+2612 Hikaru Ichijyo
+2666 Kei Izuchi
+2772 Hikaru Ichijyo
+2783 Skull One to Delta One. Skull Squadron, taking off!
+2884 Misa Hayase
+2895 Delta One, roger. ...Thank you, Hikaru...
+2961 Hikaru Ichijyo
+2972 Don't mention it. How is Gina?
+3036 Misa Hayase
+3047 She's just heading back to the dressing room.
+3103 Hikaru Ichijyo
+3180 Misa Hayase
+3191 Of course... Gina, it's Lieutenant Ichijyo.
+3276 Gina Perona
+3295 H-hello, this is Gina...
+3338 Hikaru Ichijyo
+3349 I just wanted to say thanks. Thank you for singing...
+3429 Gina Perona
+3448 Oh... there's no need to thank me... ...How is Kei? I mean, Lieutenant Izuchi?
+3522 Hikaru Ichijyo
+3533 He's just about to take off. Any message for him?
+3595 Gina Perona
+3614 ...No.
+3634 He promised me he'd come back... Please look after Kei for me...
+3744 Misa Hayase
+3856 Kei Izuchi
+3956 Kei Izuchi
+4207 Milia Jenius
+4226 What is that...?
+4288 Maximilian Jenius
+4547 Britai 7018
+4598 Exsedol 4970
+4615 How strange... This song... I feel as if I had heard it long, long ago...
+4684 Why...?
+4704 All right.
+4735 Britai 7018
+4773 Exsedol 4970
+4790 ...The culturne of those who gave us our genes is being awakened...
+4880 Britai 7018
+4895 What?
+4918 Exsedol 4970
+4935 Across 500,000 cycles of time...
+4980 Britai 7018
+4995 So culture is reviving within us too...
+5233 Britai 7018
+5248 Jin zem in ban. From the Adoclas fleet to the Macross: we will now give you support.
+5376 Captain Global
+5393 Support?!
+5447 Misa Hayase
+5458 What...?
+5514 Exsedol 4970
+5531 We cannot allow the culture of the Protoculture to be lost.
+5628 Lynn Minmay
+5645 Yeah...
+5699 Britai 7018
+5779 We have but one enemy.
+5809 Bring down Golg Boddole Zer, and let us win back our culture!
+6019 Golg Boddole Zer
+=START
+928 Short Scenario
+945 Continue
+962 Music Room
+979 Quit Game
+1228 Do You Remember Love?
+5306 Gina Perona
+5482 Hiromi Saeki
+5655 Doris Gravers
+5821 Dee Vermil
+5985 Rianna Lesich
+6646 Do You Remember Love?
+10931 What bound them together was culture, the fruit of peace, and love, which joins one person to another...
+11167 After a desperate battle, the Macross was finally defeated... With its loss, the culture of the Protoculture vanished forever...
+11839 Kei Izuchi
+11917 Back to Title
+11932 Quit Game

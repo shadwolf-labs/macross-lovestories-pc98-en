@@ -1,0 +1,53 @@
+# The three short battles: S05 Pluto (short scenario), S06 factory satellite (short scenario), S07 last battle
+=S05_EVN
+314 Skull, Brown and Vermilion Platoons, stand by for takeoff!!
+455 This is Skull One, roger! Skull Squadron, taking off now!
+572 Battle of Pluto
+766   Sink the 5 large enemy battleships!
+1049 Commander! Enemy ship approaching!!
+1115 Zentradi Commander
+1138 Good. Today we settle this once and for all! Show them the might of the Zentran!!
+1441 Delta One to Skull, Brown and Vermilion Platoons!
+1874 Roger! Izuchi, stay with me!
+1960 Roger, Skipper!
+2033 You're not used to this, so don't push yourself!
+2120 Don't you go losing to Izuchi yourself!
+2205 No, sir, leave it to me!
+=S06_EVN
+292 Skull One to Gunsight One. Skull Squadron, taking off!
+406 This is Gunsight One. Roger!
+504 We will weaken the enemy's will to fight. Minmay Attack, stand by!
+667 Gina, we're counting on you. Good luck.
+839 Factory Satellite
+954 18 sqdn
+1035   Destroy the 3 factory satellites!
+1101   The fleet's flagship is sunk.
+1367 Our first battle in two years...
+1397 To think that the Protoculture and we would be fighting side by side... Once I could not even have dreamed of such a thing...
+1576 This, too, must be the work of culture.
+1827 Those Zentran know nothing of culture. They will not stand a chance once they hear this song.
+1967 Skull One to all Valkyrie squadrons!
+2009 The enemy fleet is in confusion! Now's the time to hit them with everything!
+2127 All right! Here we go!!
+2157 (Good luck, Gina...)
+=S07_EVN
+259 ...Vanessa, how is the enemy fleet reacting to the song?
+1989 Meltrandi
+2030 10 sqdn
+2050 20 sqdn
+2131   Sink the enemy flagships Golg Boddole
+2160   Zer and Moruk Laplamiz!
+2490 Sorry I'm late, Izuchi!
+2567 Skipper, what about Minmay?
+2623 Yeah... She's all right now...
+2677 I see. I'm glad to hear it. I'm sure Gina will be happy too...
+3114 Could you put her on...? I'd like to thank her.
+3755 Delta One to Skull Two on the catapult. Stand by for takeoff!
+3867 This is Skull Two, roger. Please take care of Gina Perona.
+3967 Skull Two, taking off!
+4315 It's Lynn Minmay's song...
+4704 I see now.
+4750 !?
+5645 Aah...
+5714 To all who hear the song of Lynn Minmay, I declare...
+6038 So this is the song of Lynn Minmay...
